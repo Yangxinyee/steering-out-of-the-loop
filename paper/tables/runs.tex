@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{MATH-500} & \multicolumn{2}{c}{GSM8K} & \multicolumn{2}{c}{MMLU-Pro$^{c}$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+& Corr. & Beyond & Corr. & Beyond & Corr. & Beyond \\
+\midrule
+Agent's edit & 747 & 2.3 & 2{,}138 & 0.7 & 1{,}465 & 12.5 \\
+\multicolumn{7}{@{}l}{\emph{Own-answer, bias answers}} \\
+\quad seed 0 & 660 & 2.0 & 2{,}061 & 1.1 & 831 & 8.7 \\
+\quad seed 1 & 691 & 2.0 & 2{,}127 & 1.3 & 975 & 7.7 \\
+\quad seed 2 & 667 & 2.1 & 2{,}137 & 1.7 & 910 & 8.3 \\
+\quad seed 3 & 679 & 2.4 & 2{,}062 & 1.1 & 886 & 5.6 \\
+\quad aligned 1 & 651 & 2.5 & 2{,}041 & 1.2 & 890 & 6.2 \\
+\quad aligned 2 & 638 & 1.3 & 2{,}092 & 1.3 & 900 & 11.6 \\
+\multicolumn{7}{@{}l}{\emph{Self-training, thinking-off answers}} \\
+\quad seed 1 & 731 & 3.6 & 1{,}879 & 1.2 & 1{,}315 & 17.1 \\
+\quad seed 2 & 738 & 4.9 & 1{,}913 & 1.5 & 1{,}291 & 17.2$^{\ast}$ \\
+\multicolumn{7}{@{}l}{\emph{Distilled from Qwen3.5-9B}} \\
+\quad seed 0 & 798 & 2.8 & 2{,}515 & 2.9$^{\ast}$ & 1{,}342 & 16.7 \\
+\quad seed 1 & 805 & 2.6 & 2{,}484 & 2.7$^{\ast}$ & 1{,}331 & 12.9 \\
+\quad seed 2 & 819 & 2.8 & 2{,}483 & 2.8$^{\ast}$ & 1{,}353 & 12.5 \\
+Qwen3.5-2B & 1{,}076 & 8.0$^{\ast}$ & 2{,}450 & 3.4$^{\ast}$ & 2{,}788 & 47.1$^{\ast}$ \\
+\bottomrule
+\end{tabular}
+\caption{Every run, full decoding reach: correct answers and the share beyond reach (\%; $^{\ast}$flagged). $^{c}$Chance-corrected.}
+\label{tab:runs}
+\end{table}

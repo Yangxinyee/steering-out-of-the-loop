@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{MedQA} & \multicolumn{3}{c}{MMLU-Pro h.} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+& Strict & Acc & Fin & Strict & Acc & Fin \\
+\midrule
+Base & 37.4 & 42.5 & 76.7 & 31.1 & 33.9 & 84.5 \\
+Prompt only & 28.6 & 38.7 & 55.7 & -- & -- & -- \\
+Thinking off, 8k & 39.5 & 40.0 & 96.9 & 29.9 & 30.3 & 97.8 \\
+$T = 1.0$ & 44.4 & 44.5 & 99.3 & 34.5 & 34.6 & 99.4 \\
+Budget forcing & 42.2 & 44.5 & 87.5 & 33.6 & 35.0 & 92.1 \\
+Loop stop & 42.0 & 44.4 & 87.2 & 33.8 & 35.0 & 92.2 \\
+Medical-direction edit & 43.6 & 44.9 & 94.5 & 35.1 & \textbf{35.7} & 95.6 \\
+Agent's edit & \textbf{46.0} & \textbf{46.1} & 99.9 & \textbf{35.4} & 35.5 & 99.9 \\
+\bottomrule
+\end{tabular}
+\caption{Qwen3.5-0.8B on medical QA (4 samples per question; \%). Strict counts cut answers as wrong. The agent's edit
+is transferred unchanged from mathematics.}
+\label{tab:med}
+\end{table}

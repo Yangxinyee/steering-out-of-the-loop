@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.50\textwidth}lp{0.31\textwidth}@{}}
+\toprule
+Rule registered & Written (PST) & Known then \\
+\midrule
+Two more distilled runs and two data-aligned own-answer runs, each read run by run & Nov 10, 07:05 & one distilled and four own-answer runs under the full decoding reach; first committed with the new runs' first results \\
+Self-training with thinking off adds if its averaged difference from the base model lies above zero on two of three sets & Nov 10, 17:57 & its shares beyond reach, not its thinking-off accuracy \\
+MATH-500 at 32 samples per model: the 18 pairs and the edit against each pool & Nov 11, 03:59 & one distilled and one own-answer run and the edit at 32 samples \\
+One rule for every set (every pair primary; none, adds or bound with half the distilled advantage; strict counting); 32 samples on GSM8K and MMLU-Pro math; the accuracy checks & Nov 11, 21:44 & every MATH-500 result at 32 samples; every share under the decoding reaches \\
+MMLU-Pro math: the count beyond chance stays primary, the binomial test beside it & Nov 11, 22:03 & the models' finishing rates there, not their correctness \\
+The controls with thinking off, read by the same rule & Nov 12, 02:38 & GSM8K at 32 samples; the edit with thinking off against the base model \\
+The unedited model sampled again as a reference, unmatched and matched by finished samples; accuracy where both finish, with thinking off & Nov 14, 15:28 & every result above; finished shares with thinking off; the solved counts of the unedited model sampled again \\
+\bottomrule
+\end{tabular}
+\caption{Registered rules, when each was written down (2026) and what was known then. The dated record, with each rule's commit and push times, is released with the code.}
+\label{tab:reg}
+\end{table*}

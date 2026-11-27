@@ -1,0 +1,17 @@
+{
+ "community_edit_math500": {
+  "acc": 0.51,
+  "cut": 0.316,
+  "source": "independent run on the full MATH-500 reported on the edited checkpoint's model card, https://huggingface.co/RikiyaT/Qwen3.5-0.8B-weight-space-programming"
+ },
+ "authors_agent_run": {
+  "input_tokens": "86.8M",
+  "output_tokens": "2.9M",
+  "source": "the authors' published run logs, https://github.com/RikiyaT/lm_understand-logs"
+ },
+ "authors_edit_size": {
+  "weights_changed": 131072,
+  "share_of_weights_pct": "0.016",
+  "source": "the authors' post, Experiment 8: \"the edit changes only 131,072 of the model's 0.8 billion weights (0.016%)\", https://rikiyat.github.io/blog/weight-space-programming/"
+ }
+}

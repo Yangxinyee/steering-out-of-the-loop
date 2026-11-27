@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{MATH-500} & \multicolumn{2}{c}{MedQA} & \multicolumn{2}{c}{MMLU-Pro h.} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+& Rel. & Net & Rel. & Net & Rel. & Net \\
+\midrule
+Base, own finished & 98.6 &  & 48.7 &  & 36.8 &  \\
+\midrule
+$T = 1.0$ & 96.1 & 96.3 & 38.8 & 30.8 & 29.4 & 22.8 \\
+Budget forcing & 97.1 & 97.0 & 42.7 & 44.4 & 32.8 & 33.3 \\
+Loop stop & 97.6 & 97.6 & 43.5 & 44.0 & 34.8 & 35.9 \\
+Textbook edit & 92.1 & 91.5 & -- & -- & -- & -- \\
+\begin{tabular}[t]{@{}l@{}}Medical-direction\\\quad edit\end{tabular} & -- & -- & 39.3 & 35.2 & 35.8 & 35.7 \\
+Agent's edit & 71.9 & 71.9 & 41.0 & 37.2 & 30.2 & 28.1 \\
+Thinking off, 8k & 60.4 & 59.7 & 33.8 & 10.3 & 26.1 & $-$9.0 \\
+\begin{tabular}[t]{@{}l@{}}Thinking off,\\\quad full budget\end{tabular} & 53.1 & 52.6 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{What each fix releases (Qwen3.5-0.8B, \%). Rel.: accuracy of released answers; Net: net accuracy of extra
+finished answers beyond the base model. First row: the base model's accuracy on its own finished answers.}
+\label{tab:ledger}
+\end{table}

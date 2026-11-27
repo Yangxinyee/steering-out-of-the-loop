@@ -1,0 +1,741 @@
+{
+ "questions": 842,
+ "ruler": [
+  "loop stop",
+  "budget forcing",
+  "thinking off, 8k",
+  "thinking off, full budget",
+  "T = 1.0"
+ ],
+ "ruler_samples": 20,
+ "ruler_solved": 629,
+ "targets": {
+  "agent's edit": {
+   "correct_answers": 1465,
+   "solved": 560,
+   "beyond_reach_answers": 64,
+   "beyond_reach_share": 0.04368600682593857,
+   "chance_corrected": [
+    0.8729807142919553,
+    0.8286038665631317,
+    0.9116066181986779
+   ],
+   "flagged": false,
+   "closest_fix": "thinking off, full budget",
+   "fix_minus_target": {
+    "loop stop": [
+     0.09380082223552333,
+     0.04937763903867714,
+     0.1372758167179791
+    ],
+    "budget forcing": [
+     0.10878764764417627,
+     0.07424882254688514,
+     0.1497609241856281
+    ],
+    "thinking off, 8k": [
+     0.03720055399251892,
+     -0.0006812959405978725,
+     0.0774754197577064
+    ],
+    "thinking off, full budget": [
+     -0.02765719001514168,
+     -0.0703051363130213,
+     0.014998753918228528
+    ],
+    "T = 1.0": [
+     0.0897985005721435,
+     0.05041797023578648,
+     0.13298795975650415
+    ]
+   }
+  },
+  "distilled 0.8B": {
+   "correct_answers": 1342,
+   "solved": 537,
+   "beyond_reach_answers": 70,
+   "beyond_reach_share": 0.05216095380029806,
+   "chance_corrected": [
+    0.8459359080085155,
+    0.7983280666833332,
+    0.8920642837453667
+   ],
+   "flagged": false,
+   "closest_fix": "thinking off, full budget",
+   "fix_minus_target": {
+    "loop stop": [
+     0.11704484680717013,
+     0.06878560486377393,
+     0.16706197811790757
+    ],
+    "budget forcing": [
+     0.14292598551659413,
+     0.10118159289333385,
+     0.18654609963542657
+    ],
+    "thinking off, 8k": [
+     0.07296123496485316,
+     0.035573726930571134,
+     0.11243753669875078
+    ],
+    "thinking off, full budget": [
+     0.0018973467160506964,
+     -0.03930227857188598,
+     0.045607201315941794
+    ],
+    "T = 1.0": [
+     0.10646252750446371,
+     0.05666423559722918,
+     0.1576389155625003
+    ]
+   }
+  },
+  "Qwen3.5-2B": {
+   "correct_answers": 2788,
+   "solved": 772,
+   "beyond_reach_answers": 523,
+   "beyond_reach_share": 0.1875896700143472,
+   "chance_corrected": [
+    0.5694433608149466,
+    0.5089010678937441,
+    0.6257311601949024
+   ],
+   "flagged": true,
+   "closest_fix": "thinking off, full budget",
+   "fix_minus_target": {
+    "loop stop": [
+     0.3896725185097926,
+     0.3296194318735164,
+     0.44803474678708943
+    ],
+    "budget forcing": [
+     0.3982664094336669,
+     0.342484247599828,
+     0.457562045677637
+    ],
+    "thinking off, 8k": [
+     0.3105352666229086,
+     0.26583898491921165,
+     0.35848093933012
+    ],
+    "thinking off, full budget": [
+     0.26859747610323653,
+     0.22730060983676864,
+     0.3090719371284061
+    ],
+    "T = 1.0": [
+     0.3770807086422542,
+     0.3204126646047051,
+     0.4367424874870187
+    ]
+   },
+   "matched_to_edit_chance_corrected": 0.5693893135385647
+  }
+ },
+ "fix_own": {
+  "loop stop": 0.9726884831706147,
+  "budget forcing": 0.9818261256025462,
+  "thinking off, 8k": 0.8948789304580081,
+  "thinking off, full budget": 0.7714772567204797,
+  "T = 1.0": 0.9628337360194376
+ },
+ "against_release": {
+  "loop stop": {
+   "fix_own_coverage": 0.9726884831706147,
+   "edit_coverage": 0.8788876609350914,
+   "minimum_detectable_share": 0.005,
+   "rows": [
+    {
+     "share": 0.005,
+     "added": 7,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.10527038027179599
+    },
+    {
+     "share": 0.01,
+     "added": 15,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.11815019194667373
+    },
+    {
+     "share": 0.02,
+     "added": 30,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.14184534024886333
+    },
+    {
+     "share": 0.03,
+     "added": 45,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.16467501718647198
+    },
+    {
+     "share": 0.04,
+     "added": 61,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.18822775170625242
+    },
+    {
+     "share": 0.05,
+     "added": 77,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.21109592533759142
+    },
+    {
+     "share": 0.06,
+     "added": 94,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2346889524839379
+    },
+    {
+     "share": 0.07,
+     "added": 110,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2562234926038952
+    },
+    {
+     "share": 0.08,
+     "added": 127,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2782004151170706
+    },
+    {
+     "share": 0.09,
+     "added": 145,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.30053191930630946
+    },
+    {
+     "share": 0.1,
+     "added": 163,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.32255980612583046
+    },
+    {
+     "share": 0.12,
+     "added": 200,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.3653366065324525
+    },
+    {
+     "share": 0.15,
+     "added": 259,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.42791224930282323
+    },
+    {
+     "share": 0.2,
+     "added": 366,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.526731035469474
+    },
+    {
+     "share": 0.25,
+     "added": 488,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.6214696355078202
+    },
+    {
+     "share": 0.3,
+     "added": 628,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.7114597651435919
+    }
+   ]
+  },
+  "budget forcing": {
+   "fix_own_coverage": 0.9818261256025462,
+   "edit_coverage": 0.8730384779583698,
+   "minimum_detectable_share": 0.005,
+   "rows": [
+    {
+     "share": 0.005,
+     "added": 7,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.12020998126004664
+    },
+    {
+     "share": 0.01,
+     "added": 15,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.13315150088073852
+    },
+    {
+     "share": 0.02,
+     "added": 30,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.15675545757626425
+    },
+    {
+     "share": 0.03,
+     "added": 45,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.17948087258550063
+    },
+    {
+     "share": 0.04,
+     "added": 61,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2030961227612341
+    },
+    {
+     "share": 0.05,
+     "added": 77,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.22577976745849374
+    },
+    {
+     "share": 0.06,
+     "added": 94,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.24951421630742088
+    },
+    {
+     "share": 0.07,
+     "added": 110,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2704756025205974
+    },
+    {
+     "share": 0.08,
+     "added": 127,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.29256592878471055
+    },
+    {
+     "share": 0.09,
+     "added": 145,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.3149070124861565
+    },
+    {
+     "share": 0.1,
+     "added": 163,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.3370807970826907
+    },
+    {
+     "share": 0.12,
+     "added": 200,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.3792408705691044
+    },
+    {
+     "share": 0.15,
+     "added": 259,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.44155335133775314
+    },
+    {
+     "share": 0.2,
+     "added": 366,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.5406760910077799
+    },
+    {
+     "share": 0.25,
+     "added": 488,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.6344437308732223
+    },
+    {
+     "share": 0.3,
+     "added": 628,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.724335368023348
+    }
+   ]
+  },
+  "thinking off, 8k": {
+   "fix_own_coverage": 0.8948789304580081,
+   "edit_coverage": 0.8576783764654893,
+   "minimum_detectable_share": 0.005,
+   "rows": [
+    {
+     "share": 0.005,
+     "added": 7,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.046466580499709635
+    },
+    {
+     "share": 0.01,
+     "added": 15,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.05687159978379543
+    },
+    {
+     "share": 0.02,
+     "added": 30,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.0760930081457123
+    },
+    {
+     "share": 0.03,
+     "added": 45,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.09454167738789492
+    },
+    {
+     "share": 0.04,
+     "added": 61,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.11369309408143949
+    },
+    {
+     "share": 0.05,
+     "added": 77,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.13209159192531508
+    },
+    {
+     "share": 0.06,
+     "added": 94,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.15147870103693997
+    },
+    {
+     "share": 0.07,
+     "added": 110,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.16877848729824813
+    },
+    {
+     "share": 0.08,
+     "added": 127,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.18691253852659462
+    },
+    {
+     "share": 0.09,
+     "added": 145,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.20514421814859932
+    },
+    {
+     "share": 0.1,
+     "added": 163,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2231420485651165
+    },
+    {
+     "share": 0.12,
+     "added": 200,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2582481621137417
+    },
+    {
+     "share": 0.15,
+     "added": 259,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.30962810271293373
+    },
+    {
+     "share": 0.2,
+     "added": 366,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.3914562782410616
+    },
+    {
+     "share": 0.25,
+     "added": 488,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.47066201003705965
+    },
+    {
+     "share": 0.3,
+     "added": 628,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.5459410655165826
+    }
+   ]
+  },
+  "thinking off, full budget": {
+   "fix_own_coverage": 0.7714772567204797,
+   "edit_coverage": 0.7991344467356215,
+   "minimum_detectable_share": 0.05,
+   "rows": [
+    {
+     "share": 0.005,
+     "added": 7,
+     "feasible": true,
+     "power": 0.0,
+     "mean_difference": -0.019755886605423982
+    },
+    {
+     "share": 0.01,
+     "added": 15,
+     "feasible": true,
+     "power": 0.0,
+     "mean_difference": -0.010891609584202626
+    },
+    {
+     "share": 0.02,
+     "added": 30,
+     "feasible": true,
+     "power": 0.0,
+     "mean_difference": 0.005392101372184415
+    },
+    {
+     "share": 0.03,
+     "added": 45,
+     "feasible": true,
+     "power": 0.0,
+     "mean_difference": 0.0212653268227053
+    },
+    {
+     "share": 0.04,
+     "added": 61,
+     "feasible": true,
+     "power": 0.0,
+     "mean_difference": 0.037399816349090516
+    },
+    {
+     "share": 0.05,
+     "added": 77,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.05310555726105577
+    },
+    {
+     "share": 0.06,
+     "added": 94,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.06928980541298521
+    },
+    {
+     "share": 0.07,
+     "added": 110,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.08424793956789774
+    },
+    {
+     "share": 0.08,
+     "added": 127,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.09910757427759904
+    },
+    {
+     "share": 0.09,
+     "added": 145,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.11470272597626593
+    },
+    {
+     "share": 0.1,
+     "added": 163,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.12982355347150323
+    },
+    {
+     "share": 0.12,
+     "added": 200,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.15888707237000704
+    },
+    {
+     "share": 0.15,
+     "added": 259,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.20141497675229408
+    },
+    {
+     "share": 0.2,
+     "added": 366,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.268875187020624
+    },
+    {
+     "share": 0.25,
+     "added": 488,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.33304960280473406
+    },
+    {
+     "share": 0.3,
+     "added": 628,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.39374272792818815
+    }
+   ]
+  },
+  "T = 1.0": {
+   "fix_own_coverage": 0.9628337360194376,
+   "edit_coverage": 0.873035235447294,
+   "minimum_detectable_share": 0.005,
+   "rows": [
+    {
+     "share": 0.005,
+     "added": 7,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.1011811354457169
+    },
+    {
+     "share": 0.01,
+     "added": 15,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.11405992250183783
+    },
+    {
+     "share": 0.02,
+     "added": 30,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.1373874136837569
+    },
+    {
+     "share": 0.03,
+     "added": 45,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.15996203861336672
+    },
+    {
+     "share": 0.04,
+     "added": 61,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.1834154194308196
+    },
+    {
+     "share": 0.05,
+     "added": 77,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2059030593521652
+    },
+    {
+     "share": 0.06,
+     "added": 94,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.22921183515964633
+    },
+    {
+     "share": 0.07,
+     "added": 110,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.25019522093709795
+    },
+    {
+     "share": 0.08,
+     "added": 127,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2720254570818882
+    },
+    {
+     "share": 0.09,
+     "added": 145,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.2941817188941186
+    },
+    {
+     "share": 0.1,
+     "added": 163,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.3160018747059875
+    },
+    {
+     "share": 0.12,
+     "added": 200,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.35766880581055577
+    },
+    {
+     "share": 0.15,
+     "added": 259,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.4190426264879893
+    },
+    {
+     "share": 0.2,
+     "added": 366,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.5160230040941185
+    },
+    {
+     "share": 0.25,
+     "added": 488,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.6079598143276412
+    },
+    {
+     "share": 0.3,
+     "added": 628,
+     "feasible": true,
+     "power": 1.0,
+     "mean_difference": 0.6952620630012886
+    }
+   ]
+  }
+ },
+ "below_every_fix_minimum_share": 0.05,
+ "binding_fix": "thinking off, full budget"
+}

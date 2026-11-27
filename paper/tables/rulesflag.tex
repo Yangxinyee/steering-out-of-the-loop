@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+& Reach & Every fix & 90\% & Median fix \\
+\midrule
+MATH-500 & Full (32) & 0/0/no & 0/0/no & 3/6/yes \\
+ & $k = 16$ & 0/0/no & -- & -- \\
+ & $k = 4$ & 0/0/no & -- & -- \\
+\midrule
+GSM8K & Full (32) & 3/0/no & 3/0/no & 3/6/yes \\
+ & $k = 16$ & 3/0/no & -- & -- \\
+ & $k = 4$ & 3/2/no & -- & -- \\
+\midrule
+MMLU-Pro math$^{c}$ & Full (32) & 0/0/no & 0/0/no & 3/1/yes \\
+\bottomrule
+\end{tabular}
+\caption{Flagged runs (distilled / own-answer / edit) under each flag rule: below every fix's own (95\% or 90\% intervals) or below the median fix's. $^{c}$Chance-corrected.}
+\label{tab:rulesflag}
+\end{table}

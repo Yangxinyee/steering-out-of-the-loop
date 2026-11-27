@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Qwen3.5-2B & MATH-500 & GSM8K & MedQA \\
+\midrule
+Base (cut \%) & 68.5 (31.3) & 74.0 (24.7) & 72.3 (1.4) \\
+Textbook edit & 71.8 & \textbf{85.5} & 72.4 \\
+Thinking off, full budget & \textbf{78.8} & 81.3 & 59.3 \\
+Loop stop & 75.0 & 84.6 & \textbf{72.5} \\
+$T = 1.0$ & 65.5 & 81.3 & 71.5 \\
+\midrule
+R1-Distill-1.5B & \multicolumn{3}{l}{MATH-500} \\
+\midrule
+Base, $T=0$ (cut \%) & 69.6 (27.8) \\
+Textbook edit, $T=0$ & 72.0 \\
+Base, $T=0.6$ (card) & \textbf{84.0} \\
+\bottomrule
+\end{tabular}
+\caption{Other models (accuracy \%). Qwen3.5-2B: 4 samples per problem; each model's own textbook edit. R1-Distill: 1 sample per problem, greedy ($T=0$, where it loops) except at its recommended $T=0.6$.}
+\label{tab:scale}
+\end{table}

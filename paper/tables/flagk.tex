@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+& \multicolumn{2}{c}{MATH-500} & \multicolumn{2}{c}{GSM8K} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+& $k = 4$ & $k = 16$ & $k = 4$ & $k = 16$ \\
+\midrule
+Agent's edit & $-$4.7 [$-$7.4, $-$2.1] & $-$4.4 [$-$7.3, $-$1.6] & $+$0.4 [$-$0.9, 1.8] & $-$0.6 [$-$1.5, 0.3] \\
+Bias answers, seed 0 & $-$7.2 [$-$10.1, $-$4.4] & $-$6.2 [$-$9.0, $-$3.5] & $+$1.0 [$-$0.3, 2.3] & $+$0.1 [$-$0.7, 1.0] \\
+Bias answers, seed 1 & $-$6.2 [$-$9.0, $-$3.4] & $-$5.8 [$-$8.8, $-$3.0] & $+$2.3 [1.0, 3.6]$^{\ast}$ & $+$0.8 [$-$0.1, 1.7] \\
+Bias answers, seed 2 & $-$7.2 [$-$10.1, $-$4.3] & $-$5.9 [$-$8.7, $-$3.0] & $+$1.4 [0.03, 2.8]$^{\ast}$ & $+$0.7 [$-$0.3, 1.7] \\
+Bias answers, seed 3 & $-$7.0 [$-$9.8, $-$4.3] & $-$6.4 [$-$9.3, $-$3.6] & $+$0.8 [$-$0.5, 2.1] & $+$0.0 [$-$0.8, 0.9] \\
+Bias answers, data-aligned, seed 1 & $-$7.1 [$-$10.2, $-$4.0] & $-$6.1 [$-$9.2, $-$3.0] & $+$0.5 [$-$0.8, 1.8] & $+$0.1 [$-$0.9, 1.1] \\
+Bias answers, data-aligned, seed 2 & $-$6.6 [$-$9.8, $-$3.6] & $-$5.6 [$-$8.6, $-$2.7] & $+$1.2 [$-$0.1, 2.5] & $+$0.5 [$-$0.3, 1.4] \\
+Self-training, thinking-off answers, seed 1 & $+$1.3 [$-$1.3, 3.6] & $+$0.7 [$-$1.7, 3.0] & $+$1.4 [0.2, 2.5]$^{\ast}$ & $+$0.5 [$-$0.3, 1.5] \\
+Self-training, thinking-off answers, seed 2 & $+$2.6 [0.1, 5.0]$^{\ast}$ & $+$2.3 [$-$0.5, 4.9] & $+$2.2 [1.0, 3.5]$^{\ast}$ & $+$1.0 [0.1, 2.0]$^{\ast}$ \\
+Distilled 0.8B, seed 0 & $-$0.9 [$-$3.4, 1.6] & $-$1.1 [$-$3.6, 1.5] & $+$7.7 [6.2, 9.2]$^{\ast}$ & $+$4.3 [3.0, 5.5]$^{\ast}$ \\
+Distilled 0.8B, seed 1 & $+$0.6 [$-$2.0, 3.3] & $-$0.9 [$-$3.6, 1.8] & $+$6.3 [4.9, 7.7]$^{\ast}$ & $+$3.2 [2.2, 4.2]$^{\ast}$ \\
+Distilled 0.8B, seed 2 & $+$1.0 [$-$1.4, 3.5] & $-$0.1 [$-$2.7, 2.2] & $+$7.1 [5.6, 8.6]$^{\ast}$ & $+$3.6 [2.5, 4.9]$^{\ast}$ \\
+Qwen3.5-2B & $+$9.6 [6.7, 12.6]$^{\ast}$ & $+$8.1 [5.1, 11.2]$^{\ast}$ & $+$7.6 [5.9, 9.3]$^{\ast}$ & $+$4.5 [3.2, 6.0]$^{\ast}$ \\
+\bottomrule
+\end{tabular}
+\caption{The flag rule at $k$: a model's share of correct answers beyond the reach of $k$ samples of seven fixes (28 samples), minus the left-out fix's own, for the closest fix (points, 95\% paired intervals over problems); $^{\ast}$flagged, above every fix's own.}
+\label{tab:flagk}
+\end{table*}

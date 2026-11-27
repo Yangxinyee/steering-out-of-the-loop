@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Coverage (\%)} & 2B mix \\
+\cmidrule(lr){2-4}\cmidrule(l){5-5}
+Left-out fix & Fix & Edit & 2B & (\%) \\
+\midrule
+$T = 1.0$ & 100.0 & 97.7 & 92.0 & 35 \\
+Budget forcing & 100.0 & 97.7 & 92.0 & 15 \\
+Loop stop & 100.0 & 97.7 & 92.0 & 15 \\
+End-of-thinking bias & 98.5 & 97.3 & 90.9 & 15 \\
+Repetition penalty & 99.2 & 97.2 & 91.4 & 20 \\
+Prompt only & 100.0 & 97.7 & 92.0 & 70 \\
+Thinking off, 8k & 97.0 & 97.1 & 89.1 & 20 \\
+Thinking off, full budget & 90.9 & 94.8 & 84.1 & 25 \\
+\bottomrule
+\end{tabular}
+\caption{MATH-500, each fix against the other seven: coverage of its own, the edit's and Qwen3.5-2B's correct answers, and the share of the 2B's answers, mixed into the fix's, from which the mixture is flagged.}
+\label{tab:calib}
+\end{table}

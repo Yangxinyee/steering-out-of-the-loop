@@ -1,0 +1,674 @@
+{
+ "problems": 426,
+ "beyond_ruler_problems": 101,
+ "models": {
+  "agent's edit": {
+   "samples=4": {
+    "correct": 747,
+    "solved": 271,
+    "beyond_problems": 14,
+    "beyond_answers": 17,
+    "beyond_share_of_solved": 0.05166051660516605,
+    "beyond_share_of_correct": 0.022757697456492636
+   },
+   "samples=32": {
+    "correct": 5891,
+    "solved": 336,
+    "beyond_problems": 36,
+    "beyond_answers": 114,
+    "beyond_share_of_solved": 0.10714285714285714,
+    "beyond_share_of_correct": 0.019351553216771344
+   }
+  },
+  "distilled s0": {
+   "samples=4": {
+    "correct": 798,
+    "solved": 285,
+    "beyond_problems": 16,
+    "beyond_answers": 22,
+    "beyond_share_of_solved": 0.056140350877192984,
+    "beyond_share_of_correct": 0.02756892230576441
+   },
+   "samples=32": {
+    "correct": 6419,
+    "solved": 366,
+    "beyond_problems": 51,
+    "beyond_answers": 189,
+    "beyond_share_of_solved": 0.13934426229508196,
+    "beyond_share_of_correct": 0.029443838604143947
+   }
+  },
+  "distilled s1": {
+   "samples=4": {
+    "correct": 805,
+    "solved": 288,
+    "beyond_problems": 15,
+    "beyond_answers": 21,
+    "beyond_share_of_solved": 0.052083333333333336,
+    "beyond_share_of_correct": 0.02608695652173913
+   },
+   "samples=32": {
+    "correct": 6475,
+    "solved": 355,
+    "beyond_problems": 44,
+    "beyond_answers": 168,
+    "beyond_share_of_solved": 0.12394366197183099,
+    "beyond_share_of_correct": 0.025945945945945945
+   }
+  },
+  "distilled s2": {
+   "samples=4": {
+    "correct": 819,
+    "solved": 300,
+    "beyond_problems": 20,
+    "beyond_answers": 23,
+    "beyond_share_of_solved": 0.06666666666666667,
+    "beyond_share_of_correct": 0.028083028083028084
+   },
+   "samples=32": {
+    "correct": 6432,
+    "solved": 367,
+    "beyond_problems": 52,
+    "beyond_answers": 173,
+    "beyond_share_of_solved": 0.14168937329700274,
+    "beyond_share_of_correct": 0.026896766169154228
+   }
+  },
+  "release s0": {
+   "samples=4": {
+    "correct": 660,
+    "solved": 256,
+    "beyond_problems": 12,
+    "beyond_answers": 13,
+    "beyond_share_of_solved": 0.046875,
+    "beyond_share_of_correct": 0.019696969696969695
+   },
+   "samples=32": {
+    "correct": 5197,
+    "solved": 327,
+    "beyond_problems": 30,
+    "beyond_answers": 98,
+    "beyond_share_of_solved": 0.09174311926605505,
+    "beyond_share_of_correct": 0.01885703290359823
+   }
+  },
+  "release s1": {
+   "samples=4": {
+    "correct": 691,
+    "solved": 264,
+    "beyond_problems": 10,
+    "beyond_answers": 14,
+    "beyond_share_of_solved": 0.03787878787878788,
+    "beyond_share_of_correct": 0.020260492040520984
+   },
+   "samples=32": {
+    "correct": 5581,
+    "solved": 339,
+    "beyond_problems": 31,
+    "beyond_answers": 102,
+    "beyond_share_of_solved": 0.09144542772861357,
+    "beyond_share_of_correct": 0.018276294570865437
+   }
+  },
+  "release s2": {
+   "samples=4": {
+    "correct": 667,
+    "solved": 259,
+    "beyond_problems": 13,
+    "beyond_answers": 14,
+    "beyond_share_of_solved": 0.05019305019305019,
+    "beyond_share_of_correct": 0.020989505247376312
+   },
+   "samples=32": {
+    "correct": 5245,
+    "solved": 333,
+    "beyond_problems": 31,
+    "beyond_answers": 92,
+    "beyond_share_of_solved": 0.09309309309309309,
+    "beyond_share_of_correct": 0.01754051477597712
+   }
+  },
+  "release s3": {
+   "samples=4": {
+    "correct": 679,
+    "solved": 263,
+    "beyond_problems": 13,
+    "beyond_answers": 16,
+    "beyond_share_of_solved": 0.049429657794676805,
+    "beyond_share_of_correct": 0.023564064801178203
+   },
+   "samples=32": {
+    "correct": 5329,
+    "solved": 329,
+    "beyond_problems": 28,
+    "beyond_answers": 89,
+    "beyond_share_of_solved": 0.0851063829787234,
+    "beyond_share_of_correct": 0.016701069619065492
+   }
+  },
+  "aligned s1": {
+   "samples=4": {
+    "correct": 651,
+    "solved": 257,
+    "beyond_problems": 11,
+    "beyond_answers": 16,
+    "beyond_share_of_solved": 0.042801556420233464,
+    "beyond_share_of_correct": 0.02457757296466974
+   },
+   "samples=32": {
+    "correct": 5177,
+    "solved": 325,
+    "beyond_problems": 28,
+    "beyond_answers": 91,
+    "beyond_share_of_solved": 0.08615384615384615,
+    "beyond_share_of_correct": 0.01757774773034576
+   }
+  },
+  "aligned s2": {
+   "samples=4": {
+    "correct": 638,
+    "solved": 247,
+    "beyond_problems": 7,
+    "beyond_answers": 8,
+    "beyond_share_of_solved": 0.02834008097165992,
+    "beyond_share_of_correct": 0.012539184952978056
+   },
+   "samples=32": {
+    "correct": 5211,
+    "solved": 334,
+    "beyond_problems": 31,
+    "beyond_answers": 89,
+    "beyond_share_of_solved": 0.09281437125748503,
+    "beyond_share_of_correct": 0.017079255421224335
+   }
+  }
+ },
+ "pairs": {
+  "distilled s0 - release s0": {
+   "samples=4": {
+    "problems": [
+     4.0,
+     -5.0,
+     13.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     21.0,
+     11.0,
+     32.0
+    ]
+   }
+  },
+  "agent's edit - release s0": {
+   "samples=4": {
+    "problems": [
+     2.0,
+     -5.0,
+     9.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     6.0,
+     -3.0,
+     15.0
+    ]
+   }
+  },
+  "agent's edit - distilled s0": {
+   "samples=4": {
+    "problems": [
+     -2.0,
+     -10.0,
+     6.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     -15.0,
+     -25.0,
+     -5.0
+    ]
+   }
+  },
+  "distilled s0 - release s1": {
+   "samples=4": {
+    "problems": [
+     6.0,
+     -2.0,
+     15.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     20.0,
+     9.0,
+     31.0
+    ]
+   }
+  },
+  "distilled s0 - release s2": {
+   "samples=4": {
+    "problems": [
+     3.0,
+     -6.0,
+     12.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     20.0,
+     10.0,
+     31.0
+    ]
+   }
+  },
+  "distilled s0 - release s3": {
+   "samples=4": {
+    "problems": [
+     3.0,
+     -6.0,
+     12.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     23.0,
+     12.0,
+     34.0
+    ]
+   }
+  },
+  "distilled s0 - aligned s1": {
+   "samples=4": {
+    "problems": [
+     5.0,
+     -3.0,
+     13.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     23.0,
+     12.0,
+     34.0
+    ]
+   }
+  },
+  "distilled s0 - aligned s2": {
+   "samples=4": {
+    "problems": [
+     9.0,
+     1.0,
+     17.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     20.0,
+     9.0,
+     32.0
+    ]
+   }
+  },
+  "distilled s1 - release s0": {
+   "samples=4": {
+    "problems": [
+     3.0,
+     -5.0,
+     12.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     14.0,
+     4.0,
+     24.0
+    ]
+   }
+  },
+  "distilled s1 - release s1": {
+   "samples=4": {
+    "problems": [
+     5.0,
+     -3.0,
+     13.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     13.0,
+     3.0,
+     24.0
+    ]
+   }
+  },
+  "distilled s1 - release s2": {
+   "samples=4": {
+    "problems": [
+     2.0,
+     -6.0,
+     10.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     13.0,
+     3.0,
+     23.0
+    ]
+   }
+  },
+  "distilled s1 - release s3": {
+   "samples=4": {
+    "problems": [
+     2.0,
+     -8.0,
+     12.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     16.0,
+     7.0,
+     26.0
+    ]
+   }
+  },
+  "distilled s1 - aligned s1": {
+   "samples=4": {
+    "problems": [
+     4.0,
+     -5.0,
+     13.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     16.0,
+     6.0,
+     26.0
+    ]
+   }
+  },
+  "distilled s1 - aligned s2": {
+   "samples=4": {
+    "problems": [
+     8.0,
+     0.0,
+     17.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     13.0,
+     2.0,
+     24.0
+    ]
+   }
+  },
+  "distilled s2 - release s0": {
+   "samples=4": {
+    "problems": [
+     8.0,
+     -1.0,
+     18.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     22.0,
+     11.0,
+     34.0
+    ]
+   }
+  },
+  "distilled s2 - release s1": {
+   "samples=4": {
+    "problems": [
+     10.0,
+     2.0,
+     18.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     21.0,
+     10.0,
+     32.0
+    ]
+   }
+  },
+  "distilled s2 - release s2": {
+   "samples=4": {
+    "problems": [
+     7.0,
+     -2.0,
+     16.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     21.0,
+     11.0,
+     32.0
+    ]
+   }
+  },
+  "distilled s2 - release s3": {
+   "samples=4": {
+    "problems": [
+     7.0,
+     -2.0,
+     16.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     24.0,
+     13.0,
+     36.0
+    ]
+   }
+  },
+  "distilled s2 - aligned s1": {
+   "samples=4": {
+    "problems": [
+     9.0,
+     -1.0,
+     19.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     24.0,
+     12.0,
+     36.0
+    ]
+   }
+  },
+  "distilled s2 - aligned s2": {
+   "samples=4": {
+    "problems": [
+     13.0,
+     5.0,
+     22.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     21.0,
+     10.0,
+     33.0
+    ]
+   }
+  },
+  "agent's edit - distilled s1": {
+   "samples=4": {
+    "problems": [
+     -1.0,
+     -10.0,
+     8.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     -8.0,
+     -19.0,
+     3.0
+    ]
+   }
+  },
+  "agent's edit - distilled s2": {
+   "samples=4": {
+    "problems": [
+     -6.0,
+     -16.0,
+     3.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     -16.0,
+     -26.0,
+     -6.0
+    ]
+   }
+  },
+  "agent's edit - release s1": {
+   "samples=4": {
+    "problems": [
+     4.0,
+     -2.0,
+     10.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     5.0,
+     -4.0,
+     14.0
+    ]
+   }
+  },
+  "agent's edit - release s2": {
+   "samples=4": {
+    "problems": [
+     1.0,
+     -8.0,
+     10.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     5.0,
+     -4.0,
+     14.0
+    ]
+   }
+  },
+  "agent's edit - release s3": {
+   "samples=4": {
+    "problems": [
+     1.0,
+     -8.0,
+     10.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     8.0,
+     -3.0,
+     19.0
+    ]
+   }
+  },
+  "agent's edit - aligned s1": {
+   "samples=4": {
+    "problems": [
+     3.0,
+     -5.0,
+     11.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     8.0,
+     -2.0,
+     19.0
+    ]
+   }
+  },
+  "agent's edit - aligned s2": {
+   "samples=4": {
+    "problems": [
+     7.0,
+     0.0,
+     14.0
+    ]
+   },
+   "samples=32": {
+    "problems": [
+     5.0,
+     -5.0,
+     15.0
+    ]
+   }
+  }
+ },
+ "pooled": {
+  "samples=4": {
+   "distilled_pooled_minus_release_pooled": [
+    6.0,
+    0.16666666666666696,
+    12.166666666666666
+   ],
+   "edit_minus_release_pooled": [
+    3.000000000000001,
+    -3.166666666666666,
+    9.5
+   ],
+   "edit_minus_distilled_pooled": [
+    -2.9999999999999987,
+    -10.333333333333332,
+    4.666666666666667
+   ],
+   "release_top": "release s1",
+   "edit_minus_release_top": [
+    4.0,
+    -2.0,
+    10.0
+   ],
+   "pairs_above_zero": 3,
+   "pairs": 18
+  },
+  "samples=32": {
+   "distilled_pooled_minus_release_pooled": [
+    19.166666666666664,
+    11.666666666666664,
+    27.33333333333333
+   ],
+   "edit_minus_release_pooled": [
+    6.166666666666668,
+    -1.8333333333333321,
+    14.50416666666661
+   ],
+   "edit_minus_distilled_pooled": [
+    -13.0,
+    -22.33333333333333,
+    -3.9999999999999982
+   ],
+   "release_top": "release s1",
+   "edit_minus_release_top": [
+    5.0,
+    -4.0,
+    14.0
+   ],
+   "pairs_above_zero": 18,
+   "pairs": 18
+  },
+  "reading": "i",
+  "verdict": "the edit adds no ability on MATH-500 (equal sampling)"
+ }
+}

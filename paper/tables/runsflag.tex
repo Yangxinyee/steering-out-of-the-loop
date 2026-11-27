@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrlrlrl@{}}
+\toprule
+& \multicolumn{2}{c}{MATH-500} & \multicolumn{2}{c}{GSM8K} & \multicolumn{2}{c}{MMLU-Pro math$^{c}$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+& Beyond & Flag margin & Beyond & Flag margin & Beyond & Flag margin \\
+\midrule
+Agent's edit & 2.3 & $-$3.9 [$-$6.8, $-$1.0] & 0.7 & $-$0.8 [$-$1.6, $-$0.1] & 12.5 & $-$2.1 [$-$7.0, 2.4] \\
+\emph{Own-answer, bias answers} \\
+\quad seed 0 & 2.0 & $-$5.0 [$-$7.9, $-$2.3] & 1.1 & $-$0.1 [$-$0.8, 0.7] & 8.7 & $-$9.5 [$-$15.0, $-$3.5] \\
+\quad seed 1 & 2.0 & $-$4.8 [$-$7.8, $-$1.9] & 1.3 & $+$0.4 [$-$0.4, 1.2] & 7.7 & $-$9.0 [$-$14.2, $-$3.9] \\
+\quad seed 2 & 2.1 & $-$4.6 [$-$7.5, $-$1.9] & 1.7 & $+$0.5 [$-$0.4, 1.5] & 8.3 & $-$9.6 [$-$15.2, $-$4.5] \\
+\quad seed 3 & 2.4 & $-$5.3 [$-$8.2, $-$2.4] & 1.1 & $-$0.2 [$-$1.0, 0.6] & 5.6 & $-$13.2 [$-$17.9, $-$8.2] \\
+\quad data-aligned, seed 1 & 2.5 & $-$4.8 [$-$8.0, $-$1.8] & 1.2 & $+$0.1 [$-$0.8, 1.0] & 6.2 & $-$10.4 [$-$15.7, $-$4.8] \\
+\quad data-aligned, seed 2 & 1.3 & $-$4.6 [$-$7.5, $-$1.8] & 1.3 & $+$0.4 [$-$0.4, 1.2] & 11.6 & $-$6.7 [$-$11.8, $-$1.0] \\
+\emph{Self-training, thinking-off answers} \\
+\quad seed 1 & 3.6 & $+$0.5 [$-$2.0, 2.9] & 1.2 & $+$0.2 [$-$0.6, 1.1] & 17.1 & $+$2.8 [$-$1.6, 7.1] \\
+\quad seed 2 & 4.9 & $+$2.0 [$-$0.7, 4.8] & 1.5 & $+$0.7 [$-$0.2, 1.7] & 17.2 & $+$5.2 [0.7, 9.4]$^{\ast}$ \\
+\emph{Distilled from Qwen3.5-9B} \\
+\quad seed 0 & 2.8 & $-$1.4 [$-$3.9, 1.2] & 2.9 & $+$2.5 [1.3, 3.6]$^{\ast}$ & 16.7 & $+$0.8 [$-$4.6, 6.2] \\
+\quad seed 1 & 2.6 & $-$2.1 [$-$4.7, 0.6] & 2.7 & $+$2.1 [1.1, 3.1]$^{\ast}$ & 12.9 & $-$1.7 [$-$6.7, 2.9] \\
+\quad seed 2 & 2.8 & $-$1.3 [$-$3.8, 1.3] & 2.8 & $+$2.1 [1.1, 3.3]$^{\ast}$ & 12.5 & $-$1.7 [$-$6.3, 2.7] \\
+Qwen3.5-2B & 8.0 & $+$6.8 [3.7, 9.9]$^{\ast}$ & 3.4 & $+$2.8 [1.6, 4.0]$^{\ast}$ & 47.1 & $+$29.3 [24.3, 34.1]$^{\ast}$ \\
+\bottomrule
+\end{tabular}
+\caption{Every run on the always-looping problems (MMLU-Pro math: never finished), full decoding reach: the share beyond reach (\%) and the flag margin, the closest fix's own coverage minus the run's (points, 95\% paired interval; $^{\ast}$flagged). $^{c}$Chance-corrected.}
+\label{tab:runsflag}
+\end{table*}

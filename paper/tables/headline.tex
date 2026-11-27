@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+& MATH-500 & GSM8K & MMLU-Pro math \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{RQ1: the gain, and how much of it thinking off recovers with no weight change}} \\
+Accuracy, base $\to$ agent's edit (\%) & 7.6 $\to$ 51.7 & 13.7 $\to$ 67.6 & 40.7 $\to$ 62.4 \\
+Gain recovered by thinking off, authors'\,/\,strict (\%) & 93\,/\,93 & 82\,/\,83 & 56\,/\,77 \\
+\multicolumn{4}{@{}l}{\emph{RQ2: correct answers on always-looping problems within the decoding reach (\%)}} \\
+Agent's edit & 97.7 [96.3, 98.9] & 99.3 [98.8, 99.6] & 87.5 [83.2, 91.5]$^{c}$ \\
+Own-answer runs\,/\,distilled runs & 97.5--98.7\,/\,97.2--97.4 & 98.3--98.9\,/\,97.1--97.3 & 88.4--94.4\,/\,83.3--87.5$^{c}$ \\
+\multicolumn{4}{@{}l}{\emph{RQ3: problems beyond reach solved with 32 samples, minus a decoding-only reference (matched)}} \\
+Edit $-$ unedited model, sampled again & $+$1 [$-$9, 11] & $-$2 [$-$10, 6] & $+$5 [$-$11, 21]$^{c}$ \\
+Edit $-$ unedited model, thinking off & $-$21 [$-$33, $-$9] & $-$18 [$-$30, $-$7] & $-$6 [$-$20, 8]$^{c}$ \\
+Distilled runs $-$ unedited model, thinking off & $-$6 [$-$16, 4] & $+$13 [3, 23] & $+$9 [$-$5, 23]$^{c}$ \\
+Reading, edit\,/\,distilled & below\,/\,$\le$4 & below\,/\,adds & $\le$8\,/\,$\le$23 \\
+\multicolumn{4}{@{}l}{\emph{RQ4: whole test sets (points)}} \\
+Edit $-$ best fix, one strict sample each & $+$3.1 [0.6, 5.6] & $+$9.3 [7.9, 10.8] & $+$8.6 [7.1, 10.1] \\
+Edit $-$ thinking-off vote, full budget$^{v}$ & $+$0.1 [$-$2.6, 2.9] & $+$0.3 [$-$1.6, 2.2] & $+$9.4 [7.9, 10.9] \\
+Edit $-$ thinking-off vote, 8k$^{v}$ & $-$4.4 [$-$7.4, $-$1.5] & $+$0.9 [$-$0.9, 2.9] & $+$5.5 [3.6, 7.4] \\
+\bottomrule
+\end{tabular}
+\caption{Main results (Qwen3.5-0.8B; 4 samples per problem unless stated; 95\% intervals over problems). RQ3: each model's samples kept up to as many finished ones as the reference has on the problem; reading (\S\ref{sec:method}): \emph{adds}, \emph{below}, or bound, $\le$ the largest addition not excluded (problems). $^{v}$Majority vote over as many thinking-off samples as fit in the edit's tokens. $^{c}$Chance-corrected. Every quantity per set: Table~\ref{tab:summary}.}
+\label{tab:headline}
+\end{table*}

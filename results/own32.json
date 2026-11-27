@@ -1,0 +1,3420 @@
+{
+ "MATH-500": {
+  "problems": 426,
+  "beyond_ruler_problems": 101,
+  "models": {
+   "agent's edit": {
+    "samples=4": {
+     "strict": 14.0,
+     "loose": 14.0
+    },
+    "samples=32": {
+     "strict": 36.0,
+     "loose": 38.0
+    }
+   },
+   "distilled s0": {
+    "samples=4": {
+     "strict": 16.0,
+     "loose": 16.0
+    },
+    "samples=32": {
+     "strict": 51.0,
+     "loose": 51.0
+    }
+   },
+   "distilled s1": {
+    "samples=4": {
+     "strict": 15.0,
+     "loose": 15.0
+    },
+    "samples=32": {
+     "strict": 44.0,
+     "loose": 44.0
+    }
+   },
+   "distilled s2": {
+    "samples=4": {
+     "strict": 20.0,
+     "loose": 20.0
+    },
+    "samples=32": {
+     "strict": 52.0,
+     "loose": 52.0
+    }
+   },
+   "release s0": {
+    "samples=4": {
+     "strict": 12.0,
+     "loose": 12.0
+    },
+    "samples=32": {
+     "strict": 30.0,
+     "loose": 30.0
+    }
+   },
+   "release s1": {
+    "samples=4": {
+     "strict": 10.0,
+     "loose": 10.0
+    },
+    "samples=32": {
+     "strict": 31.0,
+     "loose": 31.0
+    }
+   },
+   "release s2": {
+    "samples=4": {
+     "strict": 13.0,
+     "loose": 13.0
+    },
+    "samples=32": {
+     "strict": 31.0,
+     "loose": 31.0
+    }
+   },
+   "release s3": {
+    "samples=4": {
+     "strict": 13.0,
+     "loose": 13.0
+    },
+    "samples=32": {
+     "strict": 28.0,
+     "loose": 28.0
+    }
+   },
+   "aligned s1": {
+    "samples=4": {
+     "strict": 11.0,
+     "loose": 11.0
+    },
+    "samples=32": {
+     "strict": 28.0,
+     "loose": 28.0
+    }
+   },
+   "aligned s2": {
+    "samples=4": {
+     "strict": 7.0,
+     "loose": 7.0
+    },
+    "samples=32": {
+     "strict": 31.0,
+     "loose": 31.0
+    }
+   }
+  },
+  "contrasts": {
+   "loose": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       4.0,
+       -5.0,
+       13.0
+      ],
+      "distilled s0 - release s1": [
+       6.0,
+       -2.0,
+       15.0
+      ],
+      "distilled s0 - release s2": [
+       3.0,
+       -6.0,
+       12.0
+      ],
+      "distilled s0 - release s3": [
+       3.0,
+       -6.0,
+       12.0
+      ],
+      "distilled s0 - aligned s1": [
+       5.0,
+       -3.0,
+       13.0
+      ],
+      "distilled s0 - aligned s2": [
+       9.0,
+       1.0,
+       17.0
+      ],
+      "distilled s1 - release s0": [
+       3.0,
+       -5.0,
+       12.0
+      ],
+      "distilled s1 - release s1": [
+       5.0,
+       -3.0,
+       13.0
+      ],
+      "distilled s1 - release s2": [
+       2.0,
+       -6.0,
+       10.0
+      ],
+      "distilled s1 - release s3": [
+       2.0,
+       -8.0,
+       12.0
+      ],
+      "distilled s1 - aligned s1": [
+       4.0,
+       -5.0,
+       13.0
+      ],
+      "distilled s1 - aligned s2": [
+       8.0,
+       0.0,
+       17.0
+      ],
+      "distilled s2 - release s0": [
+       8.0,
+       -1.0,
+       18.0
+      ],
+      "distilled s2 - release s1": [
+       10.0,
+       2.0,
+       18.0
+      ],
+      "distilled s2 - release s2": [
+       7.0,
+       -2.0,
+       16.0
+      ],
+      "distilled s2 - release s3": [
+       7.0,
+       -2.0,
+       16.0
+      ],
+      "distilled s2 - aligned s1": [
+       9.0,
+       -1.0,
+       19.0
+      ],
+      "distilled s2 - aligned s2": [
+       13.0,
+       5.0,
+       22.0
+      ]
+     },
+     "pairs_above_zero": 3,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      6.0,
+      0.16666666666666696,
+      12.166666666666666
+     ],
+     "edit_minus_release_pooled": [
+      3.000000000000001,
+      -3.166666666666666,
+      9.5
+     ],
+     "edit_minus_distilled_pooled": [
+      -2.9999999999999987,
+      -10.333333333333332,
+      4.666666666666667
+     ],
+     "release_top": "release s2",
+     "edit_minus_release_top": [
+      1.0,
+      -8.0,
+      10.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -2.0,
+       -10.0,
+       6.0
+      ],
+      "distilled s1": [
+       -1.0,
+       -10.0,
+       8.0
+      ],
+      "distilled s2": [
+       -6.0,
+       -16.0,
+       3.0
+      ],
+      "release s0": [
+       2.0,
+       -5.0,
+       9.0
+      ],
+      "release s1": [
+       4.0,
+       -2.0,
+       10.0
+      ],
+      "release s2": [
+       1.0,
+       -8.0,
+       10.0
+      ],
+      "release s3": [
+       1.0,
+       -8.0,
+       10.0
+      ],
+      "aligned s1": [
+       3.0,
+       -5.0,
+       11.0
+      ],
+      "aligned s2": [
+       7.0,
+       0.0,
+       14.0
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       21.0,
+       11.0,
+       32.0
+      ],
+      "distilled s0 - release s1": [
+       20.0,
+       9.0,
+       31.0
+      ],
+      "distilled s0 - release s2": [
+       20.0,
+       10.0,
+       31.0
+      ],
+      "distilled s0 - release s3": [
+       23.0,
+       12.0,
+       34.0
+      ],
+      "distilled s0 - aligned s1": [
+       23.0,
+       12.0,
+       34.0
+      ],
+      "distilled s0 - aligned s2": [
+       20.0,
+       9.0,
+       32.0
+      ],
+      "distilled s1 - release s0": [
+       14.0,
+       4.0,
+       24.0
+      ],
+      "distilled s1 - release s1": [
+       13.0,
+       3.0,
+       24.0
+      ],
+      "distilled s1 - release s2": [
+       13.0,
+       3.0,
+       23.0
+      ],
+      "distilled s1 - release s3": [
+       16.0,
+       7.0,
+       26.0
+      ],
+      "distilled s1 - aligned s1": [
+       16.0,
+       6.0,
+       26.0
+      ],
+      "distilled s1 - aligned s2": [
+       13.0,
+       2.0,
+       24.0
+      ],
+      "distilled s2 - release s0": [
+       22.0,
+       11.0,
+       34.0
+      ],
+      "distilled s2 - release s1": [
+       21.0,
+       10.0,
+       32.0
+      ],
+      "distilled s2 - release s2": [
+       21.0,
+       11.0,
+       32.0
+      ],
+      "distilled s2 - release s3": [
+       24.0,
+       13.0,
+       36.0
+      ],
+      "distilled s2 - aligned s1": [
+       24.0,
+       12.0,
+       36.0
+      ],
+      "distilled s2 - aligned s2": [
+       21.0,
+       10.0,
+       33.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      19.166666666666664,
+      11.666666666666664,
+      27.33333333333333
+     ],
+     "edit_minus_release_pooled": [
+      8.166666666666668,
+      0.16666666666666696,
+      16.833333333333336
+     ],
+     "edit_minus_distilled_pooled": [
+      -11.0,
+      -20.333333333333332,
+      -1.6666666666666652
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      7.0,
+      -2.0,
+      16.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -13.0,
+       -23.0,
+       -3.0
+      ],
+      "distilled s1": [
+       -6.0,
+       -17.0,
+       6.0
+      ],
+      "distilled s2": [
+       -14.0,
+       -25.0,
+       -4.0
+      ],
+      "release s0": [
+       8.0,
+       -1.0,
+       18.0
+      ],
+      "release s1": [
+       7.0,
+       -2.0,
+       16.0
+      ],
+      "release s2": [
+       7.0,
+       -2.0,
+       17.0
+      ],
+      "release s3": [
+       10.0,
+       -1.0,
+       21.0
+      ],
+      "aligned s1": [
+       10.0,
+       0.0,
+       21.0
+      ],
+      "aligned s2": [
+       7.0,
+       -3.0,
+       18.0
+      ]
+     }
+    }
+   },
+   "strict": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       4.0,
+       -5.0,
+       13.0
+      ],
+      "distilled s0 - release s1": [
+       6.0,
+       -2.0,
+       15.0
+      ],
+      "distilled s0 - release s2": [
+       3.0,
+       -6.0,
+       12.0
+      ],
+      "distilled s0 - release s3": [
+       3.0,
+       -6.0,
+       12.0
+      ],
+      "distilled s0 - aligned s1": [
+       5.0,
+       -3.0,
+       13.0
+      ],
+      "distilled s0 - aligned s2": [
+       9.0,
+       1.0,
+       17.0
+      ],
+      "distilled s1 - release s0": [
+       3.0,
+       -5.0,
+       12.0
+      ],
+      "distilled s1 - release s1": [
+       5.0,
+       -3.0,
+       13.0
+      ],
+      "distilled s1 - release s2": [
+       2.0,
+       -6.0,
+       10.0
+      ],
+      "distilled s1 - release s3": [
+       2.0,
+       -8.0,
+       12.0
+      ],
+      "distilled s1 - aligned s1": [
+       4.0,
+       -5.0,
+       13.0
+      ],
+      "distilled s1 - aligned s2": [
+       8.0,
+       0.0,
+       17.0
+      ],
+      "distilled s2 - release s0": [
+       8.0,
+       -1.0,
+       18.0
+      ],
+      "distilled s2 - release s1": [
+       10.0,
+       2.0,
+       18.0
+      ],
+      "distilled s2 - release s2": [
+       7.0,
+       -2.0,
+       16.0
+      ],
+      "distilled s2 - release s3": [
+       7.0,
+       -2.0,
+       16.0
+      ],
+      "distilled s2 - aligned s1": [
+       9.0,
+       -1.0,
+       19.0
+      ],
+      "distilled s2 - aligned s2": [
+       13.0,
+       5.0,
+       22.0
+      ]
+     },
+     "pairs_above_zero": 3,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      6.0,
+      0.16666666666666696,
+      12.166666666666666
+     ],
+     "edit_minus_release_pooled": [
+      3.000000000000001,
+      -3.166666666666666,
+      9.5
+     ],
+     "edit_minus_distilled_pooled": [
+      -2.9999999999999987,
+      -10.333333333333332,
+      4.666666666666667
+     ],
+     "release_top": "release s2",
+     "edit_minus_release_top": [
+      1.0,
+      -8.0,
+      10.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -2.0,
+       -10.0,
+       6.0
+      ],
+      "distilled s1": [
+       -1.0,
+       -10.0,
+       8.0
+      ],
+      "distilled s2": [
+       -6.0,
+       -16.0,
+       3.0
+      ],
+      "release s0": [
+       2.0,
+       -5.0,
+       9.0
+      ],
+      "release s1": [
+       4.0,
+       -2.0,
+       10.0
+      ],
+      "release s2": [
+       1.0,
+       -8.0,
+       10.0
+      ],
+      "release s3": [
+       1.0,
+       -8.0,
+       10.0
+      ],
+      "aligned s1": [
+       3.0,
+       -5.0,
+       11.0
+      ],
+      "aligned s2": [
+       7.0,
+       0.0,
+       14.0
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       21.0,
+       11.0,
+       32.0
+      ],
+      "distilled s0 - release s1": [
+       20.0,
+       9.0,
+       31.0
+      ],
+      "distilled s0 - release s2": [
+       20.0,
+       10.0,
+       31.0
+      ],
+      "distilled s0 - release s3": [
+       23.0,
+       12.0,
+       34.0
+      ],
+      "distilled s0 - aligned s1": [
+       23.0,
+       12.0,
+       34.0
+      ],
+      "distilled s0 - aligned s2": [
+       20.0,
+       9.0,
+       32.0
+      ],
+      "distilled s1 - release s0": [
+       14.0,
+       4.0,
+       24.0
+      ],
+      "distilled s1 - release s1": [
+       13.0,
+       3.0,
+       24.0
+      ],
+      "distilled s1 - release s2": [
+       13.0,
+       3.0,
+       23.0
+      ],
+      "distilled s1 - release s3": [
+       16.0,
+       7.0,
+       26.0
+      ],
+      "distilled s1 - aligned s1": [
+       16.0,
+       6.0,
+       26.0
+      ],
+      "distilled s1 - aligned s2": [
+       13.0,
+       2.0,
+       24.0
+      ],
+      "distilled s2 - release s0": [
+       22.0,
+       11.0,
+       34.0
+      ],
+      "distilled s2 - release s1": [
+       21.0,
+       10.0,
+       32.0
+      ],
+      "distilled s2 - release s2": [
+       21.0,
+       11.0,
+       32.0
+      ],
+      "distilled s2 - release s3": [
+       24.0,
+       13.0,
+       36.0
+      ],
+      "distilled s2 - aligned s1": [
+       24.0,
+       12.0,
+       36.0
+      ],
+      "distilled s2 - aligned s2": [
+       21.0,
+       10.0,
+       33.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      19.166666666666664,
+      11.666666666666664,
+      27.33333333333333
+     ],
+     "edit_minus_release_pooled": [
+      6.166666666666668,
+      -1.8333333333333321,
+      14.50416666666661
+     ],
+     "edit_minus_distilled_pooled": [
+      -13.0,
+      -22.33333333333333,
+      -3.9999999999999982
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      5.0,
+      -4.0,
+      14.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -15.0,
+       -25.0,
+       -5.0
+      ],
+      "distilled s1": [
+       -8.0,
+       -19.0,
+       3.0
+      ],
+      "distilled s2": [
+       -16.0,
+       -26.0,
+       -6.0
+      ],
+      "release s0": [
+       6.0,
+       -3.0,
+       15.0
+      ],
+      "release s1": [
+       5.0,
+       -4.0,
+       14.0
+      ],
+      "release s2": [
+       5.0,
+       -4.0,
+       14.0
+      ],
+      "release s3": [
+       8.0,
+       -3.0,
+       19.0
+      ],
+      "aligned s1": [
+       8.0,
+       -2.0,
+       19.0
+      ],
+      "aligned s2": [
+       5.0,
+       -5.0,
+       15.0
+      ]
+     }
+    }
+   }
+  },
+  "reading": {
+   "loose": {
+    "every_pair": "adds",
+    "pooled": "adds",
+    "edit_minus_release_upper_share_of_distilled": 0.8782608695652177
+   },
+   "strict": {
+    "every_pair": "bound",
+    "pooled": "bound",
+    "edit_minus_release_upper_share_of_distilled": 0.7567391304347797
+   }
+  },
+  "reference": {
+   "solved_strict": 24.0,
+   "protocol_samples_4_7_solved": 0.0
+  }
+ },
+ "GSM8K": {
+  "problems": 934,
+  "beyond_ruler_problems": 101,
+  "models": {
+   "agent's edit": {
+    "samples=4": {
+     "strict": 13.0,
+     "loose": 13.0
+    },
+    "samples=32": {
+     "strict": 41.0,
+     "loose": 41.0
+    }
+   },
+   "distilled s0": {
+    "samples=4": {
+     "strict": 41.0,
+     "loose": 41.0
+    },
+    "samples=32": {
+     "strict": 72.0,
+     "loose": 72.0
+    }
+   },
+   "distilled s1": {
+    "samples=4": {
+     "strict": 42.0,
+     "loose": 42.0
+    },
+    "samples=32": {
+     "strict": 72.0,
+     "loose": 72.0
+    }
+   },
+   "distilled s2": {
+    "samples=4": {
+     "strict": 37.0,
+     "loose": 37.0
+    },
+    "samples=32": {
+     "strict": 73.0,
+     "loose": 73.0
+    }
+   },
+   "release s0": {
+    "samples=4": {
+     "strict": 18.0,
+     "loose": 18.0
+    },
+    "samples=32": {
+     "strict": 44.0,
+     "loose": 44.0
+    }
+   },
+   "release s1": {
+    "samples=4": {
+     "strict": 22.0,
+     "loose": 22.0
+    },
+    "samples=32": {
+     "strict": 46.0,
+     "loose": 46.0
+    }
+   },
+   "release s2": {
+    "samples=4": {
+     "strict": 23.0,
+     "loose": 23.0
+    },
+    "samples=32": {
+     "strict": 51.0,
+     "loose": 51.0
+    }
+   },
+   "release s3": {
+    "samples=4": {
+     "strict": 15.0,
+     "loose": 15.0
+    },
+    "samples=32": {
+     "strict": 46.0,
+     "loose": 46.0
+    }
+   },
+   "aligned s1": {
+    "samples=4": {
+     "strict": 15.0,
+     "loose": 15.0
+    },
+    "samples=32": {
+     "strict": 53.0,
+     "loose": 53.0
+    }
+   },
+   "aligned s2": {
+    "samples=4": {
+     "strict": 22.0,
+     "loose": 22.0
+    },
+    "samples=32": {
+     "strict": 57.0,
+     "loose": 57.0
+    }
+   }
+  },
+  "contrasts": {
+   "loose": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       23.0,
+       13.0,
+       34.0
+      ],
+      "distilled s0 - release s1": [
+       19.0,
+       9.0,
+       30.0
+      ],
+      "distilled s0 - release s2": [
+       18.0,
+       7.0,
+       29.0
+      ],
+      "distilled s0 - release s3": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s0 - aligned s1": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s0 - aligned s2": [
+       19.0,
+       8.0,
+       30.0
+      ],
+      "distilled s1 - release s0": [
+       24.0,
+       13.0,
+       36.0
+      ],
+      "distilled s1 - release s1": [
+       20.0,
+       9.0,
+       32.0
+      ],
+      "distilled s1 - release s2": [
+       19.0,
+       9.0,
+       30.0
+      ],
+      "distilled s1 - release s3": [
+       27.0,
+       16.0,
+       39.0
+      ],
+      "distilled s1 - aligned s1": [
+       27.0,
+       16.0,
+       39.0
+      ],
+      "distilled s1 - aligned s2": [
+       20.0,
+       9.0,
+       31.024999999999636
+      ],
+      "distilled s2 - release s0": [
+       19.0,
+       9.0,
+       30.0
+      ],
+      "distilled s2 - release s1": [
+       15.0,
+       4.0,
+       26.0
+      ],
+      "distilled s2 - release s2": [
+       14.0,
+       3.0,
+       25.0
+      ],
+      "distilled s2 - release s3": [
+       22.0,
+       11.0,
+       34.0
+      ],
+      "distilled s2 - aligned s1": [
+       22.0,
+       12.0,
+       32.024999999999636
+      ],
+      "distilled s2 - aligned s2": [
+       15.0,
+       6.0,
+       25.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      20.833333333333332,
+      13.833333333333332,
+      28.333333333333336
+     ],
+     "edit_minus_release_pooled": [
+      -6.166666666666666,
+      -12.166666666666664,
+      -0.49999999999999956
+     ],
+     "edit_minus_distilled_pooled": [
+      -27.0,
+      -36.666666666666664,
+      -18.33333333333333
+     ],
+     "release_top": "release s2",
+     "edit_minus_release_top": [
+      -10.0,
+      -19.0,
+      -1.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -28.0,
+       -39.0,
+       -17.0
+      ],
+      "distilled s1": [
+       -29.0,
+       -41.0,
+       -18.0
+      ],
+      "distilled s2": [
+       -24.0,
+       -35.0,
+       -14.0
+      ],
+      "release s0": [
+       -5.0,
+       -12.0,
+       1.0
+      ],
+      "release s1": [
+       -9.0,
+       -19.0,
+       0.0
+      ],
+      "release s2": [
+       -10.0,
+       -19.0,
+       -1.0
+      ],
+      "release s3": [
+       -2.0,
+       -10.0,
+       6.0
+      ],
+      "aligned s1": [
+       -2.0,
+       -10.0,
+       5.0
+      ],
+      "aligned s2": [
+       -9.0,
+       -17.0,
+       -1.0
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       28.0,
+       17.0,
+       39.0
+      ],
+      "distilled s0 - release s1": [
+       26.0,
+       15.0,
+       37.0
+      ],
+      "distilled s0 - release s2": [
+       21.0,
+       11.0,
+       32.0
+      ],
+      "distilled s0 - release s3": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s0 - aligned s1": [
+       19.0,
+       9.0,
+       29.0
+      ],
+      "distilled s0 - aligned s2": [
+       15.0,
+       5.0,
+       26.0
+      ],
+      "distilled s1 - release s0": [
+       28.0,
+       18.0,
+       39.0
+      ],
+      "distilled s1 - release s1": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s1 - release s2": [
+       21.0,
+       12.0,
+       31.0
+      ],
+      "distilled s1 - release s3": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s1 - aligned s1": [
+       19.0,
+       10.0,
+       29.0
+      ],
+      "distilled s1 - aligned s2": [
+       15.0,
+       5.0,
+       26.0
+      ],
+      "distilled s2 - release s0": [
+       29.0,
+       18.0,
+       40.0
+      ],
+      "distilled s2 - release s1": [
+       27.0,
+       16.0,
+       38.0
+      ],
+      "distilled s2 - release s2": [
+       22.0,
+       13.0,
+       32.0
+      ],
+      "distilled s2 - release s3": [
+       27.0,
+       16.0,
+       38.0
+      ],
+      "distilled s2 - aligned s1": [
+       20.0,
+       10.0,
+       31.0
+      ],
+      "distilled s2 - aligned s2": [
+       16.0,
+       5.0,
+       27.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      22.833333333333336,
+      15.5,
+      30.666666666666668
+     ],
+     "edit_minus_release_pooled": [
+      -8.5,
+      -15.666666666666666,
+      -1.4999999999999996
+     ],
+     "edit_minus_distilled_pooled": [
+      -31.33333333333333,
+      -41.666666666666664,
+      -21.333333333333336
+     ],
+     "release_top": "aligned s2",
+     "edit_minus_release_top": [
+      -16.0,
+      -26.0,
+      -7.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -31.0,
+       -43.0,
+       -20.0
+      ],
+      "distilled s1": [
+       -31.0,
+       -42.0,
+       -21.0
+      ],
+      "distilled s2": [
+       -32.0,
+       -43.0,
+       -21.0
+      ],
+      "release s0": [
+       -3.0,
+       -11.0,
+       5.0
+      ],
+      "release s1": [
+       -5.0,
+       -14.0,
+       3.0
+      ],
+      "release s2": [
+       -10.0,
+       -19.0,
+       -1.0
+      ],
+      "release s3": [
+       -5.0,
+       -14.0,
+       4.0
+      ],
+      "aligned s1": [
+       -12.0,
+       -22.0,
+       -3.0
+      ],
+      "aligned s2": [
+       -16.0,
+       -26.0,
+       -7.0
+      ]
+     }
+    }
+   },
+   "strict": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       23.0,
+       13.0,
+       34.0
+      ],
+      "distilled s0 - release s1": [
+       19.0,
+       9.0,
+       30.0
+      ],
+      "distilled s0 - release s2": [
+       18.0,
+       7.0,
+       29.0
+      ],
+      "distilled s0 - release s3": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s0 - aligned s1": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s0 - aligned s2": [
+       19.0,
+       8.0,
+       30.0
+      ],
+      "distilled s1 - release s0": [
+       24.0,
+       13.0,
+       36.0
+      ],
+      "distilled s1 - release s1": [
+       20.0,
+       9.0,
+       32.0
+      ],
+      "distilled s1 - release s2": [
+       19.0,
+       9.0,
+       30.0
+      ],
+      "distilled s1 - release s3": [
+       27.0,
+       16.0,
+       39.0
+      ],
+      "distilled s1 - aligned s1": [
+       27.0,
+       16.0,
+       39.0
+      ],
+      "distilled s1 - aligned s2": [
+       20.0,
+       9.0,
+       31.024999999999636
+      ],
+      "distilled s2 - release s0": [
+       19.0,
+       9.0,
+       30.0
+      ],
+      "distilled s2 - release s1": [
+       15.0,
+       4.0,
+       26.0
+      ],
+      "distilled s2 - release s2": [
+       14.0,
+       3.0,
+       25.0
+      ],
+      "distilled s2 - release s3": [
+       22.0,
+       11.0,
+       34.0
+      ],
+      "distilled s2 - aligned s1": [
+       22.0,
+       12.0,
+       32.024999999999636
+      ],
+      "distilled s2 - aligned s2": [
+       15.0,
+       6.0,
+       25.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      20.833333333333332,
+      13.833333333333332,
+      28.333333333333336
+     ],
+     "edit_minus_release_pooled": [
+      -6.166666666666666,
+      -12.166666666666664,
+      -0.49999999999999956
+     ],
+     "edit_minus_distilled_pooled": [
+      -27.0,
+      -36.666666666666664,
+      -18.33333333333333
+     ],
+     "release_top": "release s2",
+     "edit_minus_release_top": [
+      -10.0,
+      -19.0,
+      -1.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -28.0,
+       -39.0,
+       -17.0
+      ],
+      "distilled s1": [
+       -29.0,
+       -41.0,
+       -18.0
+      ],
+      "distilled s2": [
+       -24.0,
+       -35.0,
+       -14.0
+      ],
+      "release s0": [
+       -5.0,
+       -12.0,
+       1.0
+      ],
+      "release s1": [
+       -9.0,
+       -19.0,
+       0.0
+      ],
+      "release s2": [
+       -10.0,
+       -19.0,
+       -1.0
+      ],
+      "release s3": [
+       -2.0,
+       -10.0,
+       6.0
+      ],
+      "aligned s1": [
+       -2.0,
+       -10.0,
+       5.0
+      ],
+      "aligned s2": [
+       -9.0,
+       -17.0,
+       -1.0
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       28.0,
+       17.0,
+       39.0
+      ],
+      "distilled s0 - release s1": [
+       26.0,
+       15.0,
+       37.0
+      ],
+      "distilled s0 - release s2": [
+       21.0,
+       11.0,
+       32.0
+      ],
+      "distilled s0 - release s3": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s0 - aligned s1": [
+       19.0,
+       9.0,
+       29.0
+      ],
+      "distilled s0 - aligned s2": [
+       15.0,
+       5.0,
+       26.0
+      ],
+      "distilled s1 - release s0": [
+       28.0,
+       18.0,
+       39.0
+      ],
+      "distilled s1 - release s1": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s1 - release s2": [
+       21.0,
+       12.0,
+       31.0
+      ],
+      "distilled s1 - release s3": [
+       26.0,
+       16.0,
+       37.0
+      ],
+      "distilled s1 - aligned s1": [
+       19.0,
+       10.0,
+       29.0
+      ],
+      "distilled s1 - aligned s2": [
+       15.0,
+       5.0,
+       26.0
+      ],
+      "distilled s2 - release s0": [
+       29.0,
+       18.0,
+       40.0
+      ],
+      "distilled s2 - release s1": [
+       27.0,
+       16.0,
+       38.0
+      ],
+      "distilled s2 - release s2": [
+       22.0,
+       13.0,
+       32.0
+      ],
+      "distilled s2 - release s3": [
+       27.0,
+       16.0,
+       38.0
+      ],
+      "distilled s2 - aligned s1": [
+       20.0,
+       10.0,
+       31.0
+      ],
+      "distilled s2 - aligned s2": [
+       16.0,
+       5.0,
+       27.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      22.833333333333336,
+      15.5,
+      30.666666666666668
+     ],
+     "edit_minus_release_pooled": [
+      -8.5,
+      -15.666666666666666,
+      -1.4999999999999996
+     ],
+     "edit_minus_distilled_pooled": [
+      -31.33333333333333,
+      -41.666666666666664,
+      -21.333333333333336
+     ],
+     "release_top": "aligned s2",
+     "edit_minus_release_top": [
+      -16.0,
+      -26.0,
+      -7.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -31.0,
+       -43.0,
+       -20.0
+      ],
+      "distilled s1": [
+       -31.0,
+       -42.0,
+       -21.0
+      ],
+      "distilled s2": [
+       -32.0,
+       -43.0,
+       -21.0
+      ],
+      "release s0": [
+       -3.0,
+       -11.0,
+       5.0
+      ],
+      "release s1": [
+       -5.0,
+       -14.0,
+       3.0
+      ],
+      "release s2": [
+       -10.0,
+       -19.0,
+       -1.0
+      ],
+      "release s3": [
+       -5.0,
+       -14.0,
+       4.0
+      ],
+      "aligned s1": [
+       -12.0,
+       -22.0,
+       -3.0
+      ],
+      "aligned s2": [
+       -16.0,
+       -26.0,
+       -7.0
+      ]
+     }
+    }
+   }
+  },
+  "reading": {
+   "loose": {
+    "every_pair": "none",
+    "pooled": "none",
+    "edit_minus_release_upper_share_of_distilled": -0.06569343065693428
+   },
+   "strict": {
+    "every_pair": "none",
+    "pooled": "none",
+    "edit_minus_release_upper_share_of_distilled": -0.06569343065693428
+   }
+  },
+  "reference": {
+   "solved_strict": 28.0,
+   "protocol_samples_4_7_solved": 0.0
+  }
+ },
+ "MMLU-Pro math": {
+  "problems": 842,
+  "beyond_ruler_problems": 185,
+  "models": {
+   "agent's edit": {
+    "samples=4": {
+     "strict": -8.633350400310846,
+     "loose": -8.528936744054347,
+     "k_correct": 2.0,
+     "binomial_own": 0.8790589022430442,
+     "strict_raw": 38.0
+    },
+    "samples=32": {
+     "strict": -26.662008843847165,
+     "loose": -28.392701662363518,
+     "k_correct": 24.0,
+     "binomial_own": 24.999572242538022,
+     "strict_raw": 132.0
+    }
+   },
+   "distilled s0": {
+    "samples=4": {
+     "strict": 11.16269301751115,
+     "loose": 7.252363255945656,
+     "k_correct": 3.0,
+     "binomial_own": 7.712665686621227,
+     "strict_raw": 38.0
+    },
+    "samples=32": {
+     "strict": -4.57989225018788,
+     "loose": -22.620460449468805,
+     "k_correct": 19.0,
+     "binomial_own": 28.36222723260876,
+     "strict_raw": 103.0
+    }
+   },
+   "distilled s1": {
+    "samples=4": {
+     "strict": 6.133553375856662,
+     "loose": 3.1794632559456546,
+     "k_correct": 3.0,
+     "binomial_own": 2.83310981402892,
+     "strict_raw": 34.0
+    },
+    "samples=32": {
+     "strict": -17.497520132325764,
+     "loose": -22.613973623104858,
+     "k_correct": 15.0,
+     "binomial_own": 26.994098884928384,
+     "strict_raw": 93.0
+    }
+   },
+   "distilled s2": {
+    "samples=4": {
+     "strict": 4.8447221220394985,
+     "loose": 6.263203490320656,
+     "k_correct": 1.0,
+     "binomial_own": 2.825198108525909,
+     "strict_raw": 33.0
+    },
+    "samples=32": {
+     "strict": -19.099023203545677,
+     "loose": -25.609282414469753,
+     "k_correct": 18.0,
+     "binomial_own": 34.041052595238256,
+     "strict_raw": 96.0
+    }
+   },
+   "release s0": {
+    "samples=4": {
+     "strict": 2.9448231040564394,
+     "loose": -9.83115586906085,
+     "k_correct": 0.0,
+     "binomial_own": 0.6356086419753085,
+     "strict_raw": 13.0
+    },
+    "samples=32": {
+     "strict": -5.152863234315993,
+     "loose": -48.525485555192475,
+     "k_correct": 2.0,
+     "binomial_own": 12.654189053547334,
+     "strict_raw": 55.0
+    }
+   },
+   "release s1": {
+    "samples=4": {
+     "strict": -3.975546032645859,
+     "loose": -16.273259625058095,
+     "k_correct": 0.0,
+     "binomial_own": 2.3941904123024873,
+     "strict_raw": 12.0
+    },
+    "samples=32": {
+     "strict": -5.705031015965533,
+     "loose": -44.17343680372471,
+     "k_correct": 8.0,
+     "binomial_own": 16.929352438316844,
+     "strict_raw": 78.0
+    }
+   },
+   "release s2": {
+    "samples=4": {
+     "strict": 2.0457443994529063,
+     "loose": -14.965036744054338,
+     "k_correct": 0.0,
+     "binomial_own": -0.4436111309073896,
+     "strict_raw": 15.0
+    },
+    "samples=32": {
+     "strict": -6.64377707633656,
+     "loose": -48.799774488957866,
+     "k_correct": 2.0,
+     "binomial_own": 16.354313831266573,
+     "strict_raw": 64.0
+    }
+   },
+   "release s3": {
+    "samples=4": {
+     "strict": -2.3460056005470946,
+     "loose": -16.247656500058095,
+     "k_correct": 0.0,
+     "binomial_own": -0.36663890868516724,
+     "strict_raw": 9.0
+    },
+    "samples=32": {
+     "strict": -11.580849399953975,
+     "loose": -59.89255953939444,
+     "k_correct": 4.0,
+     "binomial_own": 10.700673701384794,
+     "strict_raw": 49.0
+    }
+   },
+   "aligned s1": {
+    "samples=4": {
+     "strict": -2.120502684066822,
+     "loose": -16.994999859433094,
+     "k_correct": 0.0,
+     "binomial_own": 0.5893098940256374,
+     "strict_raw": 10.0
+    },
+    "samples=32": {
+     "strict": -7.564888590102459,
+     "loose": -47.17053256534619,
+     "k_correct": 1.0,
+     "binomial_own": 11.265347430153776,
+     "strict_raw": 62.0
+    }
+   },
+   "aligned s2": {
+    "samples=4": {
+     "strict": 5.916242719968649,
+     "loose": -4.842596509679339,
+     "k_correct": 0.0,
+     "binomial_own": 1.4181829903978052,
+     "strict_raw": 20.0
+    },
+    "samples=32": {
+     "strict": -4.350045515782018,
+     "loose": -46.42484236444839,
+     "k_correct": 0.0,
+     "binomial_own": 10.430523975307413,
+     "strict_raw": 66.0
+    }
+   }
+  },
+  "contrasts": {
+   "binomial_own": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       7.077057044645919,
+       1.1966580219050065,
+       13.866655153584206
+      ],
+      "distilled s0 - release s1": [
+       5.31847527431874,
+       -1.0239426421046507,
+       12.352870012413723
+      ],
+      "distilled s0 - release s2": [
+       8.156276817528617,
+       3.0439286880536374,
+       14.302991361542773
+      ],
+      "distilled s0 - release s3": [
+       8.079304595306395,
+       2.9535593995011356,
+       14.236150047723878
+      ],
+      "distilled s0 - aligned s1": [
+       7.123355792595589,
+       1.209148156150516,
+       13.844750459948118
+      ],
+      "distilled s0 - aligned s2": [
+       6.294482696223422,
+       0.27469008518464905,
+       13.179482225825723
+      ],
+      "distilled s1 - release s0": [
+       2.1975011720536117,
+       -1.791489320398234,
+       7.045014335388266
+      ],
+      "distilled s1 - release s1": [
+       0.4389194017264334,
+       -3.6618599098505027,
+       5.23049533293324
+      ],
+      "distilled s1 - release s2": [
+       3.27672094493631,
+       0.11300713110260761,
+       7.519670210328583
+      ],
+      "distilled s1 - release s3": [
+       3.199748722714088,
+       0.039095169111657196,
+       7.415627073360819
+      ],
+      "distilled s1 - aligned s1": [
+       2.243799920003283,
+       -1.7984365131985527,
+       7.100427430272194
+      ],
+      "distilled s1 - aligned s2": [
+       1.4149268236311152,
+       -3.4192764525596924,
+       6.381227465425132
+      ],
+      "distilled s2 - release s0": [
+       2.189589466550601,
+       -1.7501885796010197,
+       6.982073417305475
+      ],
+      "distilled s2 - release s1": [
+       0.43100769622342217,
+       -4.534479073149756,
+       5.554712136850029
+      ],
+      "distilled s2 - release s2": [
+       3.268809239433299,
+       0.15208140624999975,
+       7.401554921875
+      ],
+      "distilled s2 - release s3": [
+       3.1918370172110766,
+       0.06486487410515236,
+       7.353939971707819
+      ],
+      "distilled s2 - aligned s1": [
+       2.235888214500272,
+       -1.7973867203173235,
+       6.9990800422626505
+      ],
+      "distilled s2 - aligned s2": [
+       1.407015118128104,
+       -3.3674336511732665,
+       6.337484342631397
+      ]
+     },
+     "pairs_above_zero": 9,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      3.7524842198739057,
+      0.540624260335535,
+      7.644102129580509
+     ],
+     "edit_minus_release_pooled": [
+      0.17455191905826406,
+      -2.886408774780104,
+      4.122636362431031
+     ],
+     "edit_minus_distilled_pooled": [
+      -3.577932300815642,
+      -7.637600195721938,
+      0.5818662628764537
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      -1.515131510059443,
+      -6.392115247413694,
+      3.4239192321101948
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -6.833606784378183,
+       -13.455205287493543,
+       -0.8836402423254884
+      ],
+      "distilled s1": [
+       -1.9540509117858766,
+       -6.315866770696654,
+       2.25043764592695
+      ],
+      "distilled s2": [
+       -1.9461392062828649,
+       -6.626787617348251,
+       2.3051408174413073
+      ],
+      "release s0": [
+       0.24345026026773564,
+       -3.528394018952354,
+       4.3731597717439525
+      ],
+      "release s1": [
+       -1.515131510059443,
+       -6.392115247413694,
+       3.4239192321101948
+      ],
+      "release s2": [
+       1.3226700331504335,
+       -1.6492088835305216,
+       5.247303912751485
+      ],
+      "release s3": [
+       1.2456978109282115,
+       -1.756853773433928,
+       5.195910787394259
+      ],
+      "aligned s1": [
+       0.28974900821740657,
+       -3.6525596977229893,
+       4.389079498397694
+      ],
+      "aligned s2": [
+       -0.5391240881547612,
+       -4.80848722015636,
+       4.1721924334133496
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       15.708038179061418,
+       4.735889157862037,
+       27.44162400274752
+      ],
+      "distilled s0 - release s1": [
+       11.43287479429191,
+       0.4805554229255811,
+       22.70855314459857
+      ],
+      "distilled s0 - release s2": [
+       12.007913401342185,
+       1.3990878911853342,
+       22.8815346185553
+      ],
+      "distilled s0 - release s3": [
+       17.661553531223966,
+       6.668089834501308,
+       29.53710309783348
+      ],
+      "distilled s0 - aligned s1": [
+       17.096879802454982,
+       5.841343355028661,
+       28.972848076340586
+      ],
+      "distilled s0 - aligned s2": [
+       17.93170325730134,
+       7.56914229727746,
+       28.893858924261643
+      ],
+      "distilled s1 - release s0": [
+       14.339909831381048,
+       3.8409626684165676,
+       25.365657285810098
+      ],
+      "distilled s1 - release s1": [
+       10.064746446611538,
+       -0.8788438191548511,
+       21.192382710488943
+      ],
+      "distilled s1 - release s2": [
+       10.63978505366181,
+       -0.3246554709167591,
+       22.06274619344739
+      ],
+      "distilled s1 - release s3": [
+       16.29342518354359,
+       5.137288142611101,
+       28.262618578768336
+      ],
+      "distilled s1 - aligned s1": [
+       15.728751454774608,
+       4.466412179783817,
+       27.501758181217962
+      ],
+      "distilled s1 - aligned s2": [
+       16.563574909620968,
+       6.415630988249576,
+       27.411935616734414
+      ],
+      "distilled s2 - release s0": [
+       21.386863541690918,
+       10.635279285144113,
+       33.1709419915078
+      ],
+      "distilled s2 - release s1": [
+       17.111700156921408,
+       5.532821163642539,
+       29.26116634059853
+      ],
+      "distilled s2 - release s2": [
+       17.686738763971682,
+       7.582812737089079,
+       28.7440249066707
+      ],
+      "distilled s2 - release s3": [
+       23.34037889385346,
+       11.77784083112063,
+       35.85984024926067
+      ],
+      "distilled s2 - aligned s1": [
+       22.775705165084478,
+       11.1794922659187,
+       35.38863807279713
+      ],
+      "distilled s2 - aligned s2": [
+       23.61052861993084,
+       13.01146210201986,
+       35.134735095719456
+      ]
+     },
+     "pairs_above_zero": 16,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      16.743392832595674,
+      8.741619549999761,
+      25.604562714411355
+     ],
+     "edit_minus_release_pooled": [
+      11.943838837541897,
+      3.7703847791736798,
+      20.81182571354223
+     ],
+     "edit_minus_distilled_pooled": [
+      -4.799553995053779,
+      -14.53239719673764,
+      4.8985931363607245
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      8.070219804221173,
+      -2.474644842928711,
+      19.026024521992838
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -3.362654990070736,
+       -13.762499077618013,
+       7.23717849281216
+      ],
+      "distilled s1": [
+       -1.9945266423903625,
+       -13.35301987710918,
+       9.591922564028549
+      ],
+      "distilled s2": [
+       -9.041480352700235,
+       -20.133473674513535,
+       1.738254949304368
+      ],
+      "release s0": [
+       12.345383188990684,
+       3.181962584133862,
+       22.238892526617416
+      ],
+      "release s1": [
+       8.070219804221173,
+       -2.474644842928711,
+       19.026024521992838
+      ],
+      "release s2": [
+       8.645258411271447,
+       -1.3170455837214299,
+       18.7886220167755
+      ],
+      "release s3": [
+       14.298898541153227,
+       3.4788629624008,
+       25.702582336837995
+      ],
+      "aligned s1": [
+       13.734224812384241,
+       3.7018779916791353,
+       24.3259563912178
+      ],
+      "aligned s2": [
+       14.569048267230606,
+       5.782935231422139,
+       24.089452180209697
+      ]
+     }
+    }
+   },
+   "k_correct": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s0 - release s1": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s0 - release s2": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s0 - release s3": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s0 - aligned s1": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s0 - aligned s2": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s1 - release s0": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s1 - release s1": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s1 - release s2": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s1 - release s3": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s1 - aligned s1": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s1 - aligned s2": [
+       3.0,
+       0.0,
+       7.0
+      ],
+      "distilled s2 - release s0": [
+       1.0,
+       0.0,
+       3.0
+      ],
+      "distilled s2 - release s1": [
+       1.0,
+       0.0,
+       3.0
+      ],
+      "distilled s2 - release s2": [
+       1.0,
+       0.0,
+       3.0
+      ],
+      "distilled s2 - release s3": [
+       1.0,
+       0.0,
+       3.0
+      ],
+      "distilled s2 - aligned s1": [
+       1.0,
+       0.0,
+       3.0
+      ],
+      "distilled s2 - aligned s2": [
+       1.0,
+       0.0,
+       3.0
+      ]
+     },
+     "pairs_above_zero": 0,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      2.333333333333333,
+      0.3333333333333333,
+      5.0
+     ],
+     "edit_minus_release_pooled": [
+      2.0,
+      0.0,
+      5.0
+     ],
+     "edit_minus_distilled_pooled": [
+      -0.33333333333333326,
+      -2.333333333333333,
+      2.3333333333333335
+     ],
+     "release_top": "release s0",
+     "edit_minus_release_top": [
+      2.0,
+      0.0,
+      5.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -1.0,
+       -5.0,
+       2.0
+      ],
+      "distilled s1": [
+       -1.0,
+       -5.0,
+       2.0
+      ],
+      "distilled s2": [
+       1.0,
+       0.0,
+       3.0
+      ],
+      "release s0": [
+       2.0,
+       0.0,
+       5.0
+      ],
+      "release s1": [
+       2.0,
+       0.0,
+       5.0
+      ],
+      "release s2": [
+       2.0,
+       0.0,
+       5.0
+      ],
+      "release s3": [
+       2.0,
+       0.0,
+       5.0
+      ],
+      "aligned s1": [
+       2.0,
+       0.0,
+       5.0
+      ],
+      "aligned s2": [
+       2.0,
+       0.0,
+       5.0
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       17.0,
+       8.0,
+       26.0
+      ],
+      "distilled s0 - release s1": [
+       11.0,
+       2.0,
+       21.0
+      ],
+      "distilled s0 - release s2": [
+       17.0,
+       10.0,
+       26.0
+      ],
+      "distilled s0 - release s3": [
+       15.0,
+       6.0,
+       25.0
+      ],
+      "distilled s0 - aligned s1": [
+       18.0,
+       10.0,
+       27.0
+      ],
+      "distilled s0 - aligned s2": [
+       19.0,
+       11.0,
+       28.0
+      ],
+      "distilled s1 - release s0": [
+       13.0,
+       5.0,
+       21.0
+      ],
+      "distilled s1 - release s1": [
+       7.0,
+       -1.0,
+       15.0
+      ],
+      "distilled s1 - release s2": [
+       13.0,
+       7.0,
+       21.0
+      ],
+      "distilled s1 - release s3": [
+       11.0,
+       3.0,
+       20.0
+      ],
+      "distilled s1 - aligned s1": [
+       14.0,
+       7.0,
+       22.0
+      ],
+      "distilled s1 - aligned s2": [
+       15.0,
+       8.0,
+       23.0
+      ],
+      "distilled s2 - release s0": [
+       16.0,
+       8.0,
+       25.0
+      ],
+      "distilled s2 - release s1": [
+       10.0,
+       2.0,
+       19.0
+      ],
+      "distilled s2 - release s2": [
+       16.0,
+       9.0,
+       24.0
+      ],
+      "distilled s2 - release s3": [
+       14.0,
+       6.0,
+       23.0
+      ],
+      "distilled s2 - aligned s1": [
+       17.0,
+       10.0,
+       25.0
+      ],
+      "distilled s2 - aligned s2": [
+       18.0,
+       10.0,
+       27.0
+      ]
+     },
+     "pairs_above_zero": 17,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      14.5,
+      8.166666666666666,
+      21.833333333333332
+     ],
+     "edit_minus_release_pooled": [
+      21.166666666666668,
+      12.5,
+      31.0
+     ],
+     "edit_minus_distilled_pooled": [
+      6.666666666666668,
+      -1.3333333333333328,
+      15.333333333333334
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      16.0,
+      7.0,
+      26.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       5.0,
+       -4.0,
+       14.0
+      ],
+      "distilled s1": [
+       9.0,
+       0.0,
+       18.0
+      ],
+      "distilled s2": [
+       6.0,
+       -3.0,
+       15.0
+      ],
+      "release s0": [
+       22.0,
+       13.0,
+       32.0
+      ],
+      "release s1": [
+       16.0,
+       7.0,
+       26.0
+      ],
+      "release s2": [
+       22.0,
+       13.0,
+       32.0
+      ],
+      "release s3": [
+       20.0,
+       10.0,
+       31.0
+      ],
+      "aligned s1": [
+       23.0,
+       14.0,
+       33.0
+      ],
+      "aligned s2": [
+       24.0,
+       15.0,
+       34.0
+      ]
+     }
+    }
+   },
+   "loose": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       17.083519125006504,
+       2.4425466406249954,
+       32.06192874023437
+      ],
+      "distilled s0 - release s1": [
+       23.525622881003745,
+       8.607840574988561,
+       39.13805368740383
+      ],
+      "distilled s0 - release s2": [
+       22.217399999999994,
+       6.911967499999995,
+       38.07473499999999
+      ],
+      "distilled s0 - release s3": [
+       23.500019756003745,
+       8.086223443118838,
+       39.32673621240955
+      ],
+      "distilled s0 - aligned s1": [
+       24.247363115378747,
+       8.281630574988565,
+       40.63672465287303
+      ],
+      "distilled s0 - aligned s2": [
+       12.094959765624994,
+       -3.6782402343750045,
+       28.427877314453106
+      ],
+      "distilled s1 - release s0": [
+       13.010619125006503,
+       -3.3040669054560636,
+       29.33641067227846
+      ],
+      "distilled s1 - release s1": [
+       19.452722881003748,
+       5.294778271484368,
+       34.45803206616571
+      ],
+      "distilled s1 - release s2": [
+       18.144499999999994,
+       2.5184124999999953,
+       34.42814499999998
+      ],
+      "distilled s1 - release s3": [
+       19.427119756003748,
+       3.513530986761254,
+       35.76593828554115
+      ],
+      "distilled s1 - aligned s1": [
+       20.17446311537875,
+       3.926288074988562,
+       36.91537311537875
+      ],
+      "distilled s1 - aligned s2": [
+       8.022059765624995,
+       -8.15700350585938,
+       24.739571542968744
+      ],
+      "distilled s2 - release s0": [
+       16.094359359381503,
+       0.8776514683660406,
+       31.341173280859532
+      ],
+      "distilled s2 - release s1": [
+       22.536463115378748,
+       7.956162499999993,
+       37.88308311537873
+      ],
+      "distilled s2 - release s2": [
+       21.228240234374997,
+       6.939117499999995,
+       36.29226095703123
+      ],
+      "distilled s2 - release s3": [
+       22.510859990378748,
+       7.324306577884465,
+       38.325793521388206
+      ],
+      "distilled s2 - aligned s1": [
+       23.25820334975375,
+       7.986001621238123,
+       38.95305830640009
+      ],
+      "distilled s2 - aligned s2": [
+       11.105799999999995,
+       -4.339792500000006,
+       26.732524999999992
+      ]
+     },
+     "pairs_above_zero": 14,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      18.757460851961298,
+      9.093764826436521,
+      28.870903434244788
+     ],
+     "edit_minus_release_pooled": [
+      4.663514107169627,
+      -8.774921423563482,
+      18.58151860144474
+     ],
+     "edit_minus_distilled_pooled": [
+      -14.093946744791669,
+      -28.469451806640627,
+      0.25708192382811806
+     ],
+     "release_top": "aligned s2",
+     "edit_minus_release_top": [
+      -3.686340234375007,
+      -20.21098922851563,
+      12.749420488281244
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -15.781299999999998,
+       -32.63549999999999,
+       0.7831224999999733
+      ],
+      "distilled s1": [
+       -11.7084,
+       -28.292907500000002,
+       4.510300000000002
+      ],
+      "distilled s2": [
+       -14.792140234375,
+       -32.010840234374996,
+       2.2810307714843723
+      ],
+      "release s0": [
+       1.3022191250065034,
+       -15.34061620117188,
+       18.141084583990875
+      ],
+      "release s1": [
+       7.744322881003747,
+       -7.307294578606069,
+       23.19829941849803
+      ],
+      "release s2": [
+       6.436099999999995,
+       -8.421045000000005,
+       21.587697499999976
+      ],
+      "release s3": [
+       7.718719756003748,
+       -8.340717582127407,
+       23.86674249999999
+      ],
+      "aligned s1": [
+       8.466063115378748,
+       -7.7608068846212515,
+       24.43062903749427
+      ],
+      "aligned s2": [
+       -3.686340234375007,
+       -20.21098922851563,
+       12.749420488281244
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       25.905025105723677,
+       12.09873609424557,
+       39.875438781123705
+      ],
+      "distilled s0 - release s1": [
+       21.55297635425591,
+       6.544578321056563,
+       37.04427618376041
+      ],
+      "distilled s0 - release s2": [
+       26.17931403948906,
+       11.662213257298124,
+       40.98716598957181
+      ],
+      "distilled s0 - release s3": [
+       37.27209908992563,
+       21.074259639918406,
+       54.28678109064122
+      ],
+      "distilled s0 - aligned s1": [
+       24.55007211587739,
+       9.741092271923147,
+       40.16110694870596
+      ],
+      "distilled s0 - aligned s2": [
+       23.804381914979583,
+       8.885989555218309,
+       38.89579954485375
+      ],
+      "distilled s1 - release s0": [
+       25.91151193208762,
+       11.11975056048964,
+       40.646094891427786
+      ],
+      "distilled s1 - release s1": [
+       21.559463180619854,
+       6.8703067112418825,
+       35.955687261823606
+      ],
+      "distilled s1 - release s2": [
+       26.185800865853004,
+       11.914471336806129,
+       40.56691790321346
+      ],
+      "distilled s1 - release s3": [
+       37.278585916289586,
+       22.18452596632448,
+       53.29430739932868
+      ],
+      "distilled s1 - aligned s1": [
+       24.556558942241335,
+       10.902129166770914,
+       38.93588849704155
+      ],
+      "distilled s1 - aligned s2": [
+       23.810868741343526,
+       10.18320274082549,
+       37.86350170721281
+      ],
+      "distilled s2 - release s0": [
+       22.916203140722725,
+       8.545647576954865,
+       37.02229871335958
+      ],
+      "distilled s2 - release s1": [
+       18.56415438925496,
+       4.565562254075225,
+       33.508239367355756
+      ],
+      "distilled s2 - release s2": [
+       23.19049207448811,
+       9.701522649218031,
+       37.46954886124796
+      ],
+      "distilled s2 - release s3": [
+       34.28327712492469,
+       19.254216371230605,
+       50.23549683898462
+      ],
+      "distilled s2 - aligned s1": [
+       21.56125015087644,
+       7.756731417717763,
+       35.56324033110924
+      ],
+      "distilled s2 - aligned s2": [
+       20.815559949978635,
+       7.1218715786961235,
+       34.727892413577
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      25.549866390496206,
+      15.448840817264498,
+      35.87877005576199
+     ],
+     "edit_minus_release_pooled": [
+      20.77173689048049,
+      9.320466992354302,
+      32.289594783398634
+     ],
+     "edit_minus_distilled_pooled": [
+      -4.778129500015713,
+      -15.807360316496926,
+      5.841329189909771
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      15.780735141361196,
+      2.582856712126019,
+      29.351036864819108
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -5.772241212894714,
+       -17.816301210472183,
+       6.217638299975494
+      ],
+      "distilled s1": [
+       -5.77872803925866,
+       -18.84878559218058,
+       7.25170237229957
+      ],
+      "distilled s2": [
+       -2.783419247893765,
+       -14.844611496379754,
+       9.249683674161167
+      ],
+      "release s0": [
+       20.13278389282896,
+       5.6759862577576925,
+       34.737533249951106
+      ],
+      "release s1": [
+       15.780735141361196,
+       2.582856712126019,
+       29.351036864819108
+      ],
+      "release s2": [
+       20.407072826594348,
+       7.038035988856031,
+       34.1440345397238
+      ],
+      "release s3": [
+       31.499857877030927,
+       16.964533187712597,
+       46.838120347602505
+      ],
+      "aligned s1": [
+       18.777830902982675,
+       5.060728569431848,
+       32.97944433191166
+      ],
+      "aligned s2": [
+       18.032140702084867,
+       3.1978129906689308,
+       33.067272563487265
+      ]
+     }
+    }
+   },
+   "strict": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       8.21786991345471,
+       -1.7616469922372542,
+       18.562632457056505
+      ],
+      "distilled s0 - release s1": [
+       15.13823905015701,
+       4.097699656242441,
+       26.88777652200195
+      ],
+      "distilled s0 - release s2": [
+       9.116948618058244,
+       -1.5718119676663274,
+       20.470991622529336
+      ],
+      "distilled s0 - release s3": [
+       13.508698618058244,
+       2.186727985310991,
+       25.186902730265146
+      ],
+      "distilled s0 - aligned s1": [
+       13.283195701577974,
+       2.4196752523217895,
+       24.91813941976306
+      ],
+      "distilled s0 - aligned s2": [
+       5.246450297542502,
+       -5.620273974146256,
+       16.559222851952896
+      ],
+      "distilled s1 - release s0": [
+       3.1887302718002233,
+       -7.752341607368884,
+       14.241051697390951
+      ],
+      "distilled s1 - release s1": [
+       10.109099408502523,
+       -0.44462087358427654,
+       21.571972762654283
+      ],
+      "distilled s1 - release s2": [
+       4.087808976403757,
+       -6.541141083625855,
+       15.290397278766394
+      ],
+      "distilled s1 - release s3": [
+       8.479558976403757,
+       -2.6044457549703757,
+       20.353159814430597
+      ],
+      "distilled s1 - aligned s1": [
+       8.254056059923485,
+       -3.551170498516232,
+       20.37049168464995
+      ],
+      "distilled s1 - aligned s2": [
+       0.2173106558880138,
+       -11.344080600230944,
+       12.248189942890221
+      ],
+      "distilled s2 - release s0": [
+       1.8998990179830586,
+       -8.209714866511968,
+       12.280542716303398
+      ],
+      "distilled s2 - release s1": [
+       8.820268154685358,
+       -1.816541302002957,
+       20.085333550240044
+      ],
+      "distilled s2 - release s2": [
+       2.798977722586593,
+       -7.421975507665142,
+       13.458878307077327
+      ],
+      "distilled s2 - release s3": [
+       7.190727722586593,
+       -3.974178821828916,
+       18.69945161931209
+      ],
+      "distilled s2 - aligned s1": [
+       6.96522480610632,
+       -3.2448736131527185,
+       17.367890078626633
+      ],
+      "distilled s2 - aligned s2": [
+       -1.071520597929151,
+       -12.524719977785074,
+       10.271004867829259
+      ]
+     },
+     "pairs_above_zero": 3,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      6.969530187432735,
+      0.03241107856648301,
+      14.541299170501963
+     ],
+     "edit_minus_release_pooled": [
+      -9.044143051347216,
+      -19.28591495149282,
+      1.912387410715732
+     ],
+     "edit_minus_distilled_pooled": [
+      -16.013673238779948,
+      -27.673929657169552,
+      -4.347467976720078
+     ],
+     "release_top": "aligned s2",
+     "edit_minus_release_top": [
+      -14.549593120279495,
+      -26.88583975639833,
+      -1.8445937526026002
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -19.796043417821995,
+       -33.85216474457871,
+       -6.167956024204058
+      ],
+      "distilled s1": [
+       -14.76690377616751,
+       -27.967009010542508,
+       -1.599597204950395
+      ],
+      "distilled s2": [
+       -13.478072522350345,
+       -26.631274800396334,
+       -0.05829979433394399
+      ],
+      "release s0": [
+       -11.578173504367285,
+       -22.436608271094542,
+       -0.4013328500404744
+      ],
+      "release s1": [
+       -4.657804367664986,
+       -16.481493956594836,
+       7.789239078706089
+      ],
+      "release s2": [
+       -10.67909479976375,
+       -22.29572754705837,
+       1.5478996595412307
+      ],
+      "release s3": [
+       -6.2873447997637495,
+       -18.099694395064102,
+       5.9634668958380965
+      ],
+      "aligned s1": [
+       -6.512847716244024,
+       -18.102550908757816,
+       5.634834624981585
+      ],
+      "aligned s2": [
+       -14.549593120279495,
+       -26.88583975639833,
+       -1.8445937526026002
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       0.5729709841281156,
+       -13.586737214518175,
+       14.508640475540163
+      ],
+      "distilled s0 - release s1": [
+       1.1251387657776544,
+       -13.640761624791628,
+       15.902711583704194
+      ],
+      "distilled s0 - release s2": [
+       2.063884826148681,
+       -12.956102751127583,
+       17.374296319642028
+      ],
+      "distilled s0 - release s3": [
+       7.000957149766095,
+       -7.711156149349668,
+       21.764143737372432
+      ],
+      "distilled s0 - aligned s1": [
+       2.984996339914579,
+       -12.570169041889127,
+       18.69632352586108
+      ],
+      "distilled s0 - aligned s2": [
+       -0.2298467344058608,
+       -15.288394259756137,
+       14.811265635822638
+      ],
+      "distilled s1 - release s0": [
+       -12.34465689800977,
+       -27.331176418985905,
+       2.3034779980566777
+      ],
+      "distilled s1 - release s1": [
+       -11.792489116360233,
+       -27.611367963924955,
+       3.457555418574426
+      ],
+      "distilled s1 - release s2": [
+       -10.853743055989206,
+       -25.25756014174142,
+       3.720752030341509
+      ],
+      "distilled s1 - release s3": [
+       -5.916670732371792,
+       -21.12773605661566,
+       9.12252156842584
+      ],
+      "distilled s1 - aligned s1": [
+       -9.932631542223305,
+       -25.582270437892326,
+       5.7290680337172555
+      ],
+      "distilled s1 - aligned s2": [
+       -13.147474616543747,
+       -27.355690836259758,
+       1.201542275427532
+      ],
+      "distilled s2 - release s0": [
+       -13.946159969229686,
+       -28.124183162159188,
+       -0.008510737485021605
+      ],
+      "distilled s2 - release s1": [
+       -13.393992187580146,
+       -28.276407018664216,
+       1.5798405211373612
+      ],
+      "distilled s2 - release s2": [
+       -12.45524612720912,
+       -27.417972063598295,
+       2.533658707999138
+      ],
+      "distilled s2 - release s3": [
+       -7.518173803591707,
+       -21.819219818658613,
+       6.72188303911571
+      ],
+      "distilled s2 - aligned s1": [
+       -11.534134613443221,
+       -26.511885899759097,
+       3.414974671246605
+      ],
+      "distilled s2 - aligned s2": [
+       -14.748977687763661,
+       -29.92203713191491,
+       0.3715689701576997
+      ]
+     },
+     "pairs_above_zero": 0,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      -6.892569389943686,
+      -16.518733663699322,
+      2.8171870293224712
+     ],
+     "edit_minus_release_pooled": [
+      -19.82909970510441,
+      -31.69403632830024,
+      -8.429806916262557
+     ],
+     "edit_minus_distilled_pooled": [
+      -12.936530315160724,
+      -26.351919005445367,
+      -0.006038631656994672
+     ],
+     "release_top": "aligned s2",
+     "edit_minus_release_top": [
+      -22.31196332806515,
+      -37.34043826362147,
+      -7.887455834138899
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       -22.082116593659286,
+       -37.76960817910254,
+       -6.839595678630492
+      ],
+      "distilled s1": [
+       -9.164488711521402,
+       -24.959146124841947,
+       5.9431602084015696
+      ],
+      "distilled s2": [
+       -7.562985640301486,
+       -22.41018825916919,
+       7.202912739778365
+      ],
+      "release s0": [
+       -21.509145609531174,
+       -35.07383078453372,
+       -8.398750338750844
+      ],
+      "release s1": [
+       -20.956977827881637,
+       -35.94404452989314,
+       -6.228417093585728
+      ],
+      "release s2": [
+       -20.018231767510606,
+       -35.23940974398411,
+       -5.1291319247338425
+      ],
+      "release s3": [
+       -15.081159443893197,
+       -28.51408494196544,
+       -2.2320453747929827
+      ],
+      "aligned s1": [
+       -19.09712025374471,
+       -34.02384079613102,
+       -4.5852967474046995
+      ],
+      "aligned s2": [
+       -22.31196332806515,
+       -37.34043826362147,
+       -7.887455834138899
+      ]
+     }
+    }
+   },
+   "strict_raw": {
+    "samples=4": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       25.0,
+       14.0,
+       37.0
+      ],
+      "distilled s0 - release s1": [
+       26.0,
+       15.0,
+       38.024999999999636
+      ],
+      "distilled s0 - release s2": [
+       23.0,
+       11.0,
+       35.0
+      ],
+      "distilled s0 - release s3": [
+       29.0,
+       17.0,
+       42.0
+      ],
+      "distilled s0 - aligned s1": [
+       28.0,
+       16.0,
+       41.0
+      ],
+      "distilled s0 - aligned s2": [
+       18.0,
+       6.0,
+       30.0
+      ],
+      "distilled s1 - release s0": [
+       21.0,
+       9.0,
+       33.0
+      ],
+      "distilled s1 - release s1": [
+       22.0,
+       11.0,
+       34.0
+      ],
+      "distilled s1 - release s2": [
+       19.0,
+       8.0,
+       31.0
+      ],
+      "distilled s1 - release s3": [
+       25.0,
+       13.0,
+       38.0
+      ],
+      "distilled s1 - aligned s1": [
+       24.0,
+       12.0,
+       37.0
+      ],
+      "distilled s1 - aligned s2": [
+       14.0,
+       2.0,
+       27.0
+      ],
+      "distilled s2 - release s0": [
+       20.0,
+       9.0,
+       31.0
+      ],
+      "distilled s2 - release s1": [
+       21.0,
+       10.0,
+       33.0
+      ],
+      "distilled s2 - release s2": [
+       18.0,
+       7.0,
+       30.0
+      ],
+      "distilled s2 - release s3": [
+       24.0,
+       12.0,
+       36.0
+      ],
+      "distilled s2 - aligned s1": [
+       23.0,
+       12.0,
+       35.0
+      ],
+      "distilled s2 - aligned s2": [
+       13.0,
+       1.0,
+       25.0
+      ]
+     },
+     "pairs_above_zero": 18,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      21.833333333333336,
+      14.166666666666666,
+      30.5
+     ],
+     "edit_minus_release_pooled": [
+      24.833333333333336,
+      14.166666666666668,
+      36.333333333333336
+     ],
+     "edit_minus_distilled_pooled": [
+      3.000000000000002,
+      -8.999999999999998,
+      15.333333333333336
+     ],
+     "release_top": "aligned s2",
+     "edit_minus_release_top": [
+      18.0,
+      5.0,
+      31.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       0.0,
+       -14.0,
+       14.0
+      ],
+      "distilled s1": [
+       4.0,
+       -9.0,
+       18.0
+      ],
+      "distilled s2": [
+       5.0,
+       -8.0,
+       19.0
+      ],
+      "release s0": [
+       25.0,
+       14.0,
+       37.0
+      ],
+      "release s1": [
+       26.0,
+       14.0,
+       39.0
+      ],
+      "release s2": [
+       23.0,
+       11.0,
+       36.0
+      ],
+      "release s3": [
+       29.0,
+       17.0,
+       42.0
+      ],
+      "aligned s1": [
+       28.0,
+       16.0,
+       41.0
+      ],
+      "aligned s2": [
+       18.0,
+       5.0,
+       31.0
+      ]
+     }
+    },
+    "samples=32": {
+     "pairs": {
+      "distilled s0 - release s0": [
+       48.0,
+       33.0,
+       63.0
+      ],
+      "distilled s0 - release s1": [
+       25.0,
+       10.0,
+       41.0
+      ],
+      "distilled s0 - release s2": [
+       39.0,
+       23.0,
+       56.0
+      ],
+      "distilled s0 - release s3": [
+       54.0,
+       38.0,
+       71.0
+      ],
+      "distilled s0 - aligned s1": [
+       41.0,
+       25.0,
+       58.0
+      ],
+      "distilled s0 - aligned s2": [
+       37.0,
+       21.0,
+       53.0
+      ],
+      "distilled s1 - release s0": [
+       38.0,
+       23.0,
+       54.0
+      ],
+      "distilled s1 - release s1": [
+       15.0,
+       -1.0,
+       31.024999999999636
+      ],
+      "distilled s1 - release s2": [
+       29.0,
+       13.0,
+       45.0
+      ],
+      "distilled s1 - release s3": [
+       44.0,
+       28.0,
+       61.0
+      ],
+      "distilled s1 - aligned s1": [
+       31.0,
+       15.0,
+       48.0
+      ],
+      "distilled s1 - aligned s2": [
+       27.0,
+       12.0,
+       43.0
+      ],
+      "distilled s2 - release s0": [
+       41.0,
+       26.0,
+       56.0
+      ],
+      "distilled s2 - release s1": [
+       18.0,
+       3.0,
+       34.0
+      ],
+      "distilled s2 - release s2": [
+       32.0,
+       16.0,
+       48.0
+      ],
+      "distilled s2 - release s3": [
+       47.0,
+       31.0,
+       63.0
+      ],
+      "distilled s2 - aligned s1": [
+       34.0,
+       19.0,
+       50.0
+      ],
+      "distilled s2 - aligned s2": [
+       30.0,
+       14.0,
+       46.0
+      ]
+     },
+     "pairs_above_zero": 17,
+     "pairs_n": 18,
+     "distilled_pooled_minus_release_pooled": [
+      35.0,
+      24.166666666666664,
+      46.33333333333333
+     ],
+     "edit_minus_release_pooled": [
+      69.66666666666669,
+      54.833333333333336,
+      85.33333333333333
+     ],
+     "edit_minus_distilled_pooled": [
+      34.66666666666667,
+      20.666666666666668,
+      49.333333333333336
+     ],
+     "release_top": "release s1",
+     "edit_minus_release_top": [
+      54.0,
+      37.0,
+      72.0
+     ],
+     "edit_minus_each": {
+      "distilled s0": [
+       29.0,
+       14.0,
+       45.0
+      ],
+      "distilled s1": [
+       39.0,
+       22.0,
+       56.0
+      ],
+      "distilled s2": [
+       36.0,
+       20.0,
+       53.0
+      ],
+      "release s0": [
+       77.0,
+       60.0,
+       94.0
+      ],
+      "release s1": [
+       54.0,
+       37.0,
+       72.0
+      ],
+      "release s2": [
+       68.0,
+       50.0,
+       86.0
+      ],
+      "release s3": [
+       83.0,
+       66.0,
+       101.0
+      ],
+      "aligned s1": [
+       70.0,
+       53.0,
+       88.0
+      ],
+      "aligned s2": [
+       66.0,
+       49.0,
+       84.0
+      ]
+     }
+    }
+   }
+  },
+  "reading": {
+   "binomial_own": {
+    "every_pair": "does not decide",
+    "pooled": "adds",
+    "edit_minus_release_upper_share_of_distilled": 1.24298736353042
+   },
+   "k_correct": {
+    "every_pair": "does not decide",
+    "pooled": "adds",
+    "edit_minus_release_upper_share_of_distilled": 2.1379310344827585
+   },
+   "loose": {
+    "every_pair": "adds",
+    "pooled": "adds",
+    "edit_minus_release_upper_share_of_distilled": 1.2637872265120498
+   },
+   "strict": {
+    "every_pair": "does not decide",
+    "pooled": "does not decide",
+    "edit_minus_release_upper_share_of_distilled": null
+   },
+   "strict_raw": {
+    "every_pair": "does not decide",
+    "pooled": "adds",
+    "edit_minus_release_upper_share_of_distilled": 2.438095238095238
+   }
+  },
+  "reference": {
+   "solved_strict": 66.0,
+   "solved_chance_corrected": -18.426340806508314,
+   "protocol_samples_4_7_solved": 0.0
+  }
+ }
+}

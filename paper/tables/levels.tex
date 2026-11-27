@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+MATH level & 1 & 2 & 3 & 4 & 5 \\
+\midrule
+Problems & 43 & 90 & 105 & 128 & 134 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Cut (\%)}} \\
+Base & 73 & 88 & 94 & 96 & 99 \\
+Loop stop & 30 & 43 & 60 & 74 & 89 \\
+Agent's edit & 9 & 16 & 23 & 38 & 47 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Finished answers right (\%)}} \\
+Base & 98 & 98 & 100 & 100 & 100 \\
+Loop stop & 98 & 98 & 99 & 97 & 95 \\
+Agent's edit & 94 & 88 & 79 & 73 & 46 \\
+\bottomrule
+\end{tabular}
+\caption{MATH-500 by difficulty level (Qwen3.5-0.8B, 4 samples per problem). The edit finishes far more hard problems,
+and those answers are the ones that are often wrong.}
+\label{tab:levels}
+\end{table}

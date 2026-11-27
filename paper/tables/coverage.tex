@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Settings of the unedited model & MATH-500 (426; 747) & GSM8K (934; 2138) & MedQA (46; 61) \\
+\midrule
+Thinking off, full budget & 91.6 [88.2, 94.5] & 90.1 [87.9, 92.1] & -- \\
+Thinking off, 8k & 90.2 [86.9, 93.2] & 89.1 [86.9, 91.3] & 78.7 [62.7, 91.8] \\
+End-of-thinking bias & 80.7 [76.0, 85.1] & 92.1 [90.2, 93.8] & -- \\
+Budget forcing & 71.4 [65.8, 76.6] & 83.6 [80.9, 86.0] & 41.0 [19.6, 60.0] \\
+Loop stop & 70.4 [64.8, 75.8] & 82.2 [79.4, 84.8] & 26.2 [8.5, 45.2] \\
+Repetition penalty & 53.5 [47.0, 59.8] & 75.5 [72.3, 78.6] & -- \\
+$T = 1.0$ & 38.0 [31.5, 44.4] & 55.9 [52.1, 59.7] & 83.6 [70.0, 93.8] \\
+Prompt only & 13.1 [8.5, 18.0] & 25.1 [21.6, 28.7] & 37.7 [17.5, 56.9] \\
+Thinking off, both ($k=8$) & 96.3 [94.1, 98.0] & 93.7 [91.9, 95.3] & 78.7 [62.7, 91.8] \\
+Thinking on, all & 88.0 [84.3, 91.2] & 97.0 [95.9, 97.9] & 90.2 [78.7, 98.5] \\
+All settings & 97.7 [96.3, 98.9] & 99.3 [98.8, 99.6] & 96.7 [88.9, 100.0] \\
+\bottomrule
+\end{tabular}
+\caption{Share of the agent's edit's correct answers on always-looping problems whose problem the unedited model solves
+under the given settings (\%, 95\% intervals; four samples per setting). In parentheses: always-looping problems, and
+the edit's correct answers on them. The mathematics sets have the eight fixes (the decoding reach, $k = 32$) and the protocol itself, which
+finishes none of these problems (thinking on, all: seven settings, $k = 28$; all settings: nine, $k = 36$); MedQA has six
+(thinking on, all: $k = 20$; all settings: $k = 24$). On MedQA, uniform guesses among the options would be covered 92.9\% of the time (chance-corrected: 53.6\% [$-$66.5, 100.0]).}
+\label{tab:coverage}
+\end{table*}

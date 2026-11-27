@@ -1,0 +1,528 @@
+{
+ "MATH-500": {
+  "beyond_reach_problems": 101,
+  "references_solved": {
+   "strict": {
+    "sampled again": 24.0,
+    "thinking off": 55.0
+   },
+   "loose": {
+    "sampled again": 24.0,
+    "thinking off": 55.0
+   }
+  },
+  "measures": {
+   "strict": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       1.0,
+       -9.0,
+       11.0
+      ],
+      "thinking off": [
+       -21.0,
+       -33.0,
+       -9.0
+      ],
+      "own-answer pooled": [
+       6.166666666666668,
+       -1.8333333333333321,
+       14.50416666666661
+      ]
+     },
+     "reading": "below",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 14.294063564432818,
+      "thinking off": 17.152876277319383,
+      "own-answer pooled": 11.676463174196016
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       12.666666666666666,
+       4.333333333333332,
+       21.333333333333332
+      ],
+      "thinking off": [
+       -6.333333333333334,
+       -16.333333333333336,
+       3.666666666666665
+      ],
+      "own-answer pooled": [
+       19.166666666666664,
+       11.666666666666664,
+       27.33333333333333
+      ]
+     },
+     "reading": "bound",
+     "bound": 3.666666666666665,
+     "detectable_at_80": {
+      "sampled again": 12.149954029767894,
+      "thinking off": 14.294063564432818,
+      "own-answer pooled": 11.197016458805706
+     }
+    }
+   },
+   "loose": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       2.0,
+       -8.0,
+       12.0
+      ],
+      "thinking off": [
+       -19.0,
+       -31.0,
+       -8.0
+      ],
+      "own-answer pooled": [
+       8.166666666666668,
+       0.16666666666666696,
+       16.833333333333336
+      ]
+     },
+     "reading": "below",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 14.294063564432818,
+      "thinking off": 16.43817309909774,
+      "own-answer pooled": 11.911719637027348
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       12.666666666666666,
+       4.333333333333332,
+       21.333333333333332
+      ],
+      "thinking off": [
+       -6.333333333333334,
+       -16.333333333333336,
+       3.666666666666665
+      ],
+      "own-answer pooled": [
+       19.166666666666664,
+       11.666666666666664,
+       27.33333333333333
+      ]
+     },
+     "reading": "bound",
+     "bound": 3.666666666666665,
+     "detectable_at_80": {
+      "sampled again": 12.149954029767894,
+      "thinking off": 14.294063564432818,
+      "own-answer pooled": 11.197016458805706
+     }
+    }
+   }
+  },
+  "paired_counts_edit_vs_own_answer": {
+   "problems": 101,
+   "edit_solved": 36,
+   "runs": {
+    "release s0": {
+     "edit_only": 13,
+     "run_only": 7,
+     "both": 23
+    },
+    "release s1": {
+     "edit_only": 13,
+     "run_only": 8,
+     "both": 23
+    },
+    "release s2": {
+     "edit_only": 14,
+     "run_only": 9,
+     "both": 22
+    },
+    "release s3": {
+     "edit_only": 19,
+     "run_only": 11,
+     "both": 17
+    },
+    "aligned s1": {
+     "edit_only": 18,
+     "run_only": 10,
+     "both": 18
+    },
+    "aligned s2": {
+     "edit_only": 15,
+     "run_only": 10,
+     "both": 21
+    }
+   },
+   "mean": {
+    "edit_only": 15.333333333333334,
+    "run_only": 9.166666666666666,
+    "both": 20.666666666666668
+   }
+  }
+ },
+ "GSM8K": {
+  "beyond_reach_problems": 101,
+  "references_solved": {
+   "strict": {
+    "sampled again": 28.0,
+    "thinking off": 59.0
+   },
+   "loose": {
+    "sampled again": 28.0,
+    "thinking off": 59.0
+   }
+  },
+  "measures": {
+   "strict": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       -2.0,
+       -10.0,
+       6.0
+      ],
+      "thinking off": [
+       -18.0,
+       -30.0,
+       -7.0
+      ],
+      "own-answer pooled": [
+       -8.5,
+       -15.666666666666666,
+       -1.4999999999999996
+      ]
+     },
+     "reading": "below",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 11.435250851546254,
+      "thinking off": 16.43817309909774,
+      "own-answer pooled": 10.124961691473246
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       28.333333333333332,
+       18.666666666666664,
+       38.666666666666664
+      ],
+      "thinking off": [
+       12.999999999999996,
+       3.3333333333333317,
+       23.0
+      ],
+      "own-answer pooled": [
+       22.833333333333336,
+       15.5,
+       30.666666666666668
+      ]
+     },
+     "reading": "adds",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 14.294063564432818,
+      "thinking off": 14.05582917169227,
+      "own-answer pooled": 10.839664869694886
+     }
+    }
+   },
+   "loose": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       -2.0,
+       -10.0,
+       6.0
+      ],
+      "thinking off": [
+       -18.0,
+       -30.0,
+       -7.0
+      ],
+      "own-answer pooled": [
+       -8.5,
+       -15.666666666666666,
+       -1.4999999999999996
+      ]
+     },
+     "reading": "below",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 11.435250851546254,
+      "thinking off": 16.43817309909774,
+      "own-answer pooled": 10.124961691473246
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       28.666666666666664,
+       19.0,
+       39.0
+      ],
+      "thinking off": [
+       12.999999999999996,
+       3.3333333333333317,
+       23.0
+      ],
+      "own-answer pooled": [
+       22.833333333333336,
+       15.5,
+       30.666666666666668
+      ]
+     },
+     "reading": "adds",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 14.294063564432818,
+      "thinking off": 14.05582917169227,
+      "own-answer pooled": 10.839664869694886
+     }
+    }
+   }
+  }
+ },
+ "MMLU-Pro math": {
+  "beyond_reach_problems": 185,
+  "references_solved": {
+   "strict": {
+    "sampled again": -18.426340806508314,
+    "thinking off": -22.45816308281332
+   },
+   "loose": {
+    "sampled again": -39.100128275258854,
+    "thinking off": -19.65504019283186
+   },
+   "k_correct": {
+    "sampled again": 0.0,
+    "thinking off": 14.0
+   },
+   "binomial_own": {
+    "sampled again": 4.9634219707973015,
+    "thinking off": 13.489809421690726
+   }
+  },
+  "measures": {
+   "strict": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       5.197819999999999,
+       -10.797174250000001,
+       20.5517
+      ],
+      "thinking off": [
+       -5.947104000039442,
+       -19.99001680980544,
+       7.880355053114784
+      ],
+      "own-answer pooled": [
+       -19.82909970510441,
+       -31.69403632830024,
+       -8.429806916262557
+      ]
+     },
+     "reading": "bound",
+     "bound": 7.880355053114784,
+     "detectable_at_80": {
+      "sampled again": 22.40514006014556,
+      "thinking off": 19.919043348648074,
+      "own-answer pooled": 16.627018699660706
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       19.510820359486956,
+       6.805458400501982,
+       32.3617465035739
+      ],
+      "thinking off": [
+       8.89003674026261,
+       -4.9492474753678115,
+       23.29462103081199
+      ],
+      "own-answer pooled": [
+       -6.892569389943686,
+       -16.518733663699322,
+       2.8171870293224712
+      ]
+     },
+     "reading": "bound",
+     "bound": 23.29462103081199,
+     "detectable_at_80": {
+      "sampled again": 18.26516033081341,
+      "thinking off": 20.18598258664081,
+      "own-answer pooled": 13.819443973144267
+     }
+    }
+   },
+   "loose": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       17.37222293354017,
+       1.918276979666721,
+       32.80723938641875
+      ],
+      "thinking off": [
+       -10.37856081186274,
+       -23.135793210749373,
+       1.7957361543724835
+      ],
+      "own-answer pooled": [
+       20.77173689048049,
+       9.320466992354302,
+       32.289594783398634
+      ]
+     },
+     "reading": "bound",
+     "bound": 1.7957361543724835,
+     "detectable_at_80": {
+      "sampled again": 22.07643960407446,
+      "thinking off": 17.818643275178758,
+      "own-answer pooled": 16.4161086332384
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       26.684437011462453,
+       14.37775691468987,
+       39.63042131113431
+      ],
+      "thinking off": [
+       -3.809459699330991,
+       -14.138098648741487,
+       6.860252288986238
+      ],
+      "own-answer pooled": [
+       25.549866390496206,
+       15.448840817264498,
+       35.87877005576199
+      ]
+     },
+     "reading": "bound",
+     "bound": 6.860252288986238,
+     "detectable_at_80": {
+      "sampled again": 18.048159502703317,
+      "thinking off": 15.007588152607376,
+      "own-answer pooled": 14.601335357597383
+     }
+    }
+   },
+   "k_correct": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       8.0,
+       3.0,
+       14.0
+      ],
+      "thinking off": [
+       3.0,
+       -6.0,
+       13.0
+      ],
+      "own-answer pooled": [
+       21.166666666666668,
+       12.5,
+       31.0
+      ]
+     },
+     "reading": "bound",
+     "bound": 13.0,
+     "detectable_at_80": {
+      "sampled again": 7.861734960438049,
+      "thinking off": 13.579360386211176,
+      "own-answer pooled": 13.222008797100356
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       10.333333333333332,
+       5.333333333333333,
+       16.333333333333332
+      ],
+      "thinking off": [
+       3.333333333333332,
+       -5.666666666666668,
+       12.666666666666664
+      ],
+      "own-answer pooled": [
+       14.5,
+       8.166666666666666,
+       21.833333333333332
+      ]
+     },
+     "reading": "bound",
+     "bound": 12.666666666666664,
+     "detectable_at_80": {
+      "sampled again": 7.861734960438049,
+      "thinking off": 13.10289160073008,
+      "own-answer pooled": 9.767610102362426
+     }
+    }
+   },
+   "binomial_own": {
+    "agent's edit": {
+     "legs": {
+      "sampled again": [
+       3.0325200000000003,
+       -3.980922,
+       10.04738
+      ],
+      "thinking off": [
+       7.532944938226287,
+       -3.2649429630722304,
+       18.448104088509076
+      ],
+      "own-answer pooled": [
+       11.943838837541897,
+       3.7703847791736798,
+       20.81182571354223
+      ]
+     },
+     "reading": "bound",
+     "bound": 10.04738,
+     "detectable_at_80": {
+      "sampled again": 10.026072024453,
+      "thinking off": 15.518383736641187,
+      "own-answer pooled": 12.179571997269571
+     }
+    },
+    "distilled pooled": {
+     "legs": {
+      "sampled again": [
+       13.528942745747043,
+       5.772527513331672,
+       21.89562808697783
+      ],
+      "thinking off": [
+       16.648165847952928,
+       6.082148769234929,
+       27.50346329770975
+      ],
+      "own-answer pooled": [
+       16.743392832595674,
+       8.741619549999761,
+       25.604562714411355
+      ]
+     },
+     "reading": "adds",
+     "bound": null,
+     "detectable_at_80": {
+      "sampled again": 11.52323122277207,
+      "thinking off": 15.309881575186363,
+      "own-answer pooled": 12.051999073775859
+     }
+    }
+   }
+  }
+ }
+}

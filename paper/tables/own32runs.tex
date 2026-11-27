@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+& \multicolumn{2}{c}{GSM8K} & \multicolumn{3}{c}{MMLU-Pro math} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Run & solved & matched$^{m}$ & beyond chance & test$^{b}$ & matched$^{m}$ \\
+\midrule
+Agent's edit & 41 & 26 & $-$27 & 25 & $-$13 \\
+Distilled s0 & 72 & 58 & $-$5 & 28 & 5 \\
+Distilled s1 & 72 & 54 & $-$17 & 27 & $-$3 \\
+Distilled s2 & 73 & 57 & $-$19 & 34 & 1 \\
+Own-answer s0 & 44 & 38 & $-$5 & 13 & $-$3 \\
+Own-answer s1 & 46 & 38 & $-$6 & 17 & $-$9 \\
+Own-answer s2 & 51 & 43 & $-$7 & 16 & $-$5 \\
+Own-answer s3 & 46 & 41 & $-$12 & 11 & $-$8 \\
+Data-aligned s1 & 53 & 46 & $-$8 & 11 & $-$7 \\
+Data-aligned s2 & 57 & 46 & $-$4 & 10 & 0 \\
+\midrule
+Unedited, sampled again$^{u}$ & 28 & -- & $-$18 & 5 & -- \\
+Unedited, thinking off$^{z}$ & 59 & -- & $-$22 & 13 & -- \\
+\bottomrule
+\end{tabular}
+\caption{Each model's own 32 samples on the problems beyond the decoding reach (GSM8K 101, MMLU-Pro math 185; MATH-500: Table~\ref{tab:pass32}). $^{m}$Each model's samples kept up to as many finished ones as the unedited model sampled again finishes on the problem. $^{b}$The binomial test on the model's own finished samples. $^{u,z}$As in Table~\ref{tab:ctrl}.}
+\label{tab:own32runs}
+\end{table*}

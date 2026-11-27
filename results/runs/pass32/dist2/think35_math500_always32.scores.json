@@ -1,0 +1,16 @@
+{
+ "acc": 0.4725645539906103,
+ "cut_share": 0.34242957746478875,
+ "mean_tokens": 18517.26034330986,
+ "n_problems": 426,
+ "samples": 32,
+ "total": 13632,
+ "ok": 6442,
+ "cut": 4668,
+ "no_answer_finished": 10,
+ "missing": 0,
+ "acc_cap4096": 0.15617664319248825,
+ "acc_cap8192": 0.28528462441314556,
+ "acc_cap16384": 0.3907717136150235,
+ "caps_approx_samples": 0
+}

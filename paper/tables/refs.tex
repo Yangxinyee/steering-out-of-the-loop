@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Model $-$ reference & MATH-500 & GSM8K & MMLU-Pro math \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{The unedited model sampled again, solving 24, 28 and $-$18$^{c}$}} \\
+Edit & $+$12 [2, 22] ($+$1 [$-$9, 11]) & $+$13 [4, 23] ($-$2 [$-$10, 6]) & $-$8 [$-$24, 6] ($+$5 [$-$11, 21]) \\
+Edit, cut samples too & $+$14 [4, 24] ($+$2 [$-$8, 12]) & $+$13 [4, 23] ($-$2 [$-$10, 6]) & $+$11 [$-$2, 24] ($+$17 [2, 33]) \\
+Edit, fixed-$k$ count & -- & -- & $+$24 [15, 34] ($+$8 [3, 14]) \\
+Edit, binomial test & -- & -- & $+$20 [9, 31] ($+$3 [$-$4, 10]) \\
+Own-answer, pooled & $+$6 [$-$2, 14] ($+$3 [$-$5, 11]) & $+$22 [14, 30] ($+$14 [7, 22]) & $+$12 [$-$1, 24] ($+$13 [0.3, 25]) \\
+Distilled, pooled & $+$25 [16, 35] ($+$13 [4, 21]) & $+$44 [32, 57] ($+$28 [19, 39]) & $+$5 [$-$9, 18] ($+$20 [7, 32]) \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{The unedited model with thinking off, solving 55, 59 and $-$22$^{c}$}} \\
+Edit & $-$19 [$-$31, $-$8] ($-$21 [$-$33, $-$9]) & $-$18 [$-$30, $-$7] ($-$18 [$-$30, $-$7]) & $-$4 [$-$18, 10] ($-$6 [$-$20, 8]) \\
+Edit, cut samples too & $-$17 [$-$28, $-$6] ($-$19 [$-$31, $-$8]) & $-$18 [$-$30, $-$7] ($-$18 [$-$30, $-$7]) & $-$9 [$-$21, 3] ($-$10 [$-$23, 2]) \\
+Edit, fixed-$k$ count & -- & -- & $+$10 [0, 21] ($+$3 [$-$6, 13]) \\
+Edit, binomial test & -- & -- & $+$12 [1, 23] ($+$8 [$-$3, 18]) \\
+Own-answer, pooled & $-$25 [$-$36, $-$15] ($-$25 [$-$36, $-$15]) & $-$10 [$-$19, 1] ($-$10 [$-$19, 1]) & $+$16 [4, 28] ($+$16 [4, 28]) \\
+Distilled, pooled & $-$6 [$-$16, 4] ($-$6 [$-$16, 4]) & $+$13 [4, 24] ($+$13 [3, 23]) & $+$9 [$-$5, 23] ($+$9 [$-$5, 23]) \\
+\bottomrule
+\end{tabular}
+\caption{The two references on the problems beyond the decoding reach (101, 101 and 185): a model's problems solved minus the reference's, with 32 samples each (95\% paired intervals); in parentheses, each model's samples kept up to as many finished ones as the reference finishes on the problem. Strict counting, MMLU-Pro math beyond chance$^{c}$, unless marked. $^{c}$Chance-corrected.}
+\label{tab:refs}
+\end{table*}

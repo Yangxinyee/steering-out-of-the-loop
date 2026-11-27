@@ -1,0 +1,7 @@
+# Generation, edits that read activations, fine-tunes (Python 3.12, CUDA 12.9 wheels). Versions are the ones we ran.
+-r requirements.txt
+torch==2.13.0
+vllm==0.32.0
+aiohttp==3.14.5
+safetensors==0.8.0
+huggingface-hub==2.4.0

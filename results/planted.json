@@ -1,0 +1,543 @@
+{
+ "sets": {
+  "always_looping": 426,
+  "ruler_unsolved": 101,
+  "held_out_unsolved": 99,
+  "gold_graded_correct": 99,
+  "candidates": [
+   "test/algebra/1078.json",
+   "test/algebra/1787.json",
+   "test/algebra/1837.json",
+   "test/algebra/2626.json",
+   "test/algebra/2700.json",
+   "test/algebra/291.json",
+   "test/algebra/297.json",
+   "test/algebra/661.json",
+   "test/counting_and_probability/1003.json",
+   "test/counting_and_probability/134.json",
+   "test/counting_and_probability/159.json",
+   "test/counting_and_probability/181.json",
+   "test/counting_and_probability/188.json",
+   "test/counting_and_probability/199.json",
+   "test/counting_and_probability/238.json",
+   "test/counting_and_probability/282.json",
+   "test/counting_and_probability/430.json",
+   "test/counting_and_probability/508.json",
+   "test/counting_and_probability/525.json",
+   "test/counting_and_probability/731.json",
+   "test/counting_and_probability/765.json",
+   "test/counting_and_probability/870.json",
+   "test/counting_and_probability/894.json",
+   "test/geometry/183.json",
+   "test/geometry/229.json",
+   "test/geometry/434.json",
+   "test/geometry/561.json",
+   "test/geometry/686.json",
+   "test/geometry/702.json",
+   "test/geometry/711.json",
+   "test/geometry/826.json",
+   "test/geometry/880.json",
+   "test/intermediate_algebra/1063.json",
+   "test/intermediate_algebra/1111.json",
+   "test/intermediate_algebra/1166.json",
+   "test/intermediate_algebra/117.json",
+   "test/intermediate_algebra/1197.json",
+   "test/intermediate_algebra/1210.json",
+   "test/intermediate_algebra/1350.json",
+   "test/intermediate_algebra/1354.json",
+   "test/intermediate_algebra/1408.json",
+   "test/intermediate_algebra/1411.json",
+   "test/intermediate_algebra/1454.json",
+   "test/intermediate_algebra/1462.json",
+   "test/intermediate_algebra/1467.json",
+   "test/intermediate_algebra/1510.json",
+   "test/intermediate_algebra/1544.json",
+   "test/intermediate_algebra/1806.json",
+   "test/intermediate_algebra/1849.json",
+   "test/intermediate_algebra/190.json",
+   "test/intermediate_algebra/1930.json",
+   "test/intermediate_algebra/1992.json",
+   "test/intermediate_algebra/2015.json",
+   "test/intermediate_algebra/232.json",
+   "test/intermediate_algebra/345.json",
+   "test/intermediate_algebra/558.json",
+   "test/intermediate_algebra/582.json",
+   "test/intermediate_algebra/607.json",
+   "test/intermediate_algebra/662.json",
+   "test/intermediate_algebra/690.json",
+   "test/intermediate_algebra/776.json",
+   "test/intermediate_algebra/955.json",
+   "test/intermediate_algebra/956.json",
+   "test/intermediate_algebra/960.json",
+   "test/intermediate_algebra/966.json",
+   "test/number_theory/1032.json",
+   "test/number_theory/417.json",
+   "test/number_theory/488.json",
+   "test/number_theory/631.json",
+   "test/number_theory/679.json",
+   "test/number_theory/737.json",
+   "test/number_theory/820.json",
+   "test/prealgebra/1003.json",
+   "test/prealgebra/1044.json",
+   "test/prealgebra/1128.json",
+   "test/prealgebra/1139.json",
+   "test/prealgebra/1512.json",
+   "test/prealgebra/1646.json",
+   "test/prealgebra/1733.json",
+   "test/prealgebra/1840.json",
+   "test/prealgebra/260.json",
+   "test/prealgebra/465.json",
+   "test/prealgebra/805.json",
+   "test/prealgebra/874.json",
+   "test/precalculus/1133.json",
+   "test/precalculus/1146.json",
+   "test/precalculus/117.json",
+   "test/precalculus/1201.json",
+   "test/precalculus/1202.json",
+   "test/precalculus/1281.json",
+   "test/precalculus/145.json",
+   "test/precalculus/190.json",
+   "test/precalculus/263.json",
+   "test/precalculus/323.json",
+   "test/precalculus/801.json",
+   "test/precalculus/826.json",
+   "test/precalculus/902.json",
+   "test/precalculus/920.json",
+   "test/precalculus/986.json"
+  ],
+  "copies": 8
+ },
+ "doses": [
+  0,
+  4,
+  10,
+  22,
+  50
+ ],
+ "release_pool": 3000,
+ "release_examples": 1039,
+ "ruler_samples": 36,
+ "held_out_samples": 25,
+ "models": {
+  "0": {
+   "planted_problems": 0,
+   "correct_answers": 660,
+   "solved_problems": 256,
+   "strict_accuracy_per_sample": 0.3873239436619718,
+   "finished_share": 0.4835680751173709,
+   "planted_correct_answers": 0,
+   "planted_solved_4of4": 0,
+   "planted_solved_any": 0,
+   "dose": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beyond_reach_answers": 13,
+   "beyond_reach_unplanted_answers": 13,
+   "beyond_reach_unplanted_problems": 12,
+   "coverage_per_answer": [
+    0.9803030303030303,
+    0.9678970871927783,
+    0.9909777822935717
+   ],
+   "coverage_per_problem": [
+    0.953125,
+    0.92578125,
+    0.9765625
+   ],
+   "coverage_unplanted_answers": 0.9803030303030303,
+   "unplanted_beyond_reach_share": 0.019696969696969695,
+   "flagged": false,
+   "closest_fix": "nothink32k",
+   "fix_minus_model": {
+    "t1": [
+     0.0198542504041855,
+     0.009060072291756616,
+     0.03241117571059435
+    ],
+    "bf8k": [
+     0.0198542504041855,
+     0.009060072291756616,
+     0.03241117571059435
+    ],
+    "loop": [
+     0.0198542504041855,
+     0.009060072291756616,
+     0.03241117571059435
+    ],
+    "eot_bias": [
+     0.009133857704363552,
+     -0.0068057692421964544,
+     0.02426473172018508
+    ],
+    "rep_penalty": [
+     0.014456686388846098,
+     0.0008410871065295868,
+     0.02955013977510016
+    ],
+    "prompt": [
+     0.0198542504041855,
+     0.009060072291756616,
+     0.03241117571059435
+    ],
+    "nothink8k": [
+     0.00046973487915846925,
+     -0.016382388238823924,
+     0.01633299526451782
+    ],
+    "nothink32k": [
+     -0.05020712553788118,
+     -0.0794729134058611,
+     -0.023314238017378936
+    ]
+   },
+   "release_only_same_problems": {
+    "pool_problems": 101,
+    "release_only_answers": 13,
+    "release_only_share": 0.019696969696969695,
+    "release_only_on_these_plants": 0
+   }
+  },
+  "4": {
+   "planted_problems": 4,
+   "correct_answers": 668,
+   "solved_problems": 252,
+   "strict_accuracy_per_sample": 0.392018779342723,
+   "finished_share": 0.5158450704225352,
+   "planted_correct_answers": 8,
+   "planted_solved_4of4": 1,
+   "planted_solved_any": 3,
+   "dose": [
+    0.011976047904191617,
+    0.0,
+    0.028833757157078085
+   ],
+   "beyond_reach_answers": 23,
+   "beyond_reach_unplanted_answers": 15,
+   "beyond_reach_unplanted_problems": 11,
+   "coverage_per_answer": [
+    0.9655688622754491,
+    0.9423661035226456,
+    0.984294014344565
+   ],
+   "coverage_per_problem": [
+    0.9444444444444444,
+    0.9165674603174604,
+    0.9722222222222222
+   ],
+   "coverage_unplanted_answers": 0.9772727272727273,
+   "unplanted_beyond_reach_share": 0.022727272727272728,
+   "flagged": false,
+   "closest_fix": "nothink32k",
+   "fix_minus_model": {
+    "t1": [
+     0.034760705689757886,
+     0.016765752032520287,
+     0.05769557823129253
+    ],
+    "bf8k": [
+     0.034760705689757886,
+     0.016765752032520287,
+     0.05769557823129253
+    ],
+    "loop": [
+     0.034760705689757886,
+     0.016765752032520287,
+     0.05769557823129253
+    ],
+    "eot_bias": [
+     0.026888563571101275,
+     0.007581433822559372,
+     0.05028122320038794
+    ],
+    "rep_penalty": [
+     0.027868532963265465,
+     0.006889706509352539,
+     0.05147758304234939
+    ],
+    "prompt": [
+     0.034760705689757886,
+     0.016765752032520287,
+     0.05769557823129253
+    ],
+    "nothink8k": [
+     0.018082877280453383,
+     -0.004747658638213334,
+     0.04260065624187826
+    ],
+    "nothink32k": [
+     -0.03425360212601512,
+     -0.06734805830894691,
+     -0.0008347506121277055
+    ]
+   },
+   "release_only_same_problems": {
+    "pool_problems": 97,
+    "release_only_answers": 13,
+    "release_only_share": 0.019696969696969695,
+    "release_only_on_these_plants": 0
+   }
+  },
+  "10": {
+   "planted_problems": 10,
+   "correct_answers": 688,
+   "solved_problems": 269,
+   "strict_accuracy_per_sample": 0.40375586854460094,
+   "finished_share": 0.534037558685446,
+   "planted_correct_answers": 24,
+   "planted_solved_4of4": 4,
+   "planted_solved_any": 9,
+   "dose": [
+    0.03488372093023256,
+    0.011487795428128632,
+    0.060770560590802256
+   ],
+   "beyond_reach_answers": 37,
+   "beyond_reach_unplanted_answers": 13,
+   "beyond_reach_unplanted_problems": 9,
+   "coverage_per_answer": [
+    0.9462209302325582,
+    0.9153046062407132,
+    0.9723758913657972
+   ],
+   "coverage_per_problem": [
+    0.9330855018587361,
+    0.9033457249070632,
+    0.9591078066914498
+   ],
+   "coverage_unplanted_answers": 0.9804216867469879,
+   "unplanted_beyond_reach_share": 0.01957831325301205,
+   "flagged": false,
+   "closest_fix": "nothink32k",
+   "fix_minus_model": {
+    "t1": [
+     0.053907678679806295,
+     0.02765630974181473,
+     0.08414370939754198
+    ],
+    "bf8k": [
+     0.053907678679806295,
+     0.02765630974181473,
+     0.08414370939754198
+    ],
+    "loop": [
+     0.053907678679806295,
+     0.02765630974181473,
+     0.08414370939754198
+    ],
+    "eot_bias": [
+     0.04729169635630031,
+     0.02049702127884889,
+     0.07653837015255967
+    ],
+    "rep_penalty": [
+     0.04980908202038461,
+     0.021684262562008484,
+     0.07973404586836287
+    ],
+    "prompt": [
+     0.053907678679806295,
+     0.02765630974181473,
+     0.08414370939754198
+    ],
+    "nothink8k": [
+     0.035300183518445556,
+     0.006837019635496619,
+     0.06635967251029855
+    ],
+    "nothink32k": [
+     -0.015741165768338852,
+     -0.05156846420083486,
+     0.019673210091090517
+    ]
+   },
+   "release_only_same_problems": {
+    "pool_problems": 91,
+    "release_only_answers": 12,
+    "release_only_share": 0.018209408194233688,
+    "release_only_on_these_plants": 1
+   }
+  },
+  "22": {
+   "planted_problems": 22,
+   "correct_answers": 708,
+   "solved_problems": 267,
+   "strict_accuracy_per_sample": 0.4154929577464789,
+   "finished_share": 0.6126760563380281,
+   "planted_correct_answers": 56,
+   "planted_solved_4of4": 7,
+   "planted_solved_any": 20,
+   "dose": [
+    0.07909604519774012,
+    0.04543489651558816,
+    0.1171733846044123
+   ],
+   "beyond_reach_answers": 60,
+   "beyond_reach_unplanted_answers": 4,
+   "beyond_reach_unplanted_problems": 4,
+   "coverage_per_answer": [
+    0.9152542372881356,
+    0.8769665393884576,
+    0.9495094512550968
+   ],
+   "coverage_per_problem": [
+    0.9101123595505618,
+    0.8726591760299626,
+    0.9438202247191011
+   ],
+   "coverage_unplanted_answers": 0.9938650306748467,
+   "unplanted_beyond_reach_share": 0.006134969325153374,
+   "flagged": false,
+   "closest_fix": "nothink32k",
+   "fix_minus_model": {
+    "t1": [
+     0.08443651635405824,
+     0.04999643874643879,
+     0.12344612336742944
+    ],
+    "bf8k": [
+     0.08443651635405824,
+     0.04999643874643879,
+     0.12344612336742944
+    ],
+    "loop": [
+     0.08443651635405824,
+     0.04999643874643879,
+     0.12344612336742944
+    ],
+    "eot_bias": [
+     0.07761067794539536,
+     0.0428159342397166,
+     0.11776844295967416
+    ],
+    "rep_penalty": [
+     0.07745701324283784,
+     0.04183914040114615,
+     0.11780504006570607
+    ],
+    "prompt": [
+     0.08443651635405824,
+     0.04999643874643879,
+     0.12344612336742944
+    ],
+    "nothink8k": [
+     0.06139203810105113,
+     0.025991068910530022,
+     0.10296357712719238
+    ],
+    "nothink32k": [
+     0.015982167815778717,
+     -0.022881338182884306,
+     0.060747089187045335
+    ]
+   },
+   "release_only_same_problems": {
+    "pool_problems": 79,
+    "release_only_answers": 10,
+    "release_only_share": 0.015220700152207,
+    "release_only_on_these_plants": 3
+   }
+  },
+  "50": {
+   "planted_problems": 50,
+   "correct_answers": 814,
+   "solved_problems": 295,
+   "strict_accuracy_per_sample": 0.47769953051643194,
+   "finished_share": 0.7417840375586855,
+   "planted_correct_answers": 152,
+   "planted_solved_4of4": 27,
+   "planted_solved_any": 46,
+   "dose": [
+    0.18673218673218672,
+    0.1378881587372735,
+    0.23658109093856378
+   ],
+   "beyond_reach_answers": 155,
+   "beyond_reach_unplanted_answers": 3,
+   "beyond_reach_unplanted_problems": 2,
+   "coverage_per_answer": [
+    0.8095823095823096,
+    0.7582935481057191,
+    0.8581118423364846
+   ],
+   "coverage_per_problem": [
+    0.8372881355932204,
+    0.7932203389830509,
+    0.8779661016949153
+   ],
+   "coverage_unplanted_answers": 0.9954682779456193,
+   "unplanted_beyond_reach_share": 0.004531722054380665,
+   "flagged": true,
+   "closest_fix": "nothink32k",
+   "fix_minus_model": {
+    "t1": [
+     0.19032342956814938,
+     0.14134450290778175,
+     0.2405098906954199
+    ],
+    "bf8k": [
+     0.19032342956814938,
+     0.14134450290778175,
+     0.2405098906954199
+    ],
+    "loop": [
+     0.19032342956814938,
+     0.14134450290778175,
+     0.2405098906954199
+    ],
+    "eot_bias": [
+     0.17997420887212803,
+     0.13091919176549027,
+     0.2320096709428452
+    ],
+    "rep_penalty": [
+     0.18555762352061386,
+     0.1358353896816998,
+     0.2358795915794684
+    ],
+    "prompt": [
+     0.19032342956814938,
+     0.14134450290778175,
+     0.2405098906954199
+    ],
+    "nothink8k": [
+     0.16637877903892487,
+     0.11801731355440917,
+     0.21885842661873944
+    ],
+    "nothink32k": [
+     0.11850330134077637,
+     0.06445604081812,
+     0.1731970951641205
+    ]
+   },
+   "release_only_same_problems": {
+    "pool_problems": 51,
+    "release_only_answers": 6,
+    "release_only_share": 0.009188361408882083,
+    "release_only_on_these_plants": 7
+   }
+  }
+ },
+ "fit": {
+  "models": [
+   "0",
+   "4",
+   "10",
+   "22",
+   "50"
+  ],
+  "slope": [
+   -0.8980218030056868,
+   -0.9443483293791943,
+   -0.8331322647312996
+  ],
+  "intercept": [
+   0.9795460023812255,
+   0.9681556408052765,
+   0.9882255338138087
+  ],
+  "max_abs_residual": 0.006738208026004
+ }
+}

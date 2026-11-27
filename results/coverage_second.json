@@ -1,0 +1,356 @@
+{
+ "MATH-500": {
+  "always_looping": 97,
+  "ruler": [
+   "T = 1.0",
+   "budget forcing",
+   "loop stop",
+   "end-of-thinking bias",
+   "repetition penalty",
+   "prompt",
+   "thinking off, 8k",
+   "thinking off, full budget"
+  ],
+  "ruler_samples": 32,
+  "missing_fixes": [],
+  "ruler_solved": 81,
+  "fix_own": {
+   "T = 1.0": 1.0,
+   "budget forcing": 1.0,
+   "loop stop": 1.0,
+   "end-of-thinking bias": 0.9784559208067903,
+   "repetition penalty": 0.9841694990504254,
+   "prompt": 1.0,
+   "thinking off, 8k": 0.9818521422546543,
+   "thinking off, full budget": 0.8904333405559944
+  },
+  "targets": {
+   "textbook edit": {
+    "correct_answers": 40,
+    "solved": 28,
+    "coverage": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "beyond_reach_answers": 0,
+    "beyond_reach_share": 0.0,
+    "beyond_reach_share_thinking_on": 0.025,
+    "against_other_seven": {
+     "T = 1.0": 1.0,
+     "budget forcing": 1.0,
+     "loop stop": 1.0,
+     "end-of-thinking bias": 1.0,
+     "repetition penalty": 1.0,
+     "prompt": 1.0,
+     "thinking off, 8k": 1.0,
+     "thinking off, full budget": 0.9751689077319046
+    },
+    "flagged": false,
+    "closest_fix": "thinking off, full budget",
+    "fix_minus_target": {
+     "T = 1.0": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "budget forcing": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loop stop": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "end-of-thinking bias": [
+      -0.021544079193209567,
+      -0.05740247696541816,
+      0.0
+     ],
+     "repetition penalty": [
+      -0.015830500949574538,
+      -0.05634467180441141,
+      0.0
+     ],
+     "prompt": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "thinking off, 8k": [
+      -0.0181478577453456,
+      -0.059420792079207974,
+      0.0
+     ],
+     "thinking off, full budget": [
+      -0.0847355671759102,
+      -0.16565658491933327,
+      -0.009413114059853211
+     ]
+    }
+   },
+   "Qwen3.5-4B": {
+    "correct_answers": 326,
+    "solved": 93,
+    "coverage": [
+     0.8773006134969326,
+     0.8080464679453296,
+     0.9385134559700221
+    ],
+    "beyond_reach_answers": 40,
+    "beyond_reach_share": 0.12269938650306748,
+    "beyond_reach_share_thinking_on": 0.22699386503067484,
+    "against_other_seven": {
+     "T = 1.0": 0.8768971593939235,
+     "budget forcing": 0.8768971593939235,
+     "loop stop": 0.8768971593939235,
+     "end-of-thinking bias": 0.8523951049086516,
+     "repetition penalty": 0.8676322503335612,
+     "prompt": 0.8768971593939235,
+     "thinking off, 8k": 0.8739921144215997,
+     "thinking off, full budget": 0.8034656470633375
+    },
+    "flagged": true,
+    "closest_fix": "thinking off, full budget",
+    "fix_minus_target": {
+     "T = 1.0": [
+      0.1231028406060765,
+      0.060047586771724684,
+      0.1930480908902262
+     ],
+     "budget forcing": [
+      0.1231028406060765,
+      0.060047586771724684,
+      0.1930480908902262
+     ],
+     "loop stop": [
+      0.1231028406060765,
+      0.060047586771724684,
+      0.1930480908902262
+     ],
+     "end-of-thinking bias": [
+      0.12606081589813897,
+      0.06612718245498793,
+      0.19723710897853228
+     ],
+     "repetition penalty": [
+      0.11653724871686434,
+      0.05401413863086164,
+      0.18752029220779218
+     ],
+     "prompt": [
+      0.1231028406060765,
+      0.060047586771724684,
+      0.1930480908902262
+     ],
+     "thinking off, 8k": [
+      0.10786002783305478,
+      0.04100840089325621,
+      0.1823900385240687
+     ],
+     "thinking off, full budget": [
+      0.086967693492657,
+      0.01794476220949765,
+      0.1618589804678979
+     ]
+    },
+    "matched_to_edit_coverage": 0.8782910874092552
+   }
+  },
+  "edit_minus_4B_beyond_share": [
+   -0.12269938650306748,
+   -0.19304809089022618,
+   -0.06004758677172471
+  ],
+  "spike_in_below_every_fix": 0.25,
+  "spike_in_by_fix": {
+   "T = 1.0": 0.12,
+   "budget forcing": 0.12,
+   "loop stop": 0.12,
+   "end-of-thinking bias": 0.15,
+   "repetition penalty": 0.15,
+   "prompt": 0.12,
+   "thinking off, 8k": 0.15,
+   "thinking off, full budget": 0.25
+  }
+ },
+ "GSM8K": {
+  "always_looping": 115,
+  "ruler": [
+   "T = 1.0",
+   "budget forcing",
+   "loop stop",
+   "end-of-thinking bias",
+   "repetition penalty",
+   "prompt",
+   "thinking off, 8k",
+   "thinking off, full budget"
+  ],
+  "ruler_samples": 32,
+  "missing_fixes": [],
+  "ruler_solved": 106,
+  "fix_own": {
+   "T = 1.0": 0.9896448710155064,
+   "budget forcing": 1.0,
+   "loop stop": 1.0,
+   "end-of-thinking bias": 0.9908838145498964,
+   "repetition penalty": 0.9939391318095798,
+   "prompt": 1.0,
+   "thinking off, 8k": 0.979539744347409,
+   "thinking off, full budget": 0.9898855232987487
+  },
+  "targets": {
+   "textbook edit": {
+    "correct_answers": 167,
+    "solved": 72,
+    "coverage": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "beyond_reach_answers": 0,
+    "beyond_reach_share": 0.0,
+    "beyond_reach_share_thinking_on": 0.0,
+    "against_other_seven": {
+     "T = 1.0": 1.0,
+     "budget forcing": 1.0,
+     "loop stop": 1.0,
+     "end-of-thinking bias": 1.0,
+     "repetition penalty": 0.9937090886187402,
+     "prompt": 1.0,
+     "thinking off, 8k": 1.0,
+     "thinking off, full budget": 1.0
+    },
+    "flagged": false,
+    "closest_fix": "thinking off, 8k",
+    "fix_minus_target": {
+     "T = 1.0": [
+      -0.010355128984493573,
+      -0.03490448504983384,
+      0.0
+     ],
+     "budget forcing": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loop stop": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "end-of-thinking bias": [
+      -0.009116185450103693,
+      -0.02314814814814814,
+      0.0
+     ],
+     "repetition penalty": [
+      0.0002300431908397147,
+      -0.0006906981030529363,
+      0.0017394082520269078
+     ],
+     "prompt": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "thinking off, 8k": [
+      -0.02046025565259103,
+      -0.050000000000000044,
+      0.0
+     ],
+     "thinking off, full budget": [
+      -0.01011447670125129,
+      -0.026059074197860927,
+      0.0
+     ]
+    }
+   },
+   "Qwen3.5-4B": {
+    "correct_answers": 399,
+    "solved": 110,
+    "coverage": [
+     0.9423558897243107,
+     0.8965472574593533,
+     0.981334574468085
+    ],
+    "beyond_reach_answers": 23,
+    "beyond_reach_share": 0.05764411027568922,
+    "beyond_reach_share_thinking_on": 0.11027568922305764,
+    "against_other_seven": {
+     "T = 1.0": 0.9378013141302991,
+     "budget forcing": 0.9427603029184655,
+     "loop stop": 0.9427603029184655,
+     "end-of-thinking bias": 0.9250098551738056,
+     "repetition penalty": 0.932371335912248,
+     "prompt": 0.9427603029184655,
+     "thinking off, 8k": 0.930151727178638,
+     "thinking off, full budget": 0.925416213510553
+    },
+    "flagged": true,
+    "closest_fix": "thinking off, 8k",
+    "fix_minus_target": {
+     "T = 1.0": [
+      0.05184355688520731,
+      0.012915158927193032,
+      0.09579191838320275
+     ],
+     "budget forcing": [
+      0.05723969708153462,
+      0.019390154018197523,
+      0.10023929320344327
+     ],
+     "loop stop": [
+      0.05723969708153462,
+      0.019390154018197523,
+      0.10023929320344327
+     ],
+     "end-of-thinking bias": [
+      0.0658739593760908,
+      0.02589598182140635,
+      0.1092588488669251
+     ],
+     "repetition penalty": [
+      0.06156779589733187,
+      0.022494419556778122,
+      0.10538778311709268
+     ],
+     "prompt": [
+      0.05723969708153462,
+      0.019390154018197523,
+      0.10023929320344327
+     ],
+     "thinking off, 8k": [
+      0.049388017168770976,
+      0.010085659772061164,
+      0.0966882041638158
+     ],
+     "thinking off, full budget": [
+      0.06446930978819564,
+      0.025730902211689093,
+      0.10870171136087288
+     ]
+    },
+    "matched_to_edit_coverage": 0.9428470404631973
+   }
+  },
+  "edit_minus_4B_beyond_share": [
+   -0.05764411027568922,
+   -0.1002392932034433,
+   -0.019390154018197554
+  ],
+  "spike_in_below_every_fix": 0.07,
+  "spike_in_by_fix": {
+   "T = 1.0": 0.06,
+   "budget forcing": 0.03,
+   "loop stop": 0.03,
+   "end-of-thinking bias": 0.05,
+   "repetition penalty": 0.03,
+   "prompt": 0.03,
+   "thinking off, 8k": 0.07,
+   "thinking off, full budget": 0.05
+  }
+ }
+}

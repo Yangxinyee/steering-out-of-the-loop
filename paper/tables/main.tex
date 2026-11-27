@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{MATH-500} & \multicolumn{3}{c}{GSM8K} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+& Acc & Fin & Tok & Acc & Fin & Tok \\
+\midrule
+Base & 7.6 & 7.1 & 30.9 & 13.7 & 12.3 & 29.3 \\
+Prompt only & 7.9 & 7.1 & 30.8 & 13.6 & 12.0 & 29.4 \\
+$T = 1.0$ & 17.6 & 18.0 & 29.6 & 33.2 & 35.4 & 26.4 \\
+Repetition penalty & 22.8 & 25.0 & 27.0 & 43.1 & 48.9 & 20.6 \\
+Budget forcing & 33.4 & 34.2 & 10.9 & 53.7 & 59.0 & 9.6 \\
+Loop stop & 33.6 & 34.1 & 10.9 & 53.0 & 58.2 & 7.9 \\
+Thinking off, 8k & 43.3 & 67.7 & 3.8 & 56.7 & 95.6 & 1.2 \\
+End-of-thinking bias & 39.6 & 47.5 & 18.8 & 58.2 & 77.6 & 9.1 \\
+Thinking off, full budget & 48.6 & 85.9 & 8.3 & 58.1 & 98.7 & 1.5 \\
+Textbook edit & 27.4 & 28.7 & 28.0 & 45.9 & 53.2 & 22.5 \\
+Agent's edit & \textbf{51.7} & 69.1 & 21.9 & \textbf{67.6} & 93.1 & 11.9 \\
+\midrule
+Base, 81{,}920 tokens & 9.6 & 9.4 & 74.9 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{Qwen3.5-0.8B on the test sets (4 samples per problem; 81{,}920-token row: first sample). Acc: accuracy,
+authors' scoring (\%); Fin: answers finished (\%; a forced answer is cut at its 4{,}096-token cap); Tok: mean generated tokens (thousands).}
+\label{tab:main}
+\end{table}

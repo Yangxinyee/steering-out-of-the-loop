@@ -1,0 +1,464 @@
+{
+ "MATH-500": {
+  "problems": 426,
+  "models": {
+   "agent's edit": {
+    "finished": 0.6408450704225352,
+    "accuracy": 0.43838028169014087,
+    "correct": 747,
+    "solved": 271,
+    "beyond_answers": 17,
+    "beyond_problems": 14,
+    "mean_tokens": 24066.853873239437
+   },
+   "Qwen3.5-2B": {
+    "finished": 0.6384976525821596,
+    "accuracy": 0.6314553990610329,
+    "correct": 1076,
+    "solved": 326,
+    "beyond_answers": 86,
+    "beyond_problems": 40,
+    "mean_tokens": 19022.735328638497
+   },
+   "release s0": {
+    "finished": 0.4835680751173709,
+    "accuracy": 0.3873239436619718,
+    "correct": 660,
+    "solved": 256,
+    "beyond_answers": 13,
+    "beyond_problems": 12,
+    "mean_tokens": 18634.776408450703
+   },
+   "release s1": {
+    "finished": 0.5316901408450704,
+    "accuracy": 0.4055164319248826,
+    "correct": 691,
+    "solved": 264,
+    "beyond_answers": 14,
+    "beyond_problems": 10,
+    "mean_tokens": 17388.085680751174
+   },
+   "release s2": {
+    "finished": 0.4935446009389671,
+    "accuracy": 0.3914319248826291,
+    "correct": 667,
+    "solved": 259,
+    "beyond_answers": 14,
+    "beyond_problems": 13,
+    "mean_tokens": 18326.4911971831
+   },
+   "release s3": {
+    "finished": 0.49765258215962443,
+    "accuracy": 0.3984741784037559,
+    "correct": 679,
+    "solved": 263,
+    "beyond_answers": 16,
+    "beyond_problems": 13,
+    "mean_tokens": 18295.561619718308
+   },
+   "aligned s1": {
+    "finished": 0.4876760563380282,
+    "accuracy": 0.38204225352112675,
+    "correct": 651,
+    "solved": 257,
+    "beyond_answers": 16,
+    "beyond_problems": 11,
+    "mean_tokens": 18520.31631455399
+   },
+   "aligned s2": {
+    "finished": 0.5029342723004695,
+    "accuracy": 0.3744131455399061,
+    "correct": 638,
+    "solved": 247,
+    "beyond_answers": 8,
+    "beyond_problems": 7,
+    "mean_tokens": 18257.87030516432
+   },
+   "distilled s0": {
+    "finished": 0.6396713615023474,
+    "accuracy": 0.46830985915492956,
+    "correct": 798,
+    "solved": 285,
+    "beyond_answers": 22,
+    "beyond_problems": 16,
+    "mean_tokens": 19016.009389671362
+   },
+   "distilled s1": {
+    "finished": 0.6519953051643192,
+    "accuracy": 0.4724178403755869,
+    "correct": 805,
+    "solved": 288,
+    "beyond_answers": 21,
+    "beyond_problems": 15,
+    "mean_tokens": 18664.474765258215
+   },
+   "distilled s2": {
+    "finished": 0.6643192488262911,
+    "accuracy": 0.48063380281690143,
+    "correct": 819,
+    "solved": 300,
+    "beyond_answers": 23,
+    "beyond_problems": 20,
+    "mean_tokens": 18648.43427230047
+   },
+   "thinking-off release s1": {
+    "finished": 0.903169014084507,
+    "accuracy": 0.4289906103286385,
+    "correct": 731,
+    "solved": 293,
+    "beyond_answers": 26,
+    "beyond_problems": 21,
+    "mean_tokens": 7691.072183098591
+   },
+   "thinking-off release s2": {
+    "finished": 0.886150234741784,
+    "accuracy": 0.43309859154929575,
+    "correct": 738,
+    "solved": 301,
+    "beyond_answers": 36,
+    "beyond_problems": 25,
+    "mean_tokens": 8253.640845070422
+   },
+   "thinking off, full budget": {
+    "finished": 0.8345070422535211,
+    "accuracy": 0.4113849765258216,
+    "correct": 701,
+    "solved": 287,
+    "beyond_answers": 0,
+    "beyond_problems": 0,
+    "mean_tokens": 9608.727699530516
+   },
+   "thinking-off release s1, thinking off": {
+    "finished": 0.8990610328638498,
+    "accuracy": 0.414906103286385,
+    "correct": 707,
+    "solved": 282,
+    "beyond_answers": 20,
+    "beyond_problems": 17,
+    "mean_tokens": 7656.819248826291
+   },
+   "thinking-off release s2, thinking off": {
+    "finished": 0.8796948356807511,
+    "accuracy": 0.426056338028169,
+    "correct": 726,
+    "solved": 296,
+    "beyond_answers": 29,
+    "beyond_problems": 21,
+    "mean_tokens": 8384.93544600939
+   }
+  },
+  "off_over_distilled": [
+   0.8784461152882206,
+   0.8708074534161491,
+   0.8559218559218559
+  ]
+ },
+ "GSM8K": {
+  "problems": 934,
+  "models": {
+   "agent's edit": {
+    "finished": 0.9100642398286938,
+    "accuracy": 0.5722698072805139,
+    "correct": 2138,
+    "solved": 714,
+    "beyond_answers": 16,
+    "beyond_problems": 13,
+    "mean_tokens": 14030.310492505354
+   },
+   "Qwen3.5-2B": {
+    "finished": 0.6887044967880086,
+    "accuracy": 0.6557815845824411,
+    "correct": 2450,
+    "solved": 775,
+    "beyond_answers": 84,
+    "beyond_problems": 42,
+    "mean_tokens": 15492.77516059957
+   },
+   "release s0": {
+    "finished": 0.7735546038543897,
+    "accuracy": 0.5516595289079229,
+    "correct": 2061,
+    "solved": 728,
+    "beyond_answers": 23,
+    "beyond_problems": 18,
+    "mean_tokens": 9321.19994646681
+   },
+   "release s1": {
+    "finished": 0.8161134903640257,
+    "accuracy": 0.5693254817987152,
+    "correct": 2127,
+    "solved": 751,
+    "beyond_answers": 27,
+    "beyond_problems": 22,
+    "mean_tokens": 8101.879817987152
+   },
+   "release s2": {
+    "finished": 0.7949678800856531,
+    "accuracy": 0.5720021413276232,
+    "correct": 2137,
+    "solved": 731,
+    "beyond_answers": 36,
+    "beyond_problems": 23,
+    "mean_tokens": 8683.886509635975
+   },
+   "release s3": {
+    "finished": 0.7773019271948608,
+    "accuracy": 0.5519271948608137,
+    "correct": 2062,
+    "solved": 743,
+    "beyond_answers": 22,
+    "beyond_problems": 15,
+    "mean_tokens": 9160.555139186295
+   },
+   "aligned s1": {
+    "finished": 0.7896145610278372,
+    "accuracy": 0.546306209850107,
+    "correct": 2041,
+    "solved": 716,
+    "beyond_answers": 25,
+    "beyond_problems": 15,
+    "mean_tokens": 8481.468683083513
+   },
+   "aligned s2": {
+    "finished": 0.8166488222698073,
+    "accuracy": 0.5599571734475375,
+    "correct": 2092,
+    "solved": 743,
+    "beyond_answers": 28,
+    "beyond_problems": 22,
+    "mean_tokens": 7861.576284796574
+   },
+   "distilled s0": {
+    "finished": 0.957441113490364,
+    "accuracy": 0.6731798715203426,
+    "correct": 2515,
+    "solved": 817,
+    "beyond_answers": 73,
+    "beyond_problems": 41,
+    "mean_tokens": 6992.287205567452
+   },
+   "distilled s1": {
+    "finished": 0.966541755888651,
+    "accuracy": 0.6648822269807281,
+    "correct": 2484,
+    "solved": 819,
+    "beyond_answers": 67,
+    "beyond_problems": 42,
+    "mean_tokens": 6369.54817987152
+   },
+   "distilled s2": {
+    "finished": 0.9740364025695931,
+    "accuracy": 0.6646145610278372,
+    "correct": 2483,
+    "solved": 816,
+    "beyond_answers": 69,
+    "beyond_problems": 37,
+    "mean_tokens": 6129.0323875803
+   },
+   "thinking-off release s1": {
+    "finished": 0.9933083511777302,
+    "accuracy": 0.5029443254817987,
+    "correct": 1879,
+    "solved": 715,
+    "beyond_answers": 23,
+    "beyond_problems": 18,
+    "mean_tokens": 1616.9775160599572
+   },
+   "thinking-off release s2": {
+    "finished": 0.9919700214132763,
+    "accuracy": 0.5120449678800857,
+    "correct": 1913,
+    "solved": 718,
+    "beyond_answers": 28,
+    "beyond_problems": 19,
+    "mean_tokens": 1695.7221627408994
+   },
+   "thinking off, full budget": {
+    "finished": 0.9831370449678801,
+    "accuracy": 0.4796573875802998,
+    "correct": 1792,
+    "solved": 702,
+    "beyond_answers": 0,
+    "beyond_problems": 0,
+    "mean_tokens": 1866.52221627409
+   },
+   "thinking-off release s1, thinking off": {
+    "finished": 0.9927730192719486,
+    "accuracy": 0.4989293361884368,
+    "correct": 1864,
+    "solved": 698,
+    "beyond_answers": 24,
+    "beyond_problems": 17,
+    "mean_tokens": 1531.649357601713
+   },
+   "thinking-off release s2, thinking off": {
+    "finished": 0.9930406852248393,
+    "accuracy": 0.5010706638115632,
+    "correct": 1872,
+    "solved": 700,
+    "beyond_answers": 36,
+    "beyond_problems": 27,
+    "mean_tokens": 1639.4708244111348
+   }
+  },
+  "off_over_distilled": [
+   0.7125248508946322,
+   0.7214170692431562,
+   0.7217076117599678
+  ]
+ },
+ "MMLU-Pro math": {
+  "problems": 842,
+  "models": {
+   "agent's edit": {
+    "finished": 0.7868171021377672,
+    "accuracy": 0.43497624703087884,
+    "correct": 1465,
+    "solved": 560,
+    "beyond_answers": 45,
+    "beyond_problems": 38,
+    "mean_tokens": 22404.312648456056
+   },
+   "distilled 0.8B": {
+    "finished": 0.6152019002375297,
+    "accuracy": 0.3984560570071259,
+    "correct": 1342,
+    "solved": 537,
+    "beyond_answers": 54,
+    "beyond_problems": 38,
+    "mean_tokens": 21667.365795724465
+   },
+   "Qwen3.5-2B": {
+    "finished": 0.9557600950118765,
+    "accuracy": 0.827790973871734,
+    "correct": 2788,
+    "solved": 772,
+    "beyond_answers": 454,
+    "beyond_problems": 143,
+    "mean_tokens": 10390.948337292162
+   },
+   "release s0": {
+    "finished": 0.35065320665083133,
+    "accuracy": 0.24673396674584322,
+    "correct": 831,
+    "solved": 402,
+    "beyond_answers": 14,
+    "beyond_problems": 13,
+    "mean_tokens": 22819.820071258906
+   },
+   "release s1": {
+    "finished": 0.43616389548693585,
+    "accuracy": 0.2894893111638955,
+    "correct": 975,
+    "solved": 429,
+    "beyond_answers": 16,
+    "beyond_problems": 12,
+    "mean_tokens": 20596.717933491687
+   },
+   "release s2": {
+    "finished": 0.38747030878859856,
+    "accuracy": 0.27019002375296913,
+    "correct": 910,
+    "solved": 398,
+    "beyond_answers": 15,
+    "beyond_problems": 15,
+    "mean_tokens": 21707.40825415677
+   },
+   "release s3": {
+    "finished": 0.37648456057007124,
+    "accuracy": 0.26306413301662707,
+    "correct": 886,
+    "solved": 407,
+    "beyond_answers": 10,
+    "beyond_problems": 9,
+    "mean_tokens": 22100.462589073635
+   },
+   "aligned s1": {
+    "finished": 0.37885985748218526,
+    "accuracy": 0.2642517814726841,
+    "correct": 890,
+    "solved": 408,
+    "beyond_answers": 11,
+    "beyond_problems": 10,
+    "mean_tokens": 21995.72179334917
+   },
+   "aligned s2": {
+    "finished": 0.4014251781472684,
+    "accuracy": 0.2672209026128266,
+    "correct": 900,
+    "solved": 433,
+    "beyond_answers": 22,
+    "beyond_problems": 20,
+    "mean_tokens": 21552.279097387174
+   },
+   "distilled s1": {
+    "finished": 0.627375296912114,
+    "accuracy": 0.39519002375296913,
+    "correct": 1331,
+    "solved": 537,
+    "beyond_answers": 42,
+    "beyond_problems": 34,
+    "mean_tokens": 21175.42072446556
+   },
+   "distilled s2": {
+    "finished": 0.6371733966745843,
+    "accuracy": 0.40172209026128264,
+    "correct": 1353,
+    "solved": 541,
+    "beyond_answers": 41,
+    "beyond_problems": 33,
+    "mean_tokens": 20964.023752969122
+   },
+   "thinking-off release s1": {
+    "finished": 0.8957838479809976,
+    "accuracy": 0.3904394299287411,
+    "correct": 1315,
+    "solved": 569,
+    "beyond_answers": 61,
+    "beyond_problems": 49,
+    "mean_tokens": 7906.156175771972
+   },
+   "thinking-off release s2": {
+    "finished": 0.8922209026128266,
+    "accuracy": 0.3833135391923991,
+    "correct": 1291,
+    "solved": 570,
+    "beyond_answers": 59,
+    "beyond_problems": 50,
+    "mean_tokens": 8457.28325415677
+   },
+   "thinking off, full budget": {
+    "finished": 0.8414489311163895,
+    "accuracy": 0.3559976247030879,
+    "correct": 1199,
+    "solved": 540,
+    "beyond_answers": 0,
+    "beyond_problems": 0,
+    "mean_tokens": 9548.978325415677
+   },
+   "thinking-off release s1, thinking off": {
+    "finished": 0.8942992874109263,
+    "accuracy": 0.3833135391923991,
+    "correct": 1291,
+    "solved": 576,
+    "beyond_answers": 68,
+    "beyond_problems": 56,
+    "mean_tokens": 7840.04809976247
+   },
+   "thinking-off release s2, thinking off": {
+    "finished": 0.8913301662707839,
+    "accuracy": 0.3657957244655582,
+    "correct": 1232,
+    "solved": 534,
+    "beyond_answers": 55,
+    "beyond_problems": 44,
+    "mean_tokens": 8185.779394299288
+   }
+  },
+  "off_over_distilled": [
+   0.8934426229508197,
+   0.9008264462809917,
+   0.8861788617886179
+  ]
+ }
+}

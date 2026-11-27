@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{All 1{,}351} & \multicolumn{3}{c}{Never finished} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+& Acc & Strict & Fin & Acc & Strict & Fin \\
+\midrule
+Base & 40.7 & 22.2 & 24.2 & 20.0 & 0.0 & 0.0 \\
+$T = 1.0$ & 51.2 & 39.7 & 48.0 & 31.5 & 15.6 & 22.9 \\
+Budget forcing & 50.8 & 40.7 & 44.6 & 30.5 & 16.9 & 19.3 \\
+Loop stop & 50.8 & 41.6 & 45.5 & 30.1 & 17.4 & 19.6 \\
+End-of-thinking bias & -- & -- & -- & 33.6 & 26.5 & 44.2 \\
+Repetition penalty & -- & -- & -- & 31.7 & 21.2 & 30.1 \\
+Prompt only & -- & -- & -- & 19.1 & 1.3 & 1.5 \\
+Thinking off, 8k & 49.9 & 46.7 & 74.7 & 34.6 & 29.7 & 61.6 \\
+Thinking off, full budget & 52.9 & 51.5 & 89.7 & 37.7 & 35.6 & 84.1 \\
+Agent's edit & 62.4 & 60.1 & 86.4 & 47.0 & 43.5 & 78.7 \\
+\bottomrule
+\end{tabular}
+\caption{Qwen3.5-0.8B on MMLU-Pro math (4 samples per question; \%), on all questions and on the 842 the base model never finishes, where all eight fixes ran. Acc: authors' scoring; Strict: cut answers wrong; Fin: finished.}
+\label{tab:mmlu}
+\end{table}

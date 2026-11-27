@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+& \multicolumn{6}{c}{MATH-500} & \multicolumn{4}{c}{GSM8K} \\
+\cmidrule(lr){2-7}\cmidrule(l){8-11}
+& Full & On & L4--5 & $k{=}4$ & $k{=}16$ & $k{=}57$ & Full & On & $k{=}4$ & $k{=}16$ \\
+\midrule
+Agent's edit & 2.3 & 12.0 & 4.2 & 30.4 & 9.5 & 2.1 & 0.7 & 3.0 & 16.1 & 2.8 \\
+Bias answers, seed 0 & 2.0 & 10.0 & 3.4 & 28.2 & 8.1 & 1.8 & 1.1 & 4.2 & 16.4 & 3.2 \\
+Bias answers, seed 1 & 2.0 & 10.7 & 3.4 & 29.4 & 8.5 & 1.7 & 1.3 & 5.4 & 17.6 & 3.7 \\
+Bias answers, seed 2 & 2.1 & 10.9 & 3.1 & 28.1 & 8.4 & 1.8 & 1.7 & 4.4 & 16.9 & 3.9 \\
+Bias answers, seed 3 & 2.4 & 9.7 & 4.0 & 28.7 & 8.5 & 2.4 & 1.1 & 4.3 & 16.2 & 3.2 \\
+Bias answers, data-aligned, seed 1 & 2.5 & 9.8 & 5.2 & 28.5 & 8.6 & 2.0 & 1.2 & 4.7 & 15.7 & 3.1 \\
+Bias answers, data-aligned, seed 2 & 1.3 & 10.3 & 2.0 & 28.7 & 8.7 & 1.1 & 1.3 & 5.1 & 16.4 & 3.4 \\
+Self-training, thinking-off answers, seed 1 & 3.6 & 20.4 & 6.4 & 35.7 & 13.0 & 3.0 & 1.2 & 5.6 & 16.3 & 3.3 \\
+Self-training, thinking-off answers, seed 2 & 4.9 & 21.3 & 7.9 & 36.7 & 14.3 & 4.6 & 1.5 & 6.1 & 16.9 & 3.6 \\
+Distilled 0.8B, seed 0 & 2.8 & 16.3 & 5.1 & 33.7 & 11.7 & 2.6 & 2.9 & 8.9 & 22.8 & 6.8 \\
+Distilled 0.8B, seed 1 & 2.6 & 17.1 & 2.6 & 35.7 & 13.0 & 2.5 & 2.7 & 7.7 & 21.5 & 5.9 \\
+Distilled 0.8B, seed 2 & 2.8 & 18.4 & 3.7 & 35.6 & 13.2 & 2.7 & 2.8 & 8.5 & 22.3 & 6.3 \\
+Qwen3.5-2B & 8.0 & 25.7 & 12.5 & 44.3 & 21.1 & 7.7 & 3.4 & 8.6 & 23.1 & 7.1 \\
+Qwen3.5-4B & 22.0 & 43.6 & 31.9 & 58.6 & 37.2 & 21.5 & 8.9 & 18.5 & 34.0 & 14.7 \\
+Qwen3.5-9B & 22.6 & 44.3 & 32.6 & 59.2 & 37.9 & 22.1 & 9.2 & 19.0 & 34.4 & 15.1 \\
+\bottomrule
+\end{tabular}
+\caption{Share of correct answers beyond the unedited 0.8B's reach on its always-looping problems (\%): against the decoding reach (32 samples), its six thinking-on fixes (On), MATH levels 4--5 only, and $k$ samples (MATH-500: from the reach samples and seven held-out decodings, 57 samples; GSM8K: from the reach samples).}
+\label{tab:k}
+\end{table*}

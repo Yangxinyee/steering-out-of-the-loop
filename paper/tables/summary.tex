@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+& MATH-500 & GSM8K & MMLU-Pro math & MedQA \\
+\midrule
+Accuracy, base $\to$ edit (\%) & 7.6 $\to$ 51.7 & 13.7 $\to$ 67.6 & 40.7 $\to$ 62.4 & 42.5 $\to$ 46.1 \\
+Gain recovered$^{t}$, authors' / strict (\%) & 93 / 93 & 82 / 83 & 56 / 77 & 56 / 81 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Whole test sets: what coverage cannot see}} \\
+Edit $-$ best fix, strict, per sample & $+$3.1 [0.6, 5.6] & $+$9.3 [7.9, 10.8] & $+$8.6 [7.1, 10.1] & $+$1.7 [0.1, 3.3] \\
+Both finish: edit / thinking off (\%) & 77.5 / 65.2 & 72.9 / 60.4 & 72.6 / 60.5 & -- \\
+Edit $-$ voting thinking off, $\le$ edit's tokens & $+$0.1 [$-$2.6, 2.9] & $+$0.3 [$-$1.6, 2.2] & $+$9.4 [7.9, 10.9] & -- \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Beyond reach, on always-looping problems: correct answers within the decoding reach (\%)}} \\
+Edit, all fixes / thinking on & 97.7 / 88.0 & 99.3 / 97.0 & 87.5$^{c}$ & -- \\
+Qwen3.5-2B, random / most reliable & 92.0 / 93.8 & 96.6 / 97.1 & 52.9$^{c}$ & -- \\
+The distilled 0.8B, three runs & 97.2--97.4 & 97.1--97.3 & 83.3--87.5$^{c}$ & -- \\
+Own-answer fine-tunes, six runs & 97.5--98.7 & 98.3--98.9 & 88.4--94.4$^{c}$ & -- \\
+Self-training, thinking-off answers, two runs & 95.1--96.4 & 98.5--98.8 & 82.8--82.9$^{c}$ & -- \\
+\midrule
+Released $-$ own (points) & $-$0.7 [$-$5.1, 2.9] & $-$1.7 [$-$3.3, $-$0.2] & $-$5.5 [$-$7.8, $-$3.3] & $-$0.7 [$-$4.0, 2.6] \\
+Thinking off: edit $-$ base (points) & $+$3.7 [1.0, 6.5] & $-$2.0 [$-$3.7, $-$0.3] & $+$3.7 [1.8, 5.6] & -- \\
+\quad same, where both finish$^{f}$ & $-$0.6 [$-$3.6, 2.5] & $-$2.5 [$-$4.3, $-$0.7] & $-$0.6 [$-$2.6, 1.5] & -- \\
+\bottomrule
+\end{tabular}
+\caption{Table~\ref{tab:headline} in detail, with MedQA (Qwen3.5-0.8B, 4 samples per problem; points unless \%; 95\% intervals). $^{t}$Thinking off, full budget; MedQA: $T = 1.0$. $^{c}$Chance-corrected. Most reliable: the 2B's answers on as many problems as the edit solves, those it solves most often. $^{f}$On the samples both finish.
+}
+\label{tab:summary}
+\end{table*}

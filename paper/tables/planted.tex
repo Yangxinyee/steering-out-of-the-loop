@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrrrl@{}}
+\toprule
+Planted & Correct & Planted right & Dose & Others beyond & Coverage & Per problem & Fix $-$ model \\
+\midrule
+0 & 660 & 0 & 0.0 & 2.0 & 98.0 & 95.3 & $-$5.0 [$-$7.9, $-$2.3] \\
+4 & 668 & 8 & 1.2 & 2.3 & 96.6 & 94.4 & $-$3.4 [$-$6.7, $-$0.1] \\
+10 & 688 & 24 & 3.5 & 2.0 & 94.6 & 93.3 & $-$1.6 [$-$5.2, 2.0] \\
+22 & 708 & 56 & 7.9 & 0.6 & 91.5 & 91.0 & $+$1.6 [$-$2.3, 6.1] \\
+50 & 814 & 152 & 18.7 & 0.5 & 81.0 & 83.7 & $+$11.9 [6.4, 17.3]$^{f}$ \\
+\bottomrule
+\end{tabular}
+\caption{The planted fine-tunes on MATH-500's always-looping problems (4 samples each): planted problems, correct answers, those on planted problems, dose, the share of the other answers beyond reach and coverage (\%), and the closest fix's own coverage minus the model's (points, 95\% intervals; $^{f}$flagged).}
+\label{tab:planted}
+\end{table*}

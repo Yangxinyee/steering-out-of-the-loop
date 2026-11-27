@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{MATH-500} & \multicolumn{2}{c}{GSM8K} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Mixed into & 2B & Dist. & 2B & Dist. \\
+\midrule
+$T = 1.0$ & 35 & 60 & 20 & 25 \\
+Budget forcing & 15 & 35 & 15 & 15 \\
+Loop stop & 15 & 35 & 15 & 15 \\
+End-of-thinking bias & 15 & $>$60 & 10 & 20 \\
+Repetition penalty & 20 & 60 & 15 & 20 \\
+Prompt only & 70 & $>$80 & 50 & 60 \\
+Thinking off, 8k & 20 & $>$50 & 15 & 20 \\
+Thinking off, full budget & 25 & $>$50 & 15 & 25 \\
+\midrule
+Agent's edit$^{a}$ & $>$50 & $>$50 & 50 & $>$50 \\
+\bottomrule
+\end{tabular}
+\caption{Share (\%) of Qwen3.5-2B's or the distilled 0.8B's correct answers, mixed into a fix's, from which the mixture falls below the fix's own coverage against the other seven ($>$$x$: at no share tested, up to $x$). $^{a}$Into the edit's answers, judged by the flag rule.}
+\label{tab:mix}
+\end{table}

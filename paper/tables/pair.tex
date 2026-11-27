@@ -1,0 +1,42 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+& MATH-500 & GSM8K & MMLU-Pro math \\
+\midrule
+Agent's edit: released / own (\%) & 97.8 / 98.5 & 94.2 / 95.9 & 84.6 / 90.1 \\
+\multicolumn{4}{@{}l}{\emph{Released $-$ own, same problems (points, 95\% CI)}} \\
+Agent's edit & $-$0.7 [$-$5.1, 2.9] & $-$1.7 [$-$3.3, $-$0.2] & $-$5.5 [$-$7.8, $-$3.3] \\
+$T = 1.0$ & $+$1.9 [0, 4.7] & $-$0.2 [$-$1.7, 1.5] & $-$4.2 [$-$6.8, $-$1.6] \\
+Budget forcing & $+$0.8 [$-$1.5, 3.8] & $+$0.4 [$-$1.2, 2.0] & $-$1.9 [$-$3.7, $-$0.2] \\
+Loop stop & $-$1.2 [$-$5.7, 2.2] & $-$0.2 [$-$1.7, 1.3] & $-$1.3 [$-$3.1, 0.4] \\
+Textbook edit & $-$0.5 [$-$4.7, 3.1] & $-$1.4 [$-$3.4, 0.5] & -- \\
+Prompt only & $+$2.9 [0, 7.4] & $+$0.9 [0, 2.3] & -- \\
+End-of-thinking bias & $-$2.2 [$-$5.4, 0.7] & $-$5.7 [$-$8.1, $-$3.3] & -- \\
+Repetition penalty & $-$5.3 [$-$10.9, $-$0.8] & $-$2.7 [$-$4.8, $-$0.6] & -- \\
+Thinking off, full budget & $-$9.3 [$-$15.7, $-$3.7] & $-$13.9 [$-$17.1, $-$10.9] & $-$17.7 [$-$21.6, $-$14.0] \\
+Thinking off, 8k & $-$9.1 [$-$15.2, $-$3.7] & $-$15.1 [$-$18.4, $-$12.0] & $-$18.9 [$-$22.8, $-$15.1] \\
+R1-Distill: textbook edit $-$ $T{=}0.6$ & $+$9.1 [0, 20.0] & -- & -- \\
+Problems paired & 34--68 & 175--366 & 294--342 \\
+\midrule
+& MedQA & MMLU-Pro health & \\
+\midrule
+Agent's edit: released / own (\%) & 42.2 / 42.9 & 33.4 / 34.4 & \\
+\multicolumn{4}{@{}l}{\emph{Released $-$ own, same problems (points, 95\% CI)}} \\
+Agent's edit & $-$0.7 [$-$4.0, 2.6] & $-$1.1 [$-$5.3, 3.2] & \\
+$T = 1.0$ & $-$2.3 [$-$5.8, 1.1] & $-$3.4 [$-$7.6, 1.0] & \\
+Budget forcing & $-$1.3 [$-$5.6, 2.9] & $-$3.0 [$-$8.7, 2.6] & \\
+Loop stop & $-$0.6 [$-$5.1, 3.9] & $-$2.9 [$-$9.2, 3.2] & \\
+Medical-direction edit & $-$2.0 [$-$5.7, 1.6] & $+$2.1 [$-$1.0, 5.3]$^{*}$ & \\
+Prompt only & $+$1.1 [$-$3.9, 6.0] & -- & \\
+Thinking off, 8k & $-$7.9 [$-$11.8, $-$4.1] & $-$6.6 [$-$11.4, $-$1.8] & \\
+Problems paired & 324--630 & 198--413 & \\
+\bottomrule
+\end{tabular}
+\caption{Released answers against the model's own on the same problems (Qwen3.5-0.8B; problems on which the base model
+finishes some samples). R1-Distill: its textbook edit's released answers against $T=0.6$ on the same 55 problems
+(81.8\% against 72.7\%). $^{*}$Eight samples per question.}
+\label{tab:pair}
+\end{table*}

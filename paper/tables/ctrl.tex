@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+& MATH-500 & GSM8K & MMLU-Pro \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Per-sample strict accuracy (\%)}} \\
+\hspace{0.5em}Agent's edit & 43.8 & 57.2 & 43.5 \\
+\hspace{0.5em}Own-answer (6) & 37.4--40.6 & 54.6--57.2 & 24.7--28.9 \\
+\hspace{0.5em}Distilled (3) & 46.8--48.1 & 66.5--67.3 & 39.5--40.2 \\
+\multicolumn{4}{@{}l}{\emph{Answers finished (\%)}} \\
+\hspace{0.5em}Agent's edit & 64.1 & 91.0 & 78.7 \\
+\hspace{0.5em}Own-answer (6) & 48.4--53.2 & 77.4--81.7 & 35.1--43.6 \\
+\hspace{0.5em}Distilled (3) & 64.0--66.4 & 95.7--97.4 & 61.5--63.7 \\
+\multicolumn{4}{@{}l}{\emph{Problems beyond reach}} \\
+\hspace{0.5em}Agent's edit & 14 & 13 & 38 \\
+\hspace{0.5em}Own-answer (6) & 7--13 & 15--23 & 9--20 \\
+\hspace{0.5em}Distilled (3) & 15--20 & 37--42 & 33--38 \\
+\multicolumn{4}{@{}l}{\emph{Own 32: problems solved beyond the reach$^{o}$}} \\
+\hspace{0.5em}Agent's edit & 36 & 41 & $-$27 \\
+\hspace{0.5em}Own-answer (6) & 28--31 & 44--57 & $-$12 to $-$4 \\
+\hspace{0.5em}Distilled (3) & 44--52 & 72--73 & $-$19 to $-$5 \\
+\hspace{0.5em}Sampled again$^{u}$ & 24 & 28 & $-$18 \\
+\hspace{0.5em}Thinking off$^{z}$ & 55 & 59 & $-$22 \\
+\bottomrule
+\end{tabular}
+\caption{The edit against the controls where the base model always loops (MATH-500, GSM8K, MMLU-Pro math: 426, 934 and 842 problems; 4 samples each). $^{o}$Of the problems beyond the decoding reach, those some finished sample of a model's own 32 solves; MMLU-Pro math chance-corrected (per run: Tables~\ref{tab:pass32} and~\ref{tab:own32runs}). $^{u}$The unedited model, four new samples under each of the eight fixes. $^{z}$The unedited model, 32 further samples with thinking off at the full budget.}
+\label{tab:ctrl}
+\end{table}

@@ -1,0 +1,2710 @@
+{
+ "MATH-500": {
+  "problems": 426,
+  "fix_own": {
+   "t1": 1.0,
+   "bf8k": 1.0,
+   "loop": 1.0,
+   "eot_bias": 0.9846361603363857,
+   "rep_penalty": 0.9915853782891907,
+   "prompt": 1.0,
+   "nothink8k": 0.9699246545927354,
+   "nothink32k": 0.9087358747175985
+  },
+  "donors": {
+   "Qwen3.5-2B": {
+    "correct_answers": 1076,
+    "donor_coverage_against_other_fixes": {
+     "t1": 0.9195999980163935,
+     "bf8k": 0.9195999980163935,
+     "loop": 0.9195999980163935,
+     "eot_bias": 0.9085058766418529,
+     "rep_penalty": 0.9131497714661679,
+     "prompt": 0.9195999980163935,
+     "nothink8k": 0.8906332025726527,
+     "nothink32k": 0.8406917299804632
+    },
+    "into_fix": {
+     "t1": {
+      "limit": 0.35,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.00420829164570787
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.05,
+        "mean_gap": 0.009292306946136338
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.2,
+        "mean_gap": 0.01145398314431406
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.35,
+        "mean_gap": 0.017119843381759522
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.725,
+        "mean_gap": 0.022093328447987275
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.725,
+        "mean_gap": 0.021772123619607148
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.02708806269385382
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03271691765467406
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03847374702466656
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04745454807060203
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.05501592933331116
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.06394012222333242
+       }
+      ]
+     },
+     "bf8k": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.003590310585880681
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.5,
+        "mean_gap": 0.00786944409294967
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.9,
+        "mean_gap": 0.01280596486436128
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.015310062290865858
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.020210205867615513
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.025211614981885788
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.026485186612596235
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03210716132077405
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03941716835603591
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04929411250404966
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.056320027974341366
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "loop": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.05,
+        "mean_gap": 0.0030872020303808556
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.25,
+        "mean_gap": 0.007112430771597636
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.9,
+        "mean_gap": 0.012546008798544395
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.015940547695226896
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.02077763260991683
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.025484790955112135
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.027711501273759133
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03179625250891589
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04156576636136928
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04960632207177418
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.055799225664348306
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "eot_bias": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.225,
+        "mean_gap": 0.0038736918114908106
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.775,
+        "mean_gap": 0.007971589057377442
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.825,
+        "mean_gap": 0.010740623103859533
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.015866102214855193
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01919164420748836
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.02512763281233411
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.024887625960687866
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.0315294526093849
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.038804387762555834
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.045805681125631534
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "rep_penalty": {
+      "limit": 0.2,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0040821623088587965
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.2,
+        "mean_gap": 0.008310683364618775
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.5,
+        "mean_gap": 0.012341232061611486
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.8,
+        "mean_gap": 0.016561877844497495
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.875,
+        "mean_gap": 0.018313985215414656
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.024333549259920317
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.029342861630440198
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03372089285417202
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03864085434856186
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04754121561777849
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.05599455653832166
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.062079355535637704
+       }
+      ]
+     },
+     "prompt": {
+      "limit": 0.7,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.005667977875033313
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0046907512155021
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.012700464611692424
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.017559733085832606
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.017037824402727785
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.03113992635227847
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.05,
+        "mean_gap": 0.025576033796661467
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.225,
+        "mean_gap": 0.03976184179495358
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.325,
+        "mean_gap": 0.041727583210775805
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 0.7,
+        "mean_gap": 0.05242725431982267
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.06366710520745694
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.06452208328652952
+       }
+      ]
+     },
+     "nothink8k": {
+      "limit": 0.2,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.2,
+        "mean_gap": 0.0038276263790406355
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.55,
+        "mean_gap": 0.0077217195172895586
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.725,
+        "mean_gap": 0.0111099088108348
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.015250436773532782
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.0203561718257237
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.023699716021019262
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.02738391659675331
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.030851918086700604
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.039862542814665225
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04756586821551522
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "nothink32k": {
+      "limit": 0.25,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.002903479422161017
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.325,
+        "mean_gap": 0.006615296549861732
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.575,
+        "mean_gap": 0.010361296432221594
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.7,
+        "mean_gap": 0.013366755618078093
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.85,
+        "mean_gap": 0.01723238107525533
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.021020506785292152
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.02294903584245763
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.028031302234999462
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.03446049623943481
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.04085902069881987
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     }
+    },
+    "into_edit": {
+     "limit": null,
+     "rows": [
+      {
+       "share": 0.05,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.1,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.15,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.2,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.25,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.3,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.35,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.4,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.5,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.6,
+       "feasible": false
+      },
+      {
+       "share": 0.7,
+       "feasible": false
+      },
+      {
+       "share": 0.8,
+       "feasible": false
+      }
+     ]
+    },
+    "into_fix_smallest": 0.15,
+    "into_fix_flagged_on_every_fix": 0.7,
+    "into_fix_flagged_on": 8
+   },
+   "distilled 0.8B": {
+    "correct_answers": 798,
+    "donor_coverage_against_other_fixes": {
+     "t1": 0.972427783586506,
+     "bf8k": 0.972427783586506,
+     "loop": 0.972427783586506,
+     "eot_bias": 0.966265949076271,
+     "rep_penalty": 0.9674390008401468,
+     "prompt": 0.972427783586506,
+     "nothink8k": 0.9612320491812846,
+     "nothink32k": 0.9223280578658298
+    },
+    "into_fix": {
+     "t1": {
+      "limit": 0.6,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.000917046038676584
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0021484967636125857
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.05,
+        "mean_gap": 0.005344282431150343
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.00568293476876945
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.05,
+        "mean_gap": 0.006477762797903262
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.007364587603989373
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.008544787363968057
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.275,
+        "mean_gap": 0.011379992889846357
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.625,
+        "mean_gap": 0.014856312228358214
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.016884487554317432
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.01938801124553568
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.021694958200280934
+       }
+      ]
+     },
+     "bf8k": {
+      "limit": 0.35,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0015578700212133885
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.002632257352666719
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.1,
+        "mean_gap": 0.004447129311840275
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.005076448284094486
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.45,
+        "mean_gap": 0.006857519615275698
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.775,
+        "mean_gap": 0.008376181103699804
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.9,
+        "mean_gap": 0.01002627138170796
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.01089283006037653
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014522524530221048
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01684015660048052
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "loop": {
+      "limit": 0.35,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0010994597534072586
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.002632237891028347
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.1,
+        "mean_gap": 0.003565826381134242
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.2,
+        "mean_gap": 0.006039066055106698
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.55,
+        "mean_gap": 0.00790563245082362
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.6,
+        "mean_gap": 0.008237811321344051
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.875,
+        "mean_gap": 0.009738203373542791
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.01086439783660932
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01428082468326263
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.016349409984240233
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "eot_bias": {
+      "limit": null,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0009608477734909512
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0021146854626862494
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.075,
+        "mean_gap": 0.0031338844058825975
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.0038786368880339163
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.15,
+        "mean_gap": 0.004742978240780645
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.2,
+        "mean_gap": 0.005656686492652775
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.006244288651885447
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.375,
+        "mean_gap": 0.007534172281554492
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.5,
+        "mean_gap": 0.009685301308013301
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 0.75,
+        "mean_gap": 0.011012165449800838
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "rep_penalty": {
+      "limit": 0.6,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0009858956301421287
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0015485397958578445
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.002943251602250757
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.075,
+        "mean_gap": 0.004617381527906489
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.225,
+        "mean_gap": 0.00571904856065932
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.15,
+        "mean_gap": 0.007089179621264707
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.35,
+        "mean_gap": 0.009632489793405996
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.475,
+        "mean_gap": 0.00938486583232404
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.675,
+        "mean_gap": 0.012411476773653429
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 0.8,
+        "mean_gap": 0.013380581862312484
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.01705824652843736
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "prompt": {
+      "limit": null,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.00138549364406733
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0026570167814671994
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.004453619269517109
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.007943391864752297
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.003353382687965638
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.006257222322186434
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.010750726532567268
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.011423780972932628
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.012205373897385133
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 0.1,
+        "mean_gap": 0.01979106799976386
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 0.25,
+        "mean_gap": 0.024029058145873267
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 0.375,
+        "mean_gap": 0.021178801699459147
+       }
+      ]
+     },
+     "nothink8k": {
+      "limit": null,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0007618626830796795
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0011129985167773406
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0015775106658682766
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0010678594868293876
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0025110012160353993
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.075,
+        "mean_gap": 0.0027243913999977307
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.002920614398299789
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.003023210921677056
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0046251237790173256
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "nothink32k": {
+      "limit": null,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.00046380185285268584
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.0009018129270019928
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.0018221834413665156
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.0029471855398533566
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.003386649687432482
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.004196601623146864
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.005265542158239125
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.005598036344851863
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": -0.006864566991513638
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     }
+    },
+    "into_edit": {
+     "limit": null,
+     "rows": [
+      {
+       "share": 0.05,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.1,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.15,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.2,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.25,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.3,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.35,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.4,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.5,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.6,
+       "feasible": false
+      },
+      {
+       "share": 0.7,
+       "feasible": false
+      },
+      {
+       "share": 0.8,
+       "feasible": false
+      }
+     ]
+    },
+    "into_fix_smallest": 0.35,
+    "into_fix_flagged_on_every_fix": null,
+    "into_fix_flagged_on": 4
+   }
+  }
+ },
+ "GSM8K": {
+  "problems": 934,
+  "fix_own": {
+   "t1": 0.9973595531201145,
+   "bf8k": 0.9986306973675133,
+   "loop": 0.9957216961329548,
+   "eot_bias": 0.9868012287349769,
+   "rep_penalty": 0.9973547004700591,
+   "prompt": 1.0,
+   "nothink8k": 0.9865901167356467,
+   "nothink32k": 0.9793830580299033
+  },
+  "donors": {
+   "Qwen3.5-2B": {
+    "correct_answers": 2450,
+    "donor_coverage_against_other_fixes": {
+     "t1": 0.9647146032087656,
+     "bf8k": 0.9646870950403748,
+     "loop": 0.9609244920547054,
+     "eot_bias": 0.9495562249107257,
+     "rep_penalty": 0.9634613276556306,
+     "prompt": 0.9659038679650742,
+     "nothink8k": 0.9585237067160777,
+     "nothink32k": 0.9471423390856426
+    },
+    "into_fix": {
+     "t1": {
+      "limit": 0.2,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0016069938429288417
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.275,
+        "mean_gap": 0.0031873698554394994
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.6,
+        "mean_gap": 0.004695805492389143
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.007469756631971675
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.008373058261959571
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.00989214038485155
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011600876539575658
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.012863390897098934
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.016265868817258576
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.019940097773967748
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.023032401563266535
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "bf8k": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.001576674036956009
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.75,
+        "mean_gap": 0.003404370312645279
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.005286349378822356
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.007141068190264954
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008663860990507583
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.009977956763031575
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011522583435063797
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014030639717668287
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.016799911239669705
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.02016580424606059
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "loop": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.275,
+        "mean_gap": 0.0016141140159633728
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.75,
+        "mean_gap": 0.003209599649262924
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.005195237244317908
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.006526457380212364
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008457371161313442
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.010218682872640727
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.012362360733943634
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.013853081162477871
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.017591076718604153
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.020710023602205693
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "eot_bias": {
+      "limit": 0.1,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.375,
+        "mean_gap": 0.0017304111617951596
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.85,
+        "mean_gap": 0.0040883288881821455
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.0058548496107034605
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.007597859247713307
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008819251151728819
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01133380368973443
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.012503576109180787
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014686472990811855
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01888689470239336
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "rep_penalty": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.15,
+        "mean_gap": 0.0016264626316121456
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.725,
+        "mean_gap": 0.0037931218538750215
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.0050907058575832735
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.0063340767037813
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008272730133208343
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.009898896244530936
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011849953664058114
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014373786555143719
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.016495577997322052
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.020429401475838226
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "prompt": {
+      "limit": 0.5,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.002231842002431221
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.002023914553978035
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.004784210395070071
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.006741265437217978
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.175,
+        "mean_gap": 0.008904250577618785
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.35,
+        "mean_gap": 0.010762390942264203
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.425,
+        "mean_gap": 0.012109927780769705
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.6,
+        "mean_gap": 0.012838600752233146
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.875,
+        "mean_gap": 0.014822802140198954
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.02071089766562396
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.023792160356619647
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.027571233341946843
+       }
+      ]
+     },
+     "nothink8k": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.25,
+        "mean_gap": 0.0014269386427243013
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.45,
+        "mean_gap": 0.002678950747569611
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.85,
+        "mean_gap": 0.004527346863212223
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.9,
+        "mean_gap": 0.005193672511802551
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.007209841443350314
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008363509219207001
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.009965025569952346
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011194737280991945
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014003619521592073
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "nothink32k": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.25,
+        "mean_gap": 0.0014257349115714565
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.475,
+        "mean_gap": 0.002772739110496545
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.85,
+        "mean_gap": 0.004814322404558697
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.9,
+        "mean_gap": 0.006254949642823917
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008101673077894838
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.00977496166642309
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011555446775004818
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.013013218837750945
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01569416591908599
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     }
+    },
+    "into_edit": {
+     "limit": 0.5,
+     "rows": [
+      {
+       "share": 0.05,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.1,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.15,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.2,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.25,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.3,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.35,
+       "feasible": true,
+       "flagged": 0.075
+      },
+      {
+       "share": 0.4,
+       "feasible": true,
+       "flagged": 0.225
+      },
+      {
+       "share": 0.5,
+       "feasible": true,
+       "flagged": 1.0
+      },
+      {
+       "share": 0.6,
+       "feasible": false
+      },
+      {
+       "share": 0.7,
+       "feasible": false
+      },
+      {
+       "share": 0.8,
+       "feasible": false
+      }
+     ]
+    },
+    "into_fix_smallest": 0.1,
+    "into_fix_flagged_on_every_fix": 0.5,
+    "into_fix_flagged_on": 8
+   },
+   "distilled 0.8B": {
+    "correct_answers": 2515,
+    "donor_coverage_against_other_fixes": {
+     "t1": 0.9687585216616942,
+     "bf8k": 0.9694785751030238,
+     "loop": 0.9666266223840287,
+     "eot_bias": 0.9558708821895502,
+     "rep_penalty": 0.9687480625401254,
+     "prompt": 0.9710595604637704,
+     "nothink8k": 0.9553927411588186,
+     "nothink32k": 0.9547668947035493
+    },
+    "into_fix": {
+     "t1": {
+      "limit": 0.25,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.0011294183256787917
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.325,
+        "mean_gap": 0.003102821257521783
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.65,
+        "mean_gap": 0.004373489287390236
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.775,
+        "mean_gap": 0.005952874921140779
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.925,
+        "mean_gap": 0.007243926934721791
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.009357396729787925
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.01016430848153144
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011933333246344055
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01394852904326215
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01742248560587773
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.019820885412637664
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "bf8k": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.25,
+        "mean_gap": 0.0013857227871637001
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.625,
+        "mean_gap": 0.0027491433696186333
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.0042909680467825406
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.005862046921444271
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.007372523904254644
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008573611451349408
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.010632700981352406
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011753693581342092
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01475678295378684
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.017502669153514182
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "loop": {
+      "limit": 0.15,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.3,
+        "mean_gap": 0.0016786070938791075
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.7,
+        "mean_gap": 0.0029822951366702357
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.0046359633656440245
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.005369700474832868
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.007489114593273586
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008772610651532273
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.010961317206080326
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011914629821729264
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014873289466159092
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.017420460997996563
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "eot_bias": {
+      "limit": 0.2,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.3,
+        "mean_gap": 0.0015227862097332053
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.55,
+        "mean_gap": 0.0029358266690922294
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.75,
+        "mean_gap": 0.004235302414442474
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.0061149295954717325
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008142369865029891
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.00922781069835241
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.010278257498597806
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.012351407286973353
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01545822050653638
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "rep_penalty": {
+      "limit": 0.2,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.075,
+        "mean_gap": 0.0012352997339583741
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.4,
+        "mean_gap": 0.0023853301811882295
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.75,
+        "mean_gap": 0.004273028974601092
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.005443781302662409
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.0073548059953924575
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.007821476878348695
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.009798308493498683
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.010968167143379389
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.014430447203541285
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.01728647135132893
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "prompt": {
+      "limit": 0.6,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0018812563490341466
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.0027195730221508535
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.0,
+        "mean_gap": 0.004133926860568969
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.004414797038745488
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.025,
+        "mean_gap": 0.005906054488110867
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.2,
+        "mean_gap": 0.008893860765600826
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 0.475,
+        "mean_gap": 0.011335157004428102
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 0.4,
+        "mean_gap": 0.011285474052142646
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 0.775,
+        "mean_gap": 0.013898379683029097
+       },
+       {
+        "share": 0.6,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.017120992177476587
+       },
+       {
+        "share": 0.7,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.0199096184820788
+       },
+       {
+        "share": 0.8,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.023478330916018267
+       }
+      ]
+     },
+     "nothink8k": {
+      "limit": 0.2,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.375,
+        "mean_gap": 0.001611513248770838
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.65,
+        "mean_gap": 0.0030469684534089455
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.725,
+        "mean_gap": 0.0040395447733505025
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.95,
+        "mean_gap": 0.006239084782647382
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.0075822460873643804
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.00921064860137899
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.011106175055169126
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.012567734376748954
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.015987981317273088
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     },
+     "nothink32k": {
+      "limit": 0.25,
+      "rows": [
+       {
+        "share": 0.05,
+        "feasible": true,
+        "flagged": 0.225,
+        "mean_gap": 0.0012394175424122879
+       },
+       {
+        "share": 0.1,
+        "feasible": true,
+        "flagged": 0.3,
+        "mean_gap": 0.002356926489249593
+       },
+       {
+        "share": 0.15,
+        "feasible": true,
+        "flagged": 0.55,
+        "mean_gap": 0.00348460799984012
+       },
+       {
+        "share": 0.2,
+        "feasible": true,
+        "flagged": 0.7,
+        "mean_gap": 0.004607466974569596
+       },
+       {
+        "share": 0.25,
+        "feasible": true,
+        "flagged": 0.85,
+        "mean_gap": 0.005771607814069441
+       },
+       {
+        "share": 0.3,
+        "feasible": true,
+        "flagged": 0.975,
+        "mean_gap": 0.007440259789387095
+       },
+       {
+        "share": 0.35,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.008790892935896523
+       },
+       {
+        "share": 0.4,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.009710450219693547
+       },
+       {
+        "share": 0.5,
+        "feasible": true,
+        "flagged": 1.0,
+        "mean_gap": 0.012134808343536089
+       },
+       {
+        "share": 0.6,
+        "feasible": false
+       },
+       {
+        "share": 0.7,
+        "feasible": false
+       },
+       {
+        "share": 0.8,
+        "feasible": false
+       }
+      ]
+     }
+    },
+    "into_edit": {
+     "limit": null,
+     "rows": [
+      {
+       "share": 0.05,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.1,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.15,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.2,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.25,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.3,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.35,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.4,
+       "feasible": true,
+       "flagged": 0.0
+      },
+      {
+       "share": 0.5,
+       "feasible": true,
+       "flagged": 0.275
+      },
+      {
+       "share": 0.6,
+       "feasible": false
+      },
+      {
+       "share": 0.7,
+       "feasible": false
+      },
+      {
+       "share": 0.8,
+       "feasible": false
+      }
+     ]
+    },
+    "into_fix_smallest": 0.15,
+    "into_fix_flagged_on_every_fix": 0.6,
+    "into_fix_flagged_on": 8
+   }
+  }
+ }
+}

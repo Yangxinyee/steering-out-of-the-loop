@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# raw generations (released separately) and model folders
+results/runs/**/*.jsonl
+/ckpt/
+# by-products of the figure script and the checks
+paper/figures/*.png
+paper/figures/alignment.json
+/rescore/
+/.expected/
+paper/figures/fig1_teaser.pdf

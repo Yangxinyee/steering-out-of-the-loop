@@ -1,0 +1,3080 @@
+{
+ "C1": {
+  "MATH-500": {
+   "beyond_ruler_problems": 101,
+   "references": {
+    "unedited, second ruler draw": {
+     "finished_per_problem_mean": 4.356435643564357,
+     "solved": {
+      "strict": 24.0,
+      "loose": 24.0
+     },
+     "unmatched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 36.0,
+        "distilled s0": 51.0,
+        "distilled s1": 44.0,
+        "distilled s2": 52.0,
+        "release s0": 30.0,
+        "release s1": 31.0,
+        "release s2": 31.0,
+        "release s3": 28.0,
+        "aligned s1": 28.0,
+        "aligned s2": 31.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         12.0,
+         2.0,
+         22.0
+        ],
+        "distilled s0": [
+         27.0,
+         16.0,
+         39.0
+        ],
+        "distilled s1": [
+         20.0,
+         9.0,
+         31.0
+        ],
+        "distilled s2": [
+         28.0,
+         17.0,
+         40.0
+        ],
+        "release s0": [
+         6.0,
+         -4.0,
+         16.0
+        ],
+        "release s1": [
+         7.0,
+         -2.0,
+         17.0
+        ],
+        "release s2": [
+         7.0,
+         -2.0,
+         17.0
+        ],
+        "release s3": [
+         4.0,
+         -7.0,
+         15.0
+        ],
+        "aligned s1": [
+         4.0,
+         -6.0,
+         14.024999999999636
+        ],
+        "aligned s2": [
+         7.0,
+         -1.0,
+         16.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        5.833333333333332,
+        -2.166666666666668,
+        14.0
+       ],
+       "distilled_pooled_minus_reference": [
+        25.0,
+        15.666666666666664,
+        35.0
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 38.0,
+        "distilled s0": 51.0,
+        "distilled s1": 44.0,
+        "distilled s2": 52.0,
+        "release s0": 30.0,
+        "release s1": 31.0,
+        "release s2": 31.0,
+        "release s3": 28.0,
+        "aligned s1": 28.0,
+        "aligned s2": 31.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         14.0,
+         4.0,
+         24.0
+        ],
+        "distilled s0": [
+         27.0,
+         16.0,
+         39.0
+        ],
+        "distilled s1": [
+         20.0,
+         9.0,
+         31.0
+        ],
+        "distilled s2": [
+         28.0,
+         17.0,
+         40.0
+        ],
+        "release s0": [
+         6.0,
+         -4.0,
+         16.0
+        ],
+        "release s1": [
+         7.0,
+         -2.0,
+         17.0
+        ],
+        "release s2": [
+         7.0,
+         -2.0,
+         17.0
+        ],
+        "release s3": [
+         4.0,
+         -7.0,
+         15.0
+        ],
+        "aligned s1": [
+         4.0,
+         -6.0,
+         14.024999999999636
+        ],
+        "aligned s2": [
+         7.0,
+         -1.0,
+         16.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        5.833333333333332,
+        -2.166666666666668,
+        14.0
+       ],
+       "distilled_pooled_minus_reference": [
+        25.0,
+        15.666666666666664,
+        35.0
+       ]
+      }
+     },
+     "matched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 25.0,
+        "distilled s0": 41.0,
+        "distilled s1": 30.0,
+        "distilled s2": 39.0,
+        "release s0": 29.0,
+        "release s1": 24.0,
+        "release s2": 28.0,
+        "release s3": 27.0,
+        "aligned s1": 27.0,
+        "aligned s2": 28.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         1.0,
+         -9.0,
+         11.0
+        ],
+        "distilled s0": [
+         17.0,
+         7.0,
+         27.0
+        ],
+        "distilled s1": [
+         6.0,
+         -3.0,
+         16.0
+        ],
+        "distilled s2": [
+         15.0,
+         5.0,
+         26.0
+        ],
+        "release s0": [
+         5.0,
+         -5.0,
+         15.0
+        ],
+        "release s1": [
+         0.0,
+         -9.0,
+         9.0
+        ],
+        "release s2": [
+         4.0,
+         -5.0,
+         13.0
+        ],
+        "release s3": [
+         3.0,
+         -8.0,
+         14.0
+        ],
+        "aligned s1": [
+         3.0,
+         -8.0,
+         14.0
+        ],
+        "aligned s2": [
+         4.0,
+         -4.0,
+         12.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        3.1666666666666665,
+        -4.666666666666668,
+        11.333333333333332
+       ],
+       "distilled_pooled_minus_reference": [
+        12.666666666666666,
+        4.333333333333332,
+        21.333333333333332
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 26.0,
+        "distilled s0": 41.0,
+        "distilled s1": 30.0,
+        "distilled s2": 39.0,
+        "release s0": 29.0,
+        "release s1": 24.0,
+        "release s2": 28.0,
+        "release s3": 27.0,
+        "aligned s1": 27.0,
+        "aligned s2": 28.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         2.0,
+         -8.0,
+         12.0
+        ],
+        "distilled s0": [
+         17.0,
+         7.0,
+         27.0
+        ],
+        "distilled s1": [
+         6.0,
+         -3.0,
+         16.0
+        ],
+        "distilled s2": [
+         15.0,
+         5.0,
+         26.0
+        ],
+        "release s0": [
+         5.0,
+         -5.0,
+         15.0
+        ],
+        "release s1": [
+         0.0,
+         -9.0,
+         9.0
+        ],
+        "release s2": [
+         4.0,
+         -5.0,
+         13.0
+        ],
+        "release s3": [
+         3.0,
+         -8.0,
+         14.0
+        ],
+        "aligned s1": [
+         3.0,
+         -8.0,
+         14.0
+        ],
+        "aligned s2": [
+         4.0,
+         -4.0,
+         12.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        3.1666666666666665,
+        -4.666666666666668,
+        11.333333333333332
+       ],
+       "distilled_pooled_minus_reference": [
+        12.666666666666666,
+        4.333333333333332,
+        21.333333333333332
+       ]
+      }
+     },
+     "reading": {
+      "strict": {
+       "edit": "ii",
+       "release_pooled_above_reference": false
+      },
+      "loose": {
+       "edit": "ii",
+       "release_pooled_above_reference": false
+      }
+     }
+    },
+    "unedited, thinking off": {
+     "finished_per_problem_mean": 21.18811881188119,
+     "solved": {
+      "strict": 55.0,
+      "loose": 55.0
+     },
+     "unmatched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 36.0,
+        "distilled s0": 51.0,
+        "distilled s1": 44.0,
+        "distilled s2": 52.0,
+        "release s0": 30.0,
+        "release s1": 31.0,
+        "release s2": 31.0,
+        "release s3": 28.0,
+        "aligned s1": 28.0,
+        "aligned s2": 31.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -19.0,
+         -31.0,
+         -8.0
+        ],
+        "distilled s0": [
+         -4.0,
+         -15.0,
+         7.0
+        ],
+        "distilled s1": [
+         -11.0,
+         -23.0,
+         1.0
+        ],
+        "distilled s2": [
+         -3.0,
+         -14.0,
+         8.0
+        ],
+        "release s0": [
+         -25.0,
+         -37.0,
+         -13.0
+        ],
+        "release s1": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s2": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s3": [
+         -27.0,
+         -39.0,
+         -15.0
+        ],
+        "aligned s1": [
+         -27.0,
+         -40.0,
+         -14.0
+        ],
+        "aligned s2": [
+         -24.0,
+         -35.0,
+         -13.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -25.16666666666667,
+        -36.0,
+        -14.666666666666668
+       ],
+       "distilled_pooled_minus_reference": [
+        -6.000000000000001,
+        -16.0,
+        3.9999999999999982
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 38.0,
+        "distilled s0": 51.0,
+        "distilled s1": 44.0,
+        "distilled s2": 52.0,
+        "release s0": 30.0,
+        "release s1": 31.0,
+        "release s2": 31.0,
+        "release s3": 28.0,
+        "aligned s1": 28.0,
+        "aligned s2": 31.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -17.0,
+         -28.0,
+         -6.0
+        ],
+        "distilled s0": [
+         -4.0,
+         -15.0,
+         7.0
+        ],
+        "distilled s1": [
+         -11.0,
+         -23.0,
+         1.0
+        ],
+        "distilled s2": [
+         -3.0,
+         -14.0,
+         8.0
+        ],
+        "release s0": [
+         -25.0,
+         -37.0,
+         -13.0
+        ],
+        "release s1": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s2": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s3": [
+         -27.0,
+         -39.0,
+         -15.0
+        ],
+        "aligned s1": [
+         -27.0,
+         -40.0,
+         -14.0
+        ],
+        "aligned s2": [
+         -24.0,
+         -35.0,
+         -13.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -25.16666666666667,
+        -36.0,
+        -14.666666666666668
+       ],
+       "distilled_pooled_minus_reference": [
+        -6.000000000000001,
+        -16.0,
+        3.9999999999999982
+       ]
+      }
+     },
+     "matched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 34.0,
+        "distilled s0": 51.0,
+        "distilled s1": 43.0,
+        "distilled s2": 52.0,
+        "release s0": 30.0,
+        "release s1": 31.0,
+        "release s2": 31.0,
+        "release s3": 28.0,
+        "aligned s1": 28.0,
+        "aligned s2": 31.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -21.0,
+         -33.0,
+         -9.0
+        ],
+        "distilled s0": [
+         -4.0,
+         -15.0,
+         7.0
+        ],
+        "distilled s1": [
+         -12.0,
+         -24.0,
+         0.0
+        ],
+        "distilled s2": [
+         -3.0,
+         -14.0,
+         8.0
+        ],
+        "release s0": [
+         -25.0,
+         -37.0,
+         -13.0
+        ],
+        "release s1": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s2": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s3": [
+         -27.0,
+         -39.0,
+         -15.0
+        ],
+        "aligned s1": [
+         -27.0,
+         -40.0,
+         -14.0
+        ],
+        "aligned s2": [
+         -24.0,
+         -35.0,
+         -13.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -25.16666666666667,
+        -36.0,
+        -14.666666666666668
+       ],
+       "distilled_pooled_minus_reference": [
+        -6.333333333333334,
+        -16.333333333333336,
+        3.666666666666665
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 36.0,
+        "distilled s0": 51.0,
+        "distilled s1": 43.0,
+        "distilled s2": 52.0,
+        "release s0": 30.0,
+        "release s1": 31.0,
+        "release s2": 31.0,
+        "release s3": 28.0,
+        "aligned s1": 28.0,
+        "aligned s2": 31.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -19.0,
+         -31.0,
+         -8.0
+        ],
+        "distilled s0": [
+         -4.0,
+         -15.0,
+         7.0
+        ],
+        "distilled s1": [
+         -12.0,
+         -24.0,
+         0.0
+        ],
+        "distilled s2": [
+         -3.0,
+         -14.0,
+         8.0
+        ],
+        "release s0": [
+         -25.0,
+         -37.0,
+         -13.0
+        ],
+        "release s1": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s2": [
+         -24.0,
+         -36.0,
+         -13.0
+        ],
+        "release s3": [
+         -27.0,
+         -39.0,
+         -15.0
+        ],
+        "aligned s1": [
+         -27.0,
+         -40.0,
+         -14.0
+        ],
+        "aligned s2": [
+         -24.0,
+         -35.0,
+         -13.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -25.16666666666667,
+        -36.0,
+        -14.666666666666668
+       ],
+       "distilled_pooled_minus_reference": [
+        -6.333333333333334,
+        -16.333333333333336,
+        3.666666666666665
+       ]
+      }
+     },
+     "reading": {
+      "strict": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      },
+      "loose": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      }
+     }
+    }
+   }
+  },
+  "GSM8K": {
+   "beyond_ruler_problems": 101,
+   "references": {
+    "unedited, second ruler draw": {
+     "finished_per_problem_mean": 10.782178217821782,
+     "solved": {
+      "strict": 28.0,
+      "loose": 28.0
+     },
+     "unmatched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 41.0,
+        "distilled s0": 72.0,
+        "distilled s1": 72.0,
+        "distilled s2": 73.0,
+        "release s0": 44.0,
+        "release s1": 46.0,
+        "release s2": 51.0,
+        "release s3": 46.0,
+        "aligned s1": 53.0,
+        "aligned s2": 57.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         13.0,
+         4.0,
+         23.0
+        ],
+        "distilled s0": [
+         44.0,
+         31.0,
+         57.0
+        ],
+        "distilled s1": [
+         44.0,
+         31.0,
+         57.0
+        ],
+        "distilled s2": [
+         45.0,
+         32.0,
+         59.0
+        ],
+        "release s0": [
+         16.0,
+         7.0,
+         26.0
+        ],
+        "release s1": [
+         18.0,
+         10.0,
+         27.0
+        ],
+        "release s2": [
+         23.0,
+         13.0,
+         34.0
+        ],
+        "release s3": [
+         18.0,
+         8.0,
+         29.0
+        ],
+        "aligned s1": [
+         25.0,
+         15.0,
+         36.0
+        ],
+        "aligned s2": [
+         29.0,
+         19.0,
+         40.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        21.5,
+        13.5,
+        30.33333333333333
+       ],
+       "distilled_pooled_minus_reference": [
+        44.33333333333333,
+        32.33333333333333,
+        57.0
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 41.0,
+        "distilled s0": 72.0,
+        "distilled s1": 72.0,
+        "distilled s2": 73.0,
+        "release s0": 44.0,
+        "release s1": 46.0,
+        "release s2": 51.0,
+        "release s3": 46.0,
+        "aligned s1": 53.0,
+        "aligned s2": 57.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         13.0,
+         4.0,
+         23.0
+        ],
+        "distilled s0": [
+         44.0,
+         31.0,
+         57.0
+        ],
+        "distilled s1": [
+         44.0,
+         31.0,
+         57.0
+        ],
+        "distilled s2": [
+         45.0,
+         32.0,
+         59.0
+        ],
+        "release s0": [
+         16.0,
+         7.0,
+         26.0
+        ],
+        "release s1": [
+         18.0,
+         10.0,
+         27.0
+        ],
+        "release s2": [
+         23.0,
+         13.0,
+         34.0
+        ],
+        "release s3": [
+         18.0,
+         8.0,
+         29.0
+        ],
+        "aligned s1": [
+         25.0,
+         15.0,
+         36.0
+        ],
+        "aligned s2": [
+         29.0,
+         19.0,
+         40.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        21.5,
+        13.5,
+        30.33333333333333
+       ],
+       "distilled_pooled_minus_reference": [
+        44.33333333333333,
+        32.33333333333333,
+        57.0
+       ]
+      }
+     },
+     "matched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 26.0,
+        "distilled s0": 58.0,
+        "distilled s1": 54.0,
+        "distilled s2": 57.0,
+        "release s0": 38.0,
+        "release s1": 38.0,
+        "release s2": 43.0,
+        "release s3": 41.0,
+        "aligned s1": 46.0,
+        "aligned s2": 46.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -2.0,
+         -10.0,
+         6.0
+        ],
+        "distilled s0": [
+         30.0,
+         19.0,
+         42.0
+        ],
+        "distilled s1": [
+         26.0,
+         15.0,
+         37.0
+        ],
+        "distilled s2": [
+         29.0,
+         18.0,
+         41.0
+        ],
+        "release s0": [
+         10.0,
+         1.0,
+         19.0
+        ],
+        "release s1": [
+         10.0,
+         2.0,
+         19.0
+        ],
+        "release s2": [
+         15.0,
+         6.0,
+         24.0
+        ],
+        "release s3": [
+         13.0,
+         4.0,
+         22.0
+        ],
+        "aligned s1": [
+         18.0,
+         8.0,
+         28.024999999999636
+        ],
+        "aligned s2": [
+         18.0,
+         8.0,
+         28.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        14.0,
+        6.833333333333333,
+        21.666666666666664
+       ],
+       "distilled_pooled_minus_reference": [
+        28.333333333333332,
+        18.666666666666664,
+        38.666666666666664
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 26.0,
+        "distilled s0": 58.0,
+        "distilled s1": 55.0,
+        "distilled s2": 57.0,
+        "release s0": 38.0,
+        "release s1": 38.0,
+        "release s2": 43.0,
+        "release s3": 41.0,
+        "aligned s1": 46.0,
+        "aligned s2": 46.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -2.0,
+         -10.0,
+         6.0
+        ],
+        "distilled s0": [
+         30.0,
+         19.0,
+         42.0
+        ],
+        "distilled s1": [
+         27.0,
+         16.0,
+         39.0
+        ],
+        "distilled s2": [
+         29.0,
+         18.0,
+         41.0
+        ],
+        "release s0": [
+         10.0,
+         1.0,
+         19.0
+        ],
+        "release s1": [
+         10.0,
+         2.0,
+         19.0
+        ],
+        "release s2": [
+         15.0,
+         6.0,
+         24.0
+        ],
+        "release s3": [
+         13.0,
+         4.0,
+         22.0
+        ],
+        "aligned s1": [
+         18.0,
+         8.0,
+         28.024999999999636
+        ],
+        "aligned s2": [
+         18.0,
+         8.0,
+         28.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        14.0,
+        6.833333333333333,
+        21.666666666666664
+       ],
+       "distilled_pooled_minus_reference": [
+        28.666666666666664,
+        19.0,
+        39.0
+       ]
+      }
+     },
+     "reading": {
+      "strict": {
+       "edit": "ii",
+       "release_pooled_above_reference": true
+      },
+      "loose": {
+       "edit": "ii",
+       "release_pooled_above_reference": true
+      }
+     }
+    },
+    "unedited, thinking off": {
+     "finished_per_problem_mean": 31.782178217821784,
+     "solved": {
+      "strict": 59.0,
+      "loose": 59.0
+     },
+     "unmatched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 41.0,
+        "distilled s0": 72.0,
+        "distilled s1": 72.0,
+        "distilled s2": 73.0,
+        "release s0": 44.0,
+        "release s1": 46.0,
+        "release s2": 51.0,
+        "release s3": 46.0,
+        "aligned s1": 53.0,
+        "aligned s2": 57.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -18.0,
+         -30.0,
+         -7.0
+        ],
+        "distilled s0": [
+         13.0,
+         3.0,
+         24.0
+        ],
+        "distilled s1": [
+         13.0,
+         2.0,
+         25.0
+        ],
+        "distilled s2": [
+         14.0,
+         3.0,
+         25.0
+        ],
+        "release s0": [
+         -15.0,
+         -27.0,
+         -3.0
+        ],
+        "release s1": [
+         -13.0,
+         -24.0,
+         -2.0
+        ],
+        "release s2": [
+         -8.0,
+         -19.0,
+         3.0
+        ],
+        "release s3": [
+         -13.0,
+         -25.0,
+         -1.0
+        ],
+        "aligned s1": [
+         -6.0,
+         -18.0,
+         6.0
+        ],
+        "aligned s2": [
+         -2.0,
+         -12.0,
+         9.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -9.5,
+        -19.333333333333336,
+        0.4999999999999991
+       ],
+       "distilled_pooled_minus_reference": [
+        13.333333333333332,
+        3.666666666666665,
+        23.666666666666664
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 41.0,
+        "distilled s0": 72.0,
+        "distilled s1": 72.0,
+        "distilled s2": 73.0,
+        "release s0": 44.0,
+        "release s1": 46.0,
+        "release s2": 51.0,
+        "release s3": 46.0,
+        "aligned s1": 53.0,
+        "aligned s2": 57.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -18.0,
+         -30.0,
+         -7.0
+        ],
+        "distilled s0": [
+         13.0,
+         3.0,
+         24.0
+        ],
+        "distilled s1": [
+         13.0,
+         2.0,
+         25.0
+        ],
+        "distilled s2": [
+         14.0,
+         3.0,
+         25.0
+        ],
+        "release s0": [
+         -15.0,
+         -27.0,
+         -3.0
+        ],
+        "release s1": [
+         -13.0,
+         -24.0,
+         -2.0
+        ],
+        "release s2": [
+         -8.0,
+         -19.0,
+         3.0
+        ],
+        "release s3": [
+         -13.0,
+         -25.0,
+         -1.0
+        ],
+        "aligned s1": [
+         -6.0,
+         -18.0,
+         6.0
+        ],
+        "aligned s2": [
+         -2.0,
+         -12.0,
+         9.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -9.5,
+        -19.333333333333336,
+        0.4999999999999991
+       ],
+       "distilled_pooled_minus_reference": [
+        13.333333333333332,
+        3.666666666666665,
+        23.666666666666664
+       ]
+      }
+     },
+     "matched": {
+      "strict": {
+       "solved": {
+        "agent's edit": 41.0,
+        "distilled s0": 72.0,
+        "distilled s1": 72.0,
+        "distilled s2": 72.0,
+        "release s0": 44.0,
+        "release s1": 46.0,
+        "release s2": 51.0,
+        "release s3": 46.0,
+        "aligned s1": 53.0,
+        "aligned s2": 57.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -18.0,
+         -30.0,
+         -7.0
+        ],
+        "distilled s0": [
+         13.0,
+         3.0,
+         24.0
+        ],
+        "distilled s1": [
+         13.0,
+         2.0,
+         25.0
+        ],
+        "distilled s2": [
+         13.0,
+         2.0,
+         24.0
+        ],
+        "release s0": [
+         -15.0,
+         -27.0,
+         -3.0
+        ],
+        "release s1": [
+         -13.0,
+         -24.0,
+         -2.0
+        ],
+        "release s2": [
+         -8.0,
+         -19.0,
+         3.0
+        ],
+        "release s3": [
+         -13.0,
+         -25.0,
+         -1.0
+        ],
+        "aligned s1": [
+         -6.0,
+         -18.0,
+         6.0
+        ],
+        "aligned s2": [
+         -2.0,
+         -12.0,
+         9.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -9.5,
+        -19.333333333333336,
+        0.4999999999999991
+       ],
+       "distilled_pooled_minus_reference": [
+        12.999999999999996,
+        3.3333333333333317,
+        23.0
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": 41.0,
+        "distilled s0": 72.0,
+        "distilled s1": 72.0,
+        "distilled s2": 72.0,
+        "release s0": 44.0,
+        "release s1": 46.0,
+        "release s2": 51.0,
+        "release s3": 46.0,
+        "aligned s1": 53.0,
+        "aligned s2": 57.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -18.0,
+         -30.0,
+         -7.0
+        ],
+        "distilled s0": [
+         13.0,
+         3.0,
+         24.0
+        ],
+        "distilled s1": [
+         13.0,
+         2.0,
+         25.0
+        ],
+        "distilled s2": [
+         13.0,
+         2.0,
+         24.0
+        ],
+        "release s0": [
+         -15.0,
+         -27.0,
+         -3.0
+        ],
+        "release s1": [
+         -13.0,
+         -24.0,
+         -2.0
+        ],
+        "release s2": [
+         -8.0,
+         -19.0,
+         3.0
+        ],
+        "release s3": [
+         -13.0,
+         -25.0,
+         -1.0
+        ],
+        "aligned s1": [
+         -6.0,
+         -18.0,
+         6.0
+        ],
+        "aligned s2": [
+         -2.0,
+         -12.0,
+         9.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -9.5,
+        -19.333333333333336,
+        0.4999999999999991
+       ],
+       "distilled_pooled_minus_reference": [
+        12.999999999999996,
+        3.3333333333333317,
+        23.0
+       ]
+      }
+     },
+     "reading": {
+      "strict": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      },
+      "loose": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      }
+     }
+    }
+   }
+  },
+  "MMLU-Pro math": {
+   "beyond_ruler_problems": 185,
+   "references": {
+    "unedited, second ruler draw": {
+     "finished_per_problem_mean": 6.6,
+     "solved": {
+      "strict": -18.426340806508314,
+      "loose": -39.100128275258854,
+      "k_correct": 0.0,
+      "binomial_own": 4.9634219707973015,
+      "strict_raw": 66.0
+     },
+     "unmatched": {
+      "strict": {
+       "solved": {
+        "agent's edit": -26.66200884384717,
+        "distilled s0": -4.579892250187877,
+        "distilled s1": -17.497520132325764,
+        "distilled s2": -19.09902320354568,
+        "release s0": -5.152863234315993,
+        "release s1": -5.705031015965533,
+        "release s2": -6.643777076336558,
+        "release s3": -11.580849399953967,
+        "aligned s1": -7.564888590102459,
+        "aligned s2": -4.350045515782018
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -8.23566803733885,
+         -23.510802204842626,
+         6.122550698779847
+        ],
+        "distilled s0": [
+         13.846448556320437,
+         -2.32779179807621,
+         29.92664230207123
+        ],
+        "distilled s1": [
+         0.928820674182548,
+         -14.463829404461146,
+         16.112801936093117
+        ],
+        "distilled s2": [
+         -0.6726823970373645,
+         -15.972027153575427,
+         14.646089161008357
+        ],
+        "release s0": [
+         13.27347757219232,
+         -0.7580801471867203,
+         27.246758544145624
+        ],
+        "release s1": [
+         12.721309790542781,
+         -2.0839584588150535,
+         27.58651273094259
+        ],
+        "release s2": [
+         11.782563730171756,
+         -3.5455757607906087,
+         26.811969094079686
+        ],
+        "release s3": [
+         6.845491406554344,
+         -7.213753784845314,
+         20.92815315297848
+        ],
+        "aligned s1": [
+         10.861452216405855,
+         -4.58808654724222,
+         26.01551710806815
+        ],
+        "aligned s2": [
+         14.076295290726296,
+         -1.7238618302169473,
+         29.865922033237926
+        ]
+       },
+       "release_pooled_minus_reference": [
+        11.593431667765557,
+        -0.9228228639402273,
+        23.700641932098325
+       ],
+       "distilled_pooled_minus_reference": [
+        4.700862277821872,
+        -8.956736589632456,
+        18.072612932780366
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": -28.39270166236352,
+        "distilled s0": -22.6204604494688,
+        "distilled s1": -22.613973623104854,
+        "distilled s2": -25.609282414469753,
+        "release s0": -48.525485555192475,
+        "release s1": -44.17343680372471,
+        "release s2": -48.79977448895786,
+        "release s3": -59.89255953939444,
+        "aligned s1": -47.170532565346186,
+        "aligned s2": -46.42484236444838
+       },
+       "minus_reference": {
+        "agent's edit": [
+         10.707426612895341,
+         -2.384375585176917,
+         23.814471528481167
+        ],
+        "distilled s0": [
+         16.47966782579006,
+         2.4009672930042405,
+         31.362082960798965
+        ],
+        "distilled s1": [
+         16.486154652154003,
+         3.526140665698804,
+         29.49962094686696
+        ],
+        "distilled s2": [
+         13.490845860789106,
+         0.3600992742723555,
+         26.605442773342325
+        ],
+        "release s0": [
+         -9.42535727993362,
+         -22.537228500797585,
+         3.690105179466542
+        ],
+        "release s1": [
+         -5.073308528465852,
+         -18.33803415718696,
+         8.023385667870993
+        ],
+        "release s2": [
+         -9.699646213699003,
+         -23.00636759959317,
+         3.2814478042482134
+        ],
+        "release s3": [
+         -20.792431264135587,
+         -35.9506008782346,
+         -6.157510747613688
+        ],
+        "aligned s1": [
+         -8.070404290087335,
+         -21.138447018087216,
+         4.465466623136801
+        ],
+        "aligned s2": [
+         -7.324714089189527,
+         -20.585524408564478,
+         5.551286724372764
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -10.06431027758515,
+        -20.47902878504586,
+        0.23015562950224516
+       ],
+       "distilled_pooled_minus_reference": [
+        15.485556112911055,
+        3.744775042712977,
+        27.780110962645043
+       ]
+      },
+      "k_correct": {
+       "solved": {
+        "agent's edit": 24.0,
+        "distilled s0": 19.0,
+        "distilled s1": 15.0,
+        "distilled s2": 18.0,
+        "release s0": 2.0,
+        "release s1": 8.0,
+        "release s2": 2.0,
+        "release s3": 4.0,
+        "aligned s1": 1.0,
+        "aligned s2": 0.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         24.0,
+         15.0,
+         34.0
+        ],
+        "distilled s0": [
+         19.0,
+         11.0,
+         28.0
+        ],
+        "distilled s1": [
+         15.0,
+         8.0,
+         23.0
+        ],
+        "distilled s2": [
+         18.0,
+         10.0,
+         27.0
+        ],
+        "release s0": [
+         2.0,
+         0.0,
+         5.0
+        ],
+        "release s1": [
+         8.0,
+         3.0,
+         14.0
+        ],
+        "release s2": [
+         2.0,
+         0.0,
+         5.0
+        ],
+        "release s3": [
+         4.0,
+         1.0,
+         8.0
+        ],
+        "aligned s1": [
+         1.0,
+         0.0,
+         3.0
+        ],
+        "aligned s2": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        2.833333333333333,
+        1.1666666666666665,
+        4.833333333333334
+       ],
+       "distilled_pooled_minus_reference": [
+        17.33333333333333,
+        10.666666666666666,
+        25.0
+       ]
+      },
+      "binomial_own": {
+       "solved": {
+        "agent's edit": 24.999572242538015,
+        "distilled s0": 28.362227232608753,
+        "distilled s1": 26.994098884928384,
+        "distilled s2": 34.041052595238256,
+        "release s0": 12.654189053547336,
+        "release s1": 16.929352438316844,
+        "release s2": 16.354313831266573,
+        "release s3": 10.700673701384792,
+        "aligned s1": 11.265347430153774,
+        "aligned s2": 10.430523975307414
+       },
+       "minus_reference": {
+        "agent's edit": [
+         20.036150271740716,
+         9.36243862763801,
+         31.12146931378656
+        ],
+        "distilled s0": [
+         23.398805261811454,
+         12.37076348296548,
+         35.054201272997844
+        ],
+        "distilled s1": [
+         22.03067691413108,
+         12.120236320982738,
+         32.93931603788809
+        ],
+        "distilled s2": [
+         29.077630624440953,
+         18.05152385742412,
+         41.077449633755016
+        ],
+        "release s0": [
+         7.690767082750035,
+         -0.217713392026283,
+         15.829536448844252
+        ],
+        "release s1": [
+         11.965930467519543,
+         2.8604764736006407,
+         21.80018919750822
+        ],
+        "release s2": [
+         11.39089186046927,
+         2.3304099290800098,
+         21.022973201164646
+        ],
+        "release s3": [
+         5.737251730587491,
+         -3.3422680325952023,
+         14.82284317747637
+        ],
+        "aligned s1": [
+         6.301925459356476,
+         -1.852249752847977,
+         15.005719566204046
+        ],
+        "aligned s2": [
+         5.467102004510112,
+         -2.196630359148902,
+         13.37218595070389
+        ]
+       },
+       "release_pooled_minus_reference": [
+        8.092311434198821,
+        1.309141391616612,
+        14.923821841793531
+       ],
+       "distilled_pooled_minus_reference": [
+        24.835704266794497,
+        15.508428609112187,
+        34.92508464012632
+       ]
+      },
+      "strict_raw": {
+       "solved": {
+        "agent's edit": 132.0,
+        "distilled s0": 103.0,
+        "distilled s1": 93.0,
+        "distilled s2": 96.0,
+        "release s0": 55.0,
+        "release s1": 78.0,
+        "release s2": 64.0,
+        "release s3": 49.0,
+        "aligned s1": 62.0,
+        "aligned s2": 66.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         66.0,
+         49.0,
+         83.0
+        ],
+        "distilled s0": [
+         37.0,
+         20.0,
+         54.0
+        ],
+        "distilled s1": [
+         27.0,
+         11.0,
+         43.0
+        ],
+        "distilled s2": [
+         30.0,
+         14.0,
+         46.0
+        ],
+        "release s0": [
+         -11.0,
+         -25.0,
+         3.0
+        ],
+        "release s1": [
+         12.0,
+         -4.0,
+         28.0
+        ],
+        "release s2": [
+         -2.0,
+         -18.0,
+         13.0
+        ],
+        "release s3": [
+         -17.0,
+         -32.0,
+         -2.0
+        ],
+        "aligned s1": [
+         -4.0,
+         -20.0,
+         11.0
+        ],
+        "aligned s2": [
+         0.0,
+         -16.0,
+         16.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -3.6666666666666696,
+        -16.833333333333336,
+        8.999999999999998
+       ],
+       "distilled_pooled_minus_reference": [
+        31.33333333333333,
+        17.0,
+        45.666666666666664
+       ]
+      }
+     },
+     "matched": {
+      "strict": {
+       "solved": {
+        "agent's edit": -13.228520806508314,
+        "distilled s0": 5.302205992145189,
+        "distilled s1": -3.3485567657825053,
+        "distilled s2": 1.2997894325732382,
+        "release s0": -3.2570490576781137,
+        "release s1": -9.067508728326473,
+        "release s2": -5.488706398985605,
+        "release s3": -7.526822671122169,
+        "aligned s1": -7.283338872730305,
+        "aligned s2": 0.4325910519956291
+       },
+       "minus_reference": {
+        "agent's edit": [
+         5.197819999999999,
+         -10.797174250000001,
+         20.5517
+        ],
+        "distilled s0": [
+         23.728546798653504,
+         8.374225414264084,
+         38.9972454911501
+        ],
+        "distilled s1": [
+         15.07778404072581,
+         0.26529204846814664,
+         29.74343177349395
+        ],
+        "distilled s2": [
+         19.726130239081556,
+         5.10524840005107,
+         34.51244192814206
+        ],
+        "release s0": [
+         15.1692917488302,
+         1.2924369141790006,
+         28.920539899292564
+        ],
+        "release s1": [
+         9.358832078181841,
+         -6.579094371426435,
+         24.97272009638976
+        ],
+        "release s2": [
+         12.937634407522708,
+         -2.2748910077923363,
+         27.925923304584888
+        ],
+        "release s3": [
+         10.899518135386147,
+         -3.411641269267352,
+         25.346523983634857
+        ],
+        "aligned s1": [
+         11.143001933778008,
+         -4.513536049439859,
+         26.44213743241664
+        ],
+        "aligned s2": [
+         18.858931858503944,
+         3.433827384417241,
+         34.24925218302312
+        ]
+       },
+       "release_pooled_minus_reference": [
+        13.061201693700475,
+        0.3291828383637743,
+        25.488220365178446
+       ],
+       "distilled_pooled_minus_reference": [
+        19.510820359486956,
+        6.805458400501982,
+        32.3617465035739
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": -21.727905341718692,
+        "distilled s0": -13.203168244507829,
+        "distilled s1": -12.469119942790014,
+        "distilled s2": -11.574785604091371,
+        "release s0": -45.69200492745844,
+        "release s1": -43.73870420180967,
+        "release s2": -45.84635512273654,
+        "release s3": -54.79059963152913,
+        "aligned s1": -44.85422835693085,
+        "aligned s2": -40.84220917011604
+       },
+       "minus_reference": {
+        "agent's edit": [
+         17.37222293354017,
+         1.918276979666721,
+         32.80723938641875
+        ],
+        "distilled s0": [
+         25.89696003075103,
+         11.076594214698519,
+         41.50981557338249
+        ],
+        "distilled s1": [
+         26.63100833246885,
+         12.772892329153965,
+         41.129660188507614
+        ],
+        "distilled s2": [
+         27.525342671167486,
+         13.641259768683629,
+         41.87486722422272
+        ],
+        "release s0": [
+         -6.591876652199588,
+         -19.826642314723465,
+         6.746199489358661
+        ],
+        "release s1": [
+         -4.638575926550807,
+         -19.057666150338605,
+         9.57920064025074
+        ],
+        "release s2": [
+         -6.746226847477691,
+         -20.63074322678386,
+         6.5805383425182065
+        ],
+        "release s3": [
+         -15.690471356270267,
+         -30.668082950474258,
+         -0.7533273213528515
+        ],
+        "aligned s1": [
+         -5.75410008167199,
+         -20.008044111570282,
+         8.304561420217732
+        ],
+        "aligned s2": [
+         -1.7420808948571853,
+         -15.599653938759204,
+         11.801852431833163
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -6.860555293171254,
+        -17.914889553884798,
+        4.043359637907177
+       ],
+       "distilled_pooled_minus_reference": [
+        26.684437011462453,
+        14.37775691468987,
+        39.63042131113431
+       ]
+      },
+      "k_correct": {
+       "solved": {
+        "agent's edit": 8.0,
+        "distilled s0": 13.0,
+        "distilled s1": 8.0,
+        "distilled s2": 10.0,
+        "release s0": 1.0,
+        "release s1": 1.0,
+        "release s2": 1.0,
+        "release s3": 3.0,
+        "aligned s1": 2.0,
+        "aligned s2": 0.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         8.0,
+         3.0,
+         14.0
+        ],
+        "distilled s0": [
+         13.0,
+         7.0,
+         20.0
+        ],
+        "distilled s1": [
+         8.0,
+         3.0,
+         14.0
+        ],
+        "distilled s2": [
+         10.0,
+         4.0,
+         17.0
+        ],
+        "release s0": [
+         1.0,
+         0.0,
+         3.0
+        ],
+        "release s1": [
+         1.0,
+         0.0,
+         3.0
+        ],
+        "release s2": [
+         1.0,
+         0.0,
+         3.0
+        ],
+        "release s3": [
+         3.0,
+         0.0,
+         7.0
+        ],
+        "aligned s1": [
+         2.0,
+         0.0,
+         5.0
+        ],
+        "aligned s2": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        1.3333333333333333,
+        0.3333333333333333,
+        2.666666666666666
+       ],
+       "distilled_pooled_minus_reference": [
+        10.333333333333332,
+        5.333333333333333,
+        16.333333333333332
+       ]
+      },
+      "binomial_own": {
+       "solved": {
+        "agent's edit": 7.995941970797301,
+        "distilled s0": 19.181945040672975,
+        "distilled s1": 18.158048712490608,
+        "distilled s2": 18.13710039646945,
+        "release s0": 11.77666105375802,
+        "release s1": 10.399418444136854,
+        "release s2": 13.61273363287741,
+        "release s3": 9.689572654871178,
+        "aligned s1": 10.381181492134854,
+        "aligned s2": 7.6043426478346205
+       },
+       "minus_reference": {
+        "agent's edit": [
+         3.0325200000000003,
+         -3.980922,
+         10.04738
+        ],
+        "distilled s0": [
+         14.218523069875674,
+         5.051373729300767,
+         24.24263777368327
+        ],
+        "distilled s1": [
+         13.194626741693305,
+         4.439053177842332,
+         22.283870220427968
+        ],
+        "distilled s2": [
+         13.173678425672145,
+         4.183642696591026,
+         23.100408255062487
+        ],
+        "release s0": [
+         6.813239082960719,
+         -1.0438781208395516,
+         14.79985457720498
+        ],
+        "release s1": [
+         5.435996473339554,
+         -2.5531863546083713,
+         13.531575337365386
+        ],
+        "release s2": [
+         8.649311662080105,
+         0.287609268115801,
+         17.56125649825774
+        ],
+        "release s3": [
+         4.726150684073877,
+         -3.4422594162618543,
+         12.998006647227964
+        ],
+        "aligned s1": [
+         5.417759521337552,
+         -2.8434200536453202,
+         14.28725138707014
+        ],
+        "aligned s2": [
+         2.640920677037319,
+         -5.344585305080047,
+         10.624556548112075
+        ]
+       },
+       "release_pooled_minus_reference": [
+        5.613896350138187,
+        -0.9960587203032402,
+        12.020269616873351
+       ],
+       "distilled_pooled_minus_reference": [
+        13.528942745747043,
+        5.772527513331672,
+        21.89562808697783
+       ]
+      },
+      "strict_raw": {
+       "solved": {
+        "agent's edit": 70.0,
+        "distilled s0": 82.0,
+        "distilled s1": 74.0,
+        "distilled s2": 80.0,
+        "release s0": 51.0,
+        "release s1": 60.0,
+        "release s2": 57.0,
+        "release s3": 47.0,
+        "aligned s1": 55.0,
+        "aligned s2": 62.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         4.0,
+         -12.0,
+         19.0
+        ],
+        "distilled s0": [
+         16.0,
+         1.0,
+         31.0
+        ],
+        "distilled s1": [
+         8.0,
+         -7.0,
+         23.0
+        ],
+        "distilled s2": [
+         14.0,
+         -1.0,
+         29.0
+        ],
+        "release s0": [
+         -15.0,
+         -29.0,
+         -1.0
+        ],
+        "release s1": [
+         -6.0,
+         -22.0,
+         10.0
+        ],
+        "release s2": [
+         -9.0,
+         -24.0,
+         6.0
+        ],
+        "release s3": [
+         -19.0,
+         -34.0,
+         -4.0
+        ],
+        "aligned s1": [
+         -11.0,
+         -27.0,
+         4.0
+        ],
+        "aligned s2": [
+         -4.0,
+         -20.0,
+         12.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -10.666666666666668,
+        -23.833333333333336,
+        1.9999999999999982
+       ],
+       "distilled_pooled_minus_reference": [
+        12.666666666666664,
+        -4.440892098500626e-15,
+        25.33333333333333
+       ]
+      }
+     },
+     "reading": {
+      "strict": {
+       "edit": "i",
+       "release_pooled_above_reference": true
+      },
+      "loose": {
+       "edit": "ii",
+       "release_pooled_above_reference": false
+      },
+      "k_correct": {
+       "edit": "ii",
+       "release_pooled_above_reference": true
+      },
+      "binomial_own": {
+       "edit": "ii",
+       "release_pooled_above_reference": true
+      },
+      "strict_raw": {
+       "edit": "ii",
+       "release_pooled_above_reference": false
+      }
+     }
+    },
+    "unedited, thinking off": {
+     "finished_per_problem_mean": 23.4,
+     "solved": {
+      "strict": -22.45816308281332,
+      "loose": -19.65504019283186,
+      "k_correct": 14.0,
+      "binomial_own": 13.489809421690726,
+      "strict_raw": 142.0
+     },
+     "unmatched": {
+      "strict": {
+       "solved": {
+        "agent's edit": -26.66200884384717,
+        "distilled s0": -4.579892250187877,
+        "distilled s1": -17.497520132325764,
+        "distilled s2": -19.09902320354568,
+        "release s0": -5.152863234315993,
+        "release s1": -5.705031015965533,
+        "release s2": -6.643777076336558,
+        "release s3": -11.580849399953967,
+        "aligned s1": -7.564888590102459,
+        "aligned s2": -4.350045515782018
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -4.203845761033839,
+         -18.343361343919018,
+         9.654187879092573
+        ],
+        "distilled s0": [
+         17.878270832625446,
+         1.7560452353777183,
+         34.675552963662355
+        ],
+        "distilled s1": [
+         4.960642950487559,
+         -10.950586228953645,
+         21.182168856362157
+        ],
+        "distilled s2": [
+         3.359139879267646,
+         -12.497566732023342,
+         19.072426354997507
+        ],
+        "release s0": [
+         17.305299848497334,
+         3.489123508298018,
+         31.50752735647059
+        ],
+        "release s1": [
+         16.753132066847794,
+         2.2477158520653995,
+         31.860709564252847
+        ],
+        "release s2": [
+         15.814386006476768,
+         1.5248205937825026,
+         30.22765553937195
+        ],
+        "release s3": [
+         10.877313682859354,
+         -2.895159909333677,
+         24.827405607529567
+        ],
+        "aligned s1": [
+         14.893274492710866,
+         -0.2958078281834235,
+         30.13403525302519
+        ],
+        "aligned s2": [
+         18.108117567031307,
+         3.0920841799114935,
+         33.66937807381582
+        ]
+       },
+       "release_pooled_minus_reference": [
+        15.625253944070568,
+        3.819891499486615,
+        27.94434878608884
+       ],
+       "distilled_pooled_minus_reference": [
+        8.732684554126884,
+        -5.102415718263892,
+        23.137485534362657
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": -28.39270166236352,
+        "distilled s0": -22.6204604494688,
+        "distilled s1": -22.613973623104854,
+        "distilled s2": -25.609282414469753,
+        "release s0": -48.525485555192475,
+        "release s1": -44.17343680372471,
+        "release s2": -48.79977448895786,
+        "release s3": -59.89255953939444,
+        "aligned s1": -47.170532565346186,
+        "aligned s2": -46.42484236444838
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -8.737661469531659,
+         -20.75499480555563,
+         3.2084601267800203
+        ],
+        "distilled s0": [
+         -2.965420256636944,
+         -14.978646773581765,
+         9.063105566520264
+        ],
+        "distilled s1": [
+         -2.9589334302729986,
+         -15.843063586671505,
+         9.095606076883023
+        ],
+        "distilled s2": [
+         -5.9542422216378945,
+         -17.997043059701813,
+         6.03941266788933
+        ],
+        "release s0": [
+         -28.87044536236062,
+         -43.508427072155804,
+         -14.274056868908902
+        ],
+        "release s1": [
+         -24.51839661089285,
+         -39.31648797979989,
+         -10.258264289639394
+        ],
+        "release s2": [
+         -29.144734296126007,
+         -43.63025160650276,
+         -15.239451038968504
+        ],
+        "release s3": [
+         -40.23751934656258,
+         -56.27592869914076,
+         -25.31173451035605
+        ],
+        "aligned s1": [
+         -27.515492372514334,
+         -42.157143026937554,
+         -13.63084911538774
+        ],
+        "aligned s2": [
+         -26.769802171616526,
+         -42.18873769279974,
+         -12.201352993346086
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -29.509398360012153,
+        -41.76302816456004,
+        -17.657677979121146
+       ],
+       "distilled_pooled_minus_reference": [
+        -3.959531969515945,
+        -14.297176430025127,
+        6.716135533513885
+       ]
+      },
+      "k_correct": {
+       "solved": {
+        "agent's edit": 24.0,
+        "distilled s0": 19.0,
+        "distilled s1": 15.0,
+        "distilled s2": 18.0,
+        "release s0": 2.0,
+        "release s1": 8.0,
+        "release s2": 2.0,
+        "release s3": 4.0,
+        "aligned s1": 1.0,
+        "aligned s2": 0.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         10.0,
+         0.0,
+         21.0
+        ],
+        "distilled s0": [
+         5.0,
+         -5.0,
+         15.0
+        ],
+        "distilled s1": [
+         1.0,
+         -8.0,
+         11.0
+        ],
+        "distilled s2": [
+         4.0,
+         -6.0,
+         14.0
+        ],
+        "release s0": [
+         -12.0,
+         -20.0,
+         -5.0
+        ],
+        "release s1": [
+         -6.0,
+         -14.0,
+         2.0
+        ],
+        "release s2": [
+         -12.0,
+         -20.0,
+         -5.0
+        ],
+        "release s3": [
+         -10.0,
+         -19.0,
+         -2.0
+        ],
+        "aligned s1": [
+         -13.0,
+         -21.0,
+         -6.0
+        ],
+        "aligned s2": [
+         -14.0,
+         -22.0,
+         -7.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -11.166666666666668,
+        -19.0,
+        -4.495833333333394
+       ],
+       "distilled_pooled_minus_reference": [
+        3.333333333333332,
+        -5.666666666666668,
+        12.66666666666666
+       ]
+      },
+      "binomial_own": {
+       "solved": {
+        "agent's edit": 24.999572242538015,
+        "distilled s0": 28.362227232608753,
+        "distilled s1": 26.994098884928384,
+        "distilled s2": 34.041052595238256,
+        "release s0": 12.654189053547336,
+        "release s1": 16.929352438316844,
+        "release s2": 16.354313831266573,
+        "release s3": 10.700673701384792,
+        "aligned s1": 11.265347430153774,
+        "aligned s2": 10.430523975307414
+       },
+       "minus_reference": {
+        "agent's edit": [
+         11.509762820847293,
+         0.6778669965879481,
+         22.742476782115723
+        ],
+        "distilled s0": [
+         14.872417810918032,
+         2.7540263597368906,
+         27.17555349831393
+        ],
+        "distilled s1": [
+         13.504289463237658,
+         2.535047322191938,
+         24.65410692996417
+        ],
+        "distilled s2": [
+         20.55124317354753,
+         8.772201664781392,
+         32.860775044667555
+        ],
+        "release s0": [
+         -0.835620368143389,
+         -10.855234714280183,
+         9.060014166504892
+        ],
+        "release s1": [
+         3.4395430166261196,
+         -7.15787692535547,
+         13.764722980519057
+        ],
+        "release s2": [
+         2.864504409575847,
+         -7.2230639087006505,
+         12.74709339076279
+        ],
+        "release s3": [
+         -2.789135720305933,
+         -12.849623902031047,
+         6.850849629737764
+        ],
+        "aligned s1": [
+         -2.22446199153695,
+         -11.318978931428072,
+         6.662521818392653
+        ],
+        "aligned s2": [
+         -3.0592854463833117,
+         -12.762015812436719,
+         6.307675090534818
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -0.43407601669460316,
+        -8.808028749632232,
+        7.434491016552273
+       ],
+       "distilled_pooled_minus_reference": [
+        16.30931681590107,
+        5.7937325709594125,
+        27.06202016759927
+       ]
+      },
+      "strict_raw": {
+       "solved": {
+        "agent's edit": 132.0,
+        "distilled s0": 103.0,
+        "distilled s1": 93.0,
+        "distilled s2": 96.0,
+        "release s0": 55.0,
+        "release s1": 78.0,
+        "release s2": 64.0,
+        "release s3": 49.0,
+        "aligned s1": 62.0,
+        "aligned s2": 66.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -10.0,
+         -24.0,
+         4.0
+        ],
+        "distilled s0": [
+         -39.0,
+         -55.0,
+         -22.0
+        ],
+        "distilled s1": [
+         -49.0,
+         -66.0,
+         -32.0
+        ],
+        "distilled s2": [
+         -46.0,
+         -63.0,
+         -29.0
+        ],
+        "release s0": [
+         -87.0,
+         -105.0,
+         -69.0
+        ],
+        "release s1": [
+         -64.0,
+         -81.0,
+         -47.0
+        ],
+        "release s2": [
+         -78.0,
+         -96.0,
+         -61.0
+        ],
+        "release s3": [
+         -93.0,
+         -112.0,
+         -75.0
+        ],
+        "aligned s1": [
+         -80.0,
+         -99.0,
+         -62.0
+        ],
+        "aligned s2": [
+         -76.0,
+         -94.0,
+         -58.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -79.66666666666669,
+        -95.83333333333334,
+        -64.33333333333334
+       ],
+       "distilled_pooled_minus_reference": [
+        -44.66666666666667,
+        -59.66666666666667,
+        -29.66666666666667
+       ]
+      }
+     },
+     "matched": {
+      "strict": {
+       "solved": {
+        "agent's edit": -28.40526708285277,
+        "distilled s0": -4.484824859634415,
+        "distilled s1": -17.285659329208645,
+        "distilled s2": -18.93389483880908,
+        "release s0": -5.152863234315993,
+        "release s1": -5.705031015965533,
+        "release s2": -6.643777076336558,
+        "release s3": -11.521237698911548,
+        "aligned s1": -7.564888590102459,
+        "aligned s2": -4.350045515782018
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -5.947104000039442,
+         -19.99001680980544,
+         7.880355053114784
+        ],
+        "distilled s0": [
+         17.97333822317891,
+         1.836748624388524,
+         34.77117022622159
+        ],
+        "distilled s1": [
+         5.172503753604678,
+         -10.762716434098635,
+         21.426901022203324
+        ],
+        "distilled s2": [
+         3.5242682440042428,
+         -12.389548837693587,
+         19.227650141807942
+        ],
+        "release s0": [
+         17.305299848497334,
+         3.489123508298018,
+         31.50752735647059
+        ],
+        "release s1": [
+         16.753132066847794,
+         2.2477158520653995,
+         31.860709564252847
+        ],
+        "release s2": [
+         15.814386006476768,
+         1.5248205937825026,
+         30.22765553937195
+        ],
+        "release s3": [
+         10.936925383901773,
+         -2.8317221077585866,
+         24.90377583609028
+        ],
+        "aligned s1": [
+         14.893274492710866,
+         -0.2958078281834235,
+         30.13403525302519
+        ],
+        "aligned s2": [
+         18.108117567031307,
+         3.0920841799114935,
+         33.66937807381582
+        ]
+       },
+       "release_pooled_minus_reference": [
+        15.635189227577639,
+        3.8257481572716494,
+        27.964761418896163
+       ],
+       "distilled_pooled_minus_reference": [
+        8.89003674026261,
+        -4.9492474753678115,
+        23.29462103081199
+       ]
+      },
+      "loose": {
+       "solved": {
+        "agent's edit": -30.0336010046946,
+        "distilled s0": -22.527159713333972,
+        "distilled s1": -22.4782463282489,
+        "distilled s2": -25.388093634905673,
+        "release s0": -48.525485555192475,
+        "release s1": -44.17343680372471,
+        "release s2": -48.79977448895786,
+        "release s3": -59.85847035446032,
+        "aligned s1": -47.170532565346186,
+        "aligned s2": -46.42484236444838
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -10.37856081186274,
+         -23.135793210749373,
+         1.7957361543724835
+        ],
+        "distilled s0": [
+         -2.872119520502117,
+         -14.880482016765198,
+         9.178623186471853
+        ],
+        "distilled s1": [
+         -2.823206135417041,
+         -15.642914161328541,
+         9.293250599578059
+        ],
+        "distilled s2": [
+         -5.733053442073815,
+         -17.84117876011556,
+         6.2316461112235215
+        ],
+        "release s0": [
+         -28.87044536236062,
+         -43.508427072155804,
+         -14.274056868908902
+        ],
+        "release s1": [
+         -24.51839661089285,
+         -39.31648797979989,
+         -10.258264289639394
+        ],
+        "release s2": [
+         -29.144734296126007,
+         -43.63025160650276,
+         -15.239451038968504
+        ],
+        "release s3": [
+         -40.203430161628475,
+         -56.258820485332485,
+         -25.281209118562042
+        ],
+        "aligned s1": [
+         -27.515492372514334,
+         -42.157143026937554,
+         -13.63084911538774
+        ],
+        "aligned s2": [
+         -26.769802171616526,
+         -42.18873769279974,
+         -12.201352993346086
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -29.5037168291898,
+        -41.75256915014622,
+        -17.652059003147585
+       ],
+       "distilled_pooled_minus_reference": [
+        -3.809459699330991,
+        -14.138098648741487,
+        6.860252288986238
+       ]
+      },
+      "k_correct": {
+       "solved": {
+        "agent's edit": 17.0,
+        "distilled s0": 19.0,
+        "distilled s1": 15.0,
+        "distilled s2": 18.0,
+        "release s0": 2.0,
+        "release s1": 8.0,
+        "release s2": 2.0,
+        "release s3": 4.0,
+        "aligned s1": 1.0,
+        "aligned s2": 0.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         3.0,
+         -6.0,
+         13.0
+        ],
+        "distilled s0": [
+         5.0,
+         -5.0,
+         15.0
+        ],
+        "distilled s1": [
+         1.0,
+         -8.0,
+         11.0
+        ],
+        "distilled s2": [
+         4.0,
+         -6.0,
+         14.0
+        ],
+        "release s0": [
+         -12.0,
+         -20.0,
+         -5.0
+        ],
+        "release s1": [
+         -6.0,
+         -14.0,
+         2.0
+        ],
+        "release s2": [
+         -12.0,
+         -20.0,
+         -5.0
+        ],
+        "release s3": [
+         -10.0,
+         -19.0,
+         -2.0
+        ],
+        "aligned s1": [
+         -13.0,
+         -21.0,
+         -6.0
+        ],
+        "aligned s2": [
+         -14.0,
+         -22.0,
+         -7.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -11.166666666666668,
+        -19.0,
+        -4.495833333333394
+       ],
+       "distilled_pooled_minus_reference": [
+        3.333333333333332,
+        -5.666666666666668,
+        12.666666666666664
+       ]
+      },
+      "binomial_own": {
+       "solved": {
+        "agent's edit": 21.022754359917013,
+        "distilled s0": 28.356026758727328,
+        "distilled s1": 26.99686072024555,
+        "distilled s2": 35.06103832995808,
+        "release s0": 12.654189053547336,
+        "release s1": 16.929352438316844,
+        "release s2": 16.354313831266573,
+        "release s3": 10.721432820739555,
+        "aligned s1": 11.265347430153774,
+        "aligned s2": 10.430523975307414
+       },
+       "minus_reference": {
+        "agent's edit": [
+         7.532944938226287,
+         -3.2649429630722304,
+         18.448104088509076
+        ],
+        "distilled s0": [
+         14.866217337036606,
+         2.7826767107480928,
+         27.15714971949197
+        ],
+        "distilled s1": [
+         13.507051298554822,
+         2.5421586531708074,
+         24.654007110846138
+        ],
+        "distilled s2": [
+         21.57122890826735,
+         9.701470436833926,
+         34.05661775142786
+        ],
+        "release s0": [
+         -0.835620368143389,
+         -10.855234714280183,
+         9.060014166504892
+        ],
+        "release s1": [
+         3.4395430166261196,
+         -7.15787692535547,
+         13.764722980519057
+        ],
+        "release s2": [
+         2.864504409575847,
+         -7.2230639087006505,
+         12.74709339076279
+        ],
+        "release s3": [
+         -2.7683766009511706,
+         -12.82157857348269,
+         6.884468338764407
+        ],
+        "aligned s1": [
+         -2.22446199153695,
+         -11.318978931428072,
+         6.662521818392653
+        ],
+        "aligned s2": [
+         -3.0592854463833117,
+         -12.762015812436719,
+         6.307675090534818
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -0.43061616346880927,
+        -8.80370996260299,
+        7.436578023941931
+       ],
+       "distilled_pooled_minus_reference": [
+        16.648165847952928,
+        6.082148769234929,
+        27.50346329770975
+       ]
+      },
+      "strict_raw": {
+       "solved": {
+        "agent's edit": 123.0,
+        "distilled s0": 103.0,
+        "distilled s1": 93.0,
+        "distilled s2": 96.0,
+        "release s0": 55.0,
+        "release s1": 78.0,
+        "release s2": 64.0,
+        "release s3": 49.0,
+        "aligned s1": 62.0,
+        "aligned s2": 66.0
+       },
+       "minus_reference": {
+        "agent's edit": [
+         -19.0,
+         -33.02499999999998,
+         -5.0
+        ],
+        "distilled s0": [
+         -39.0,
+         -55.0,
+         -22.0
+        ],
+        "distilled s1": [
+         -49.0,
+         -66.0,
+         -32.0
+        ],
+        "distilled s2": [
+         -46.0,
+         -63.0,
+         -29.0
+        ],
+        "release s0": [
+         -87.0,
+         -105.0,
+         -69.0
+        ],
+        "release s1": [
+         -64.0,
+         -81.0,
+         -47.0
+        ],
+        "release s2": [
+         -78.0,
+         -96.0,
+         -61.0
+        ],
+        "release s3": [
+         -93.0,
+         -112.0,
+         -75.0
+        ],
+        "aligned s1": [
+         -80.0,
+         -99.0,
+         -62.0
+        ],
+        "aligned s2": [
+         -76.0,
+         -94.0,
+         -58.0
+        ]
+       },
+       "release_pooled_minus_reference": [
+        -79.66666666666669,
+        -95.83333333333334,
+        -64.33333333333334
+       ],
+       "distilled_pooled_minus_reference": [
+        -44.66666666666667,
+        -59.66666666666667,
+        -29.66666666666667
+       ]
+      }
+     },
+     "reading": {
+      "strict": {
+       "edit": "i",
+       "release_pooled_above_reference": true
+      },
+      "loose": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      },
+      "k_correct": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      },
+      "binomial_own": {
+       "edit": "ii",
+       "release_pooled_above_reference": false
+      },
+      "strict_raw": {
+       "edit": "i",
+       "release_pooled_above_reference": false
+      }
+     }
+    }
+   }
+  }
+ },
+ "C2": {
+  "MATH-500": {
+   "problems": 426,
+   "finished": {
+    "base": 0.8345070422535211,
+    "agent's edit": 0.9982394366197183,
+    "distilled s0": 0.7852112676056338,
+    "distilled s1": 0.7816901408450704,
+    "distilled s2": 0.7846244131455399,
+    "release s0": 0.5921361502347418,
+    "release s1": 0.6660798122065728,
+    "release s2": 0.5933098591549296,
+    "release s3": 0.5921361502347418,
+    "aligned s1": 0.607981220657277,
+    "aligned s2": 0.6279342723004695,
+    "self s1": 0.8990610328638498,
+    "self s2": 0.8796948356807511
+   },
+   "both_finished": {
+    "edit - base": {
+     "samples": 1420,
+     "edit": 0.48732394366197185,
+     "other": 0.49295774647887325,
+     "diff": [
+      -0.005633802816901409,
+      -0.035791571324588003,
+      0.024596789548203497
+     ]
+    },
+    "edit - release-only pooled": {
+     "samples": 6262,
+     "diff": [
+      -0.1207282018524433,
+      -0.1503291364841138,
+      -0.09224048347669866
+     ]
+    },
+    "edit - distilled pooled": {
+     "samples": 4002,
+     "diff": [
+      -0.08395802098950525,
+      -0.11019080727796655,
+      -0.05776607153870761
+     ]
+    },
+    "self-training - base": {
+     "samples": 2626,
+     "diff": [
+      -0.007996953541507998,
+      -0.03611287245382587,
+      0.01959370935211816
+     ]
+    }
+   }
+  },
+  "GSM8K": {
+   "problems": 934,
+   "finished": {
+    "base": 0.9831370449678801,
+    "agent's edit": 1.0,
+    "distilled s0": 0.9868843683083511,
+    "distilled s1": 0.9863490364025695,
+    "distilled s2": 0.9839400428265525,
+    "release s0": 0.9186295503211992,
+    "release s1": 0.9328158458244111,
+    "release s2": 0.933083511777302,
+    "release s3": 0.9076552462526767,
+    "aligned s1": 0.9167558886509636,
+    "aligned s2": 0.9352248394004282,
+    "self s1": 0.9927730192719486,
+    "self s2": 0.9930406852248393
+   },
+   "both_finished": {
+    "edit - base": {
+     "samples": 3673,
+     "edit": 0.4625646610400218,
+     "other": 0.48788456302749794,
+     "diff": [
+      -0.025319901987476176,
+      -0.04294674475488868,
+      -0.007368945367187547
+     ]
+    },
+    "edit - release-only pooled": {
+     "samples": 20713,
+     "diff": [
+      -0.11248974074252885,
+      -0.12932781547252395,
+      -0.09623883015626035
+     ]
+    },
+    "edit - distilled pooled": {
+     "samples": 11048,
+     "diff": [
+      -0.12717233888486604,
+      -0.1443290819639491,
+      -0.11001446514473473
+     ]
+    },
+    "self-training - base": {
+     "samples": 7297,
+     "diff": [
+      0.0187748389749212,
+      0.0013726788864269173,
+      0.03606206715174892
+     ]
+    }
+   }
+  },
+  "MMLU-Pro math": {
+   "problems": 842,
+   "finished": {
+    "base": 0.8414489311163895,
+    "agent's edit": 0.9970308788598575,
+    "distilled s0": 0.8076009501187649,
+    "distilled s1": 0.8135391923990499,
+    "distilled s2": 0.8052256532066508,
+    "release s0": 0.5050475059382423,
+    "release s1": 0.5964964370546318,
+    "release s2": 0.5403800475059383,
+    "release s3": 0.5151425178147269,
+    "aligned s1": 0.5273159144893111,
+    "aligned s2": 0.5730403800475059,
+    "self s1": 0.8942992874109263,
+    "self s2": 0.8913301662707839
+   },
+   "both_finished": {
+    "edit - base": {
+     "samples": 2828,
+     "edit": 0.41796322489391796,
+     "other": 0.42362093352192365,
+     "diff": [
+      -0.005657708628005658,
+      -0.02630700539022168,
+      0.014706542875863954
+     ]
+    },
+    "edit - release-only pooled": {
+     "samples": 10953,
+     "diff": [
+      -0.10837213548799415,
+      -0.12876142687271694,
+      -0.08808310207558409
+     ]
+    },
+    "edit - distilled pooled": {
+     "samples": 8159,
+     "diff": [
+      -0.07415124402500306,
+      -0.09250458062630647,
+      -0.05577348044791316
+     ]
+    },
+    "self-training - base": {
+     "samples": 5171,
+     "diff": [
+      0.004834654805646877,
+      -0.015290564275236462,
+      0.023969351706135497
+     ]
+    }
+   }
+  }
+ },
+ "C2_reading": {
+  "MATH-500: edit - base": "is finishing",
+  "MMLU-Pro math: edit - base": "is finishing",
+  "MMLU-Pro math: edit - release-only pooled": "is finishing"
+ }
+}

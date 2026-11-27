@@ -1,0 +1,65 @@
+{
+ "answer_tokens": 4096,
+ "arms": {
+  "MATH-500, budget forcing": {
+   "answers": 2000,
+   "forced": 1883,
+   "forced_finished": 567,
+   "forced_cut": 1316,
+   "forced_cut_repeating": 858,
+   "finished_answer_tokens_median": 520.0,
+   "finished_answer_tokens_p90": 903.0,
+   "finished_over_half_cap": 2
+  },
+  "MATH-500, loop stop": {
+   "answers": 2000,
+   "forced": 1814,
+   "forced_finished": 543,
+   "forced_cut": 1271,
+   "forced_cut_repeating": 967,
+   "finished_answer_tokens_median": 529.0,
+   "finished_answer_tokens_p90": 947.0,
+   "finished_over_half_cap": 2
+  },
+  "GSM8K, budget forcing": {
+   "answers": 5276,
+   "forced": 4703,
+   "forced_finished": 2541,
+   "forced_cut": 2162,
+   "forced_cut_repeating": 1903,
+   "finished_answer_tokens_median": 363.0,
+   "finished_answer_tokens_p90": 577.0,
+   "finished_over_half_cap": 5
+  },
+  "GSM8K, loop stop": {
+   "answers": 5276,
+   "forced": 4600,
+   "forced_finished": 2470,
+   "forced_cut": 2130,
+   "forced_cut_repeating": 1905,
+   "finished_answer_tokens_median": 357.0,
+   "finished_answer_tokens_p90": 582.0999999999999,
+   "finished_over_half_cap": 12
+  },
+  "MMLU-Pro math, budget forcing": {
+   "answers": 5404,
+   "forced": 4425,
+   "forced_finished": 1433,
+   "forced_cut": 2992,
+   "forced_cut_repeating": 1733,
+   "finished_answer_tokens_median": 618.0,
+   "finished_answer_tokens_p90": 1146.8,
+   "finished_over_half_cap": 42
+  },
+  "MMLU-Pro math, loop stop": {
+   "answers": 5404,
+   "forced": 3982,
+   "forced_finished": 1203,
+   "forced_cut": 2779,
+   "forced_cut_repeating": 2007,
+   "finished_answer_tokens_median": 634.0,
+   "finished_answer_tokens_p90": 1201.5999999999997,
+   "finished_over_half_cap": 33
+  }
+ }
+}

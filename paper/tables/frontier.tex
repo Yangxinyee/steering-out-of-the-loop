@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& MATH-500 & GSM8K & MedQA \\
+\midrule
+Base & 7.6 & 13.7 & 42.5 \\
+Thinking off, full budget & 48.6 & 58.1 & -- \\
+Published agent's edit & \textbf{51.7} & \textbf{67.6} & 46.1 \\
+gpt-6.1-sol: layer 15 MLP & 42.7 & 59.8 & \textbf{46.7} \\
+Claude: 4 attention layers & 33.2 & 43.2 & 44.8 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Released $-$ own, same problems (points)}} \\
+gpt-6.1-sol & $-$2.7 & $-$2.3 & $+$1.5 \\
+Claude & $-$4.4 & $-$2.5 & $-$2.7 \\
+\bottomrule
+\end{tabular}
+\caption{Edits found by two frontier agents redoing the task (Qwen3.5-0.8B, test sets, 4 samples per problem; accuracy
+\%). Their edits cut 42.4\% and 60.8\% of MATH-500 answers. Intervals below.}
+\label{tab:frontier}
+\end{table}

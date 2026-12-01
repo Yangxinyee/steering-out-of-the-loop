@@ -2,7 +2,7 @@
 
 Code, prompts, per-problem outputs, analysis scripts, the supplement and the dated record of the analysis rules for the paper
 *Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?* (Xinye Yang, Yuli Wang, Harrison Bai;
-preprint: link to follow).
+preprint: [arXiv:2611.38097](https://arxiv.org/abs/2611.38097) · [alphaXiv](https://www.alphaxiv.org/abs/2611.38097) · [paper page](https://yangxinyee.github.io/papers/steering-out-of-the-loop/)).
 
 An AI agent edited 0.016% of the weights of Qwen3.5-0.8B, a small reasoning model that often loops until its token
 budget runs out, and lifted its MATH-500 accuracy from 7.9% to 48.1%; its authors call such edits weight-space
@@ -260,4 +260,16 @@ MIT for our code (`LICENSE`). Third-party files keep their own licenses.
 
 ## Citation
 
-To follow with the preprint.
+If you use this code, the per-problem outputs or the raw generations, please cite:
+
+```bibtex
+@article{yang2026steering,
+  title   = {Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?},
+  author  = {Yang, Xinye and Wang, Yuli and Bai, Harrison},
+  journal = {arXiv preprint arXiv:2611.38097},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2611.38097}
+}
+```
+
+A machine-readable version is in `CITATION.cff`.

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?"
+authors:
+  - family-names: Yang
+    given-names: Xinye
+    orcid: "https://orcid.org/0009-0004-3143-4263"
+  - family-names: Wang
+    given-names: Yuli
+  - family-names: Bai
+    given-names: Harrison
+repository-code: "https://github.com/Yangxinyee/steering-out-of-the-loop"
+url: "https://yangxinyee.github.io/papers/steering-out-of-the-loop/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?"
+  authors:
+    - family-names: Yang
+      given-names: Xinye
+      orcid: "https://orcid.org/0009-0004-3143-4263"
+    - family-names: Wang
+      given-names: Yuli
+    - family-names: Bai
+      given-names: Harrison
+  journal: "arXiv preprint arXiv:2611.38097"
+  year: 2026
+  doi: "10.48550/arXiv.2611.38097"
+  url: "https://arxiv.org/abs/2611.38097"

@@ -7,7 +7,8 @@
     marginal accuracy (extra correct / extra finished, paired bootstrap over problems); and each decoding fix's share
     of the edit's gain is given with an interval, on all four benchmarks.
 (b) MATH-500 loop rate by difficulty level (1-5); where loops start and how long their period is, math against
-    MedQA; how many of the base model's loops a temperature of 1.0 breaks.
+    MedQA; how many of the base model's loops a temperature of 1.0 breaks, overall and by the loop's period (every
+    cut answer that ends in a verbatim repeat, binned at 1-15, 16-40, 41-100 and 101-200 words).
 (c) Within a problem: the base model's own finished samples against what a fix rescues (wsa.rescue); and whether the
     number of base samples cut on a problem predicts that a fix's answer is wrong (AUROC), the basis of "fix, then flag".
 Also a line fit of accuracy against finished share over the edit-grid cells, and each layer's residual from it.
@@ -220,6 +221,22 @@ def part_b(runs, levels_file, tok_dir):
                               "verbatim_share": verb / n_cut if n_cut else None, "period_words_q": q(per),
                               "t1_breaks_share": broke / len(cut) if cut else None,
                               "cut_share_base": len(cut) / len(base), "cut_share_t1": float(np.mean([not v[1] for v in t1.values()]))}
+    # by the loop's period: every cut answer (no 1,500 cap) ending in a verbatim repeat, and the share of them whose same
+    # (problem, sample) finishes at T = 1.0
+    bins = (("1-15", 1, 15), ("16-40", 16, 40), ("41-100", 41, 100), ("101-200", 101, 200))
+    out["t1_break_by_period_words"] = {}
+    for name in ("MATH-500", "GSM8K", "MedQA", "MMLU-Pro health"):
+        kind, base_stem, arms = SETS[name]
+        t1 = load(runs, arms["t1"], kind)
+        acc = {b: [] for b, _, _ in bins}
+        for r in (json.loads(l) for l in open(runs / f"{base_stem}.jsonl")):
+            p = period_words(r["text"][-20000:]) if r["finish"] == "length" else None
+            if p is None or (r["id"], r["k"]) not in t1:
+                continue
+            for b, lo, hi in bins:
+                if lo <= p <= hi:
+                    acc[b].append(t1[(r["id"], r["k"])][1])
+        out["t1_break_by_period_words"][name] = {b: [len(v), sum(v) / len(v) if v else None] for b, v in acc.items()}
     return out
 
 

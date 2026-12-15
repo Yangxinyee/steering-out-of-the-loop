@@ -8,6 +8,9 @@ the base model lost to the cap.
   rescued   same question and sample index: cut under the base model, finished under the arm. Medicine needs to know
             whether these are right, since a wrong answer is worse than none: their accuracy is set against the base
             model's on the answers it finished itself, and chance (1 / the question's number of options).
+  pairwise  paired gains between arms that are not the base model, by both rules: the edit against T = 1.0, the edit
+            against the mean-difference direction picked on MedQA train, that direction against T = 1.0, and the edit
+            against budget forcing at 8,192 tokens
 The mean-difference coefficient is always the one picked on MedQA train (runs/med_md_a<x>/think35_medqa_sel); on
 MMLU-Pro health the MedQA direction and coefficient are used unchanged (no health question chooses anything).
 
@@ -106,7 +109,15 @@ def main(a):
             t["vs_base_strict"] = gain(d, base, 1)
             t["rescue"] = rescue(d, base)
         table[arm] = t
-    out = {"test": table, "practice": prac, "picked": picked, "base_finished_acc": base_finished_acc, "chance": chance_level}
+    edit, card, bf = (f"{a.prefix}_{x}" for x in ("edit/think35", "base/card_think", "base/think35_bf8192"))
+    md = f"{a.prefix}_md_a{best}/think35" if best else None       # the picked direction's arm on this test set
+    pairwise = {}
+    for x, y in ((edit, card), (edit, md), (md, card), (edit, bf)):
+        if x in data and y in data:
+            for col, rule in ((0, "official"), (1, "strict")):
+                pairwise[f"{x} - {y} ({rule})"] = gain(data[x], data[y], col)
+    out = {"test": table, "practice": prac, "picked": picked, "base_finished_acc": base_finished_acc, "chance": chance_level,
+           "pairwise": pairwise}
     json.dump(out, open(a.out, "w"), indent=1)
 
     print("practice (MedQA train, 500 questions, 1 sample): official / strict / cut")
